@@ -1,31 +1,35 @@
-MACRO WIRE RUN  2026-12-03T13:18:33+00:00
+MACRO WIRE RUN  2026-12-04T08:34:46+00:00
 
 1. COLLECT - sources
-   Treasury               FAIL  0 of 2 requests ok; last error HTTPError: HTTP Error 404: Not Found
+   Treasury               ok    2 of 2 requests ok
    Yahoo Finance          ok    9 of 9 requests ok
    BLS                    ok    1 of 1 requests ok
    NY Fed                 ok    1 of 1 requests ok
    Headline feeds         ok    13 of 14 requests ok; last error HTTPError: HTTP Error 403: Forbidden
-   Data checks            FAIL  30 checks: 29 ok, 0 warnings, 1 failed
+   Data checks            ok    32 checks: 32 ok, 0 warnings, 0 failed
 
-2. VALIDATE - 30 checks: 29 ok, 0 warnings, 1 failed
-   FAIL no nominal yield-curve rows
-   Quarantined (not used): treasury
+2. VALIDATE - 32 checks: 32 ok, 0 warnings, 0 failed
 
 3. UNDERSTAND - what the data says
+   - Rates: the 10Y yield is 5.08% (+1bp on the day, +23bp over 5 days); 2Y 4.86%, 10Y–2Y +22bp. Over five days the curve showed a parallel rise.
+   - Policy path: the 6-month bill yields 4.52% against an effective funds rate of 3.89%, so bills price about +63bp (+2.5 quarter-point steps) over six months. A rough proxy: bills trade a few bp away from the policy rate even when no change is expected.
+   - Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.13%, +1bp over 5 days.
    - Jobs (Oct): payrolls +165K, 3-month average 137K (the three months before: 28K), unemployment 4.1% (+0.0 pt over 3 months).
-   - Stocks: the S&P 500 is 7,401 (-0.0% on the day, +2.8% over 5 days), 5.3% below its 63-day high; VIX 21.5 is elevated.
-   - Oil, dollar and gold: Brent $90.89 (-3.9% in 5 days); dollar index 104.91 (+1.2% in 5 days); gold $3,792 (+7.2% in 5 days).
-   * changed: Brent moved from $95.81 to $90.89.
-   * changed: The data-driven lean for the next Fed decision moved from +0.17 to -0.26 (more dovish).
+   - Stocks: the S&P 500 is 7,406 (+0.1% on the day, +3.1% over 5 days), 5.3% below its 63-day high; VIX 21.5 is elevated.
+   - Oil, dollar and gold: Brent $88.91 (-6.8% in 5 days); dollar index 105.10 (+1.1% in 5 days); gold $3,668 (+0.8% in 5 days).
+   * changed: The data-driven lean for the next Fed decision moved from -0.26 to +0.28 (more hawkish).
 
    Data-driven leans (-1 dovish ... +1 hawkish; the page adds its typed leads to these)
-   next Fed decision  -0.26  from 3 leads
-      -0.49 (weight 0.5)  Brent moved -3.9% over 5 trading days (now $90.89)
+   next Fed decision  +0.28  from 6 leads
+      +1.00 (weight 0.8)  The 6-month bill yields 63bp above the policy rate; after a normal 5bp bill premium that is about +58bp (+2.3 quarter-point steps) priced over six months, a rough read of the market's path
+      +1.00 (weight 0.6)  The 2Y yield, the market's read of the Fed, moved +25bp in 5 trading days (now 4.86%)
+      -0.85 (weight 0.5)  Brent moved -6.8% over 5 trading days (now $88.91)
       -0.29 (weight 0.4)  VIX at 21.5 (elevated): stress makes the Fed less willing to tighten
+      +0.13 (weight 0.4)  The 10Y inflation breakeven is 2.13%, +1bp over 5 days
       -0.00 (weight 0.5)  Unemployment is 4.1%, +0.0 pt over 3 months; a rising rate argues for patience
-   CPI                -1.00  from 1 leads
+   CPI                -1.00  from 2 leads
       -1.00 (weight 0.8)  Brent averaged $94.83 in Nov against $108.62 in the month before, -12.7%; oil feeds pump prices within weeks
+      -1.00 (weight 0.5)  The 10Y breakeven moved -17bp over 20 trading days
    jobs report        +0.50  from 2 leads
       +1.00 (weight 0.5)  Payroll growth averaged 137K over the last 3 months against 28K in the 3 before
       -0.00 (weight 0.5)  Unemployment is 4.1%, +0.0 pt over 3 months; a rising rate argues for patience
@@ -34,11 +38,11 @@ MACRO WIRE RUN  2026-12-03T13:18:33+00:00
    tile ffr    refreshed
    tile cpi    no data (page keeps its built-in snapshot)
    tile un     refreshed
-   tile y10    kept previous value
+   tile y10    refreshed
    tile dxy    refreshed
    tile brent  refreshed
    tile gold   refreshed
    tile spx    refreshed
-   headlines: 120 kept of 742 fetched from 13 of 14 feeds
+   headlines: 120 kept of 746 fetched from 13 of 14 feeds
    scorecard: no scored calls yet (needs a CPI or jobs release after a run that made a call)
    wrote data.js - reload macro-wire.html
