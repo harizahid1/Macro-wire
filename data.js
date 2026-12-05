@@ -1,7 +1,7 @@
 /* Written by update.py (collect, validate, understand, project). Safe to delete; the page then shows its built-in snapshot. */
 window.MW_DATA = {
  "pipeline": 2,
- "generated": "2026-12-04T19:41:20+00:00",
+ "generated": "2026-12-05T02:24:32+00:00",
  "levels": {
   "ffr": {
    "k": "Fed funds target",
@@ -23,36 +23,246 @@ window.MW_DATA = {
   },
   "dxy": {
    "k": "Dollar index",
-   "v": "104.91",
-   "s": "-0.12% on the day",
+   "v": "104.94",
+   "s": "-0.09% on the day",
    "d": "Dec 4"
   },
   "brent": {
    "k": "Brent crude",
-   "v": "$91.53",
-   "s": "-1.5% on the day \u00b7 -4.1% in 5 days \u00b7 WTI $83.15",
+   "v": "$91.44",
+   "s": "-1.6% on the day \u00b7 -4.2% in 5 days \u00b7 WTI $83.07",
    "d": "Dec 4"
   },
   "gold": {
    "k": "Gold, front future",
-   "v": "$3,809",
-   "s": "+1.0% on the day",
+   "v": "$3,820",
+   "s": "+1.3% on the day",
    "d": "Dec 4"
   },
   "spx": {
    "k": "S&P 500",
-   "v": "7,310",
-   "s": "-1.29% on the day \u00b7 Nasdaq 24,243 (-2.1%) \u00b7 VIX 20.4",
+   "v": "7,297",
+   "s": "-1.47% on the day \u00b7 Nasdaq 24,187 (-2.4%) \u00b7 VIX 21.7",
    "d": "Dec 4 close"
   }
  },
  "headlines": [
   {
+   "d": "2026-12-05",
+   "title": "The Weekly Spread: What Shaped US Treasury Yields And The Dollar This Week",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa2hSaUwyaUduZWIyMmZ6ZUFIaVE5M25qVUtwQk5SVG0teG9KOFdrT0VVSFJrNFBzSUZqSnM1bHFYZHBOeDFPQV9RTDRKellWa0RWSE9NWml4dmN1SHM5UEl3aGpDTnFKM2hhNmVReXEtZ2NMazdhVUtFaXpobm43OGNDOUN0RThOSWgwaHVCQ29Sd3U2UjAtT045X2g2RjdVa3oteWlWcUx5T29zeERvREdKaEoyRUcxUVEwd1RXU2pNeEo1REQwM1RwZ0pyaFE?oc=5",
+   "t": "2026-12-05T00:41:00+00:00"
+  },
+  {
+   "d": "2026-12-05",
+   "title": "Oil Prices Drop as U.S. Production Makes Up for Strait of Hormuz Shortages",
+   "src": "Breitbart",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYmNGQ09QdUIzTlctMS1YNDEwUEk3NHkwaV9nZFRCYnZROGlGUTZFZVVldFFXT1R6QUVaSkx4WVBpcF9CVld1VTVjYTJva1BtZnFZaGlhM0ROVDhIb2duVGZBa1NDSjdzNlRycXBKX1EzZnNLejl3WTFNbHI1NjN2UVVWYm5ySnJ3cm5DaTc3eTZDNTdPVGRFamtXbzdXaDJZVF9QWXg1QUlfN1Y3bElDZlJGMmJ3V0VCOWZB?oc=5",
+   "t": "2026-12-05T00:21:18+00:00"
+  },
+  {
    "d": "2026-12-04",
-   "title": "Gold Price Forecast: November\u2019s Capitulation Sets the Stage for $10,000",
-   "src": "FXEmpire",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU3FOVFhBdFhLcXU4bEk3b2lkQVotUFhJTkhucWFkWFpvME5td3BpazB3M3lhUHdJbmFkM3VpdExNUzlrLUdsQmdDZy1ITHRtZnpWdWl6dlhZZTM4VEJteldCZmwwUkd6d3N2NFYxYVE1ek1tUmRlZWlfbG1qdWNINHVVa3Fvei1PdGZzLVQwUUpVU2J6d1M2MFZGN0pxcndHUmdjeFY3VG1DaDd1WWFndUZZejBzMjBfNGc?oc=5",
-   "t": "2026-12-04T19:37:12+00:00"
+   "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+   "t": "2026-12-04T23:33:41+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "US Stock Market down: Factors that pulled down S&P 500, Nasdaq, Dow Jones, Russell 2000 at Wall Street",
+   "src": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTU9hSGMxUkc4U1hfWWhpd2lXM2xTWklHTXdMVFRzZGRJMlpocGFveWxDVWFhc2hjSGxNZkZUZmgyM29jMDlXRWVxOFBWVXEtT2RjTzgtT2Q1ZzVJb2FURjVqdDJLTGdTWHFoVlRPaVhNNUVlVWNIZEs2ZWdRSU9RSFFxZ1QxM2w4b21TVXAtd0VzdEwzU2RSWmR0OHhXSXZwUjhSeGlMSG5yTkRfNjN1bHhsbDI0S3JKUG5qUDlIYTliTGk1OXN4eXNvRjl1X1R2b1NEZXpKUV9wMjFjRVZEZjhOSUgzYnpxX3FoUjBQVHB5SjVHbnBGUVFB0gH_AUFVX3lxTE1FSU5BQm4yS1JHTWU2dmNfejdQWENPWjY0RUhpRHMzNHNISTFlODA1d01HdVAzWUdSdUZsVmdraHFueGs5RXNfZGtJSXJZNjVMb2diX1ZybGppTjZYQlFLZm81NHNaWFRyZzhZTVJtSUlEeXRMOUdJUkNkTjhDb2pFekY0R2tsWTRXRS1IU3pjbm5wb0doZld5SVZsenBReHFVSWxBTU1naHg3SWZPSGNVX212ck9PWkJCb0FCSHNGV3dBYUZPM2E3VmFDRC0wOWRJeDFHc2FmZUtlWGFmNGI1eVVSQ0M1d2dHU3ljSy1VQXFFNDFYcGFienVESTJLTQ?oc=5",
+   "t": "2026-12-04T23:23:36+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "US suffers surprise job losses in November, but labor market not unraveling",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
+   "t": "2026-12-04T23:14:26+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Fed rate hike seen next week, with two on tap in 2027",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
+   "t": "2026-12-04T22:55:51+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Opinion | Congress Can Make a Deal on Tariffs",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4teFBwdjFzQUxCeGRaS1ZBZE1CTWtVNXpleFl5dF9zLWo5cTZzQWZJVG5HNER6NDM3ZjNhTW1jMjhReXRlN3NDelpuX0tvSGRiWHFtYzRiQjQ2UHhydm9OWDJzZ0l2MnUzdDh4OVJrTmxZak1NRU90UHhtMHg?oc=5",
+   "t": "2026-12-04T22:49:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "AI spending doubts hammer Wall Street as Nvidia leads tech selloff",
+   "src": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbkdWWk5vYXpUX1JpMUpLZktmRVhrdW4wTjZrZEFDTXdnMmNVc0pnTXBjMXF6SG0yVkZoWlhUVDdtM0ZsVC1hazBRd0pXRXdKWE9IR0pXQVJ1M1BYWmZYYVZKSVpFZnN1T2J0Y2xfaVhTcGctbHd1dGNfUGVYeHhPRDFtYTcxNlAyeHJfS2owVVFsdFA0TnFMR1l4aGxYWVNuckdTR3pZTmpvN1pKelY0cHZvSVJSU0JCelFGRlNKSHd5Yi1VdVltVDB3?oc=5",
+   "t": "2026-12-04T22:22:39+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "US loses 6,000 jobs but unemployment falls as retirements, crackdown reshape job market",
+   "src": "El Dorado News-Times",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLWdZZ0lKaWdfdXN3MW1xb0laV01mVTd2NWhMclVvYTZaMVhXWWxBQ1BTZlgtZEdqVHFzWE82NXdHV2RKLUhPUTJKS29OQnM5R3FpLUp6RGItU3lDVEFRME1NSzE1VWtnVnRFeklmbklfdnJfcDE4RkpJeXR5U0lxS2loRWpXb2lCajVhS2FRSWJuTXhQcUE?oc=5",
+   "t": "2026-12-04T22:00:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
+   "t": "2026-12-04T21:33:24+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Federal Reserve Board announces approval of application by First Bancorp",
+   "src": "Fed press releases",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "t": "2026-12-04T21:30:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Wall Street Ends Week Flat As Nasdaq Sinks 2.4% On Nvidia, Oracle Slide",
+   "src": "Forbes Middle East",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa2FaRnpfWk1tcFhKZGlvaEFreUZNN3RZRVFzZ2pRMTZOemZLSUgtTE1zSm9iWkpINVp2U3RXUjFIZW45NGpza3NwRlAzTnVPMHllSjlpSy05Q0VROW55dU5QWGFJQTNpM1dHaVJoMXlYSlprcWR4T2MteWFRd0F4VjBadGFCcWxudXgtemplVjgxZEJmM3NQaHVha3VYZ1A4bVFmaXpka0F5bFlNdnIzWG1neDk1UQ?oc=5",
+   "t": "2026-12-04T21:25:38+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Fed interest rate outlook set to test US stocks' fragile rebound",
+   "src": "Charlotte Observer",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYRTc3SjRPSTdGN1R2NEdpNllGek9VMGUybVRQVU9jOUM1S1FoalJZbFltelc3SUF2ekp1VnhkVlFtVjA4UXdOLUtwdGlJd253Q1ZOQ3ZUdmk4Mkw4UHcwRHZqNTZaSEZwTDJBZ19TUnlJekdwSHM3MA?oc=5",
+   "t": "2026-12-04T21:19:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report",
+   "src": "MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0x0WnJYc3UxX3FScDJLWkRESWVmS3d1V29fOWlZR3lkOEdQc0lmajliZVYyNmRsa0o2N2RCVk44TlJKM2NTUE9zWGlId0IxOEIwQ2FVT2p3MmVhMkNsTHV3d0ZyTk9tNnRYRXZ4SUdtVVFYUEw4YW9SX3pLNEJzSUJ6MTZjVl9CU0VZUU9UNUJtMFJEWkVERlg2aFgyUUxEb25XRmstVmxhX1VmY2d0WUllVQ?oc=5",
+   "t": "2026-12-04T21:07:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "US jobs report shows cracks, but Fed still set to hike in December; market focus shifts to 2027 policy room",
+   "src": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYYzBuN3NYVG1POWJJdEU5NEdaRlNnaUgxNGpwbXAyYVBtY1AwZHFhbXhzbTE0QUhkTFM2Uzh2TTYxaHo5b09kZUZwNWFxWFdkLV9DR0p0Nnp5TW4wOEtxRTNUblltMWVRMkZISTF1azZSMU1vcmc?oc=5",
+   "t": "2026-12-04T21:05:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Treasury yields fall as November payrolls unexpectedly decline ahead of Fed meeting",
+   "src": "PrimeXBT",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM2lZczU5Z2JDWHF2VnlPbmRuSExhZ193ZVV5M2ZTbjE1UlRPQ19LSThGWHhwb3FLb25xMG5wdDl6c0EyUGowZlJKQVRDNlBFMTlET2I0ZWpxSFVjN2xvaHUtVHJyVWZEREw1c2pwcDhFUk55WFFZX1pYdWVxVU91S0dBcXBRX1liampLVGxtNktsRW9Gc3A0ZFFoSnVmcTBQTmZ3ZnROblo5aXc?oc=5",
+   "t": "2026-12-04T21:01:54+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "US Treasury yields fall as tech stocks tumble and payrolls show unexpected decline",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcnd6bWh5OXltYms2aVNwSTk0ZkI5Tk91d2t2aG9wSmItZHBsdVRLazRQRklsbUQtemw4bUtjREVfMWozdlVDUklWOFNmRzFWbUNiUUF6cFBkOWZCelpTZE5Gd2J0ZUE1MXZtOHVQS0pPZ3pLRmRmQm1WcHMxOWV6cnZhREkyZTJEN0pldDhFeXBnM1VmOFhoZXE5OUFBZHJaUGFEUkhCXzVyRGM3YS1zVzV1NVBkTjN0VnJVWmR4VHhyQjdNal9tYkw5ZzVhSGRRNDZfTGVDdXhncE13SXl1ZmlpUkY5VEU?oc=5",
+   "t": "2026-12-04T21:01:38+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "The Week Ahead: Low-Value Imports, IOR Rules, Haiti HOPE",
+   "src": "Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUXgydVlhM0xVY1p6R0tSM2xaQWJfV2xCajE4LWFUcktLa1hBVWdDT0kxT2wwc2tkbjNaS1Vnb2hnUXRyR1pzYzNqVDE5RzBrMzV3VXRiTzk2QzZHVzZFOWtVMDYybV9LY2pPcGJiUWJGcDNQTmpWeVRPYmRnYXBIVWo5RzhsY2NILUZyekQxZ19BTmFYNV9jNWtWQkVXWHQzdEdYbjUtbHkzenYzNUJrR0w5RF9lZTFPRzZUd09CclZYX1E?oc=5",
+   "t": "2026-12-04T20:58:19+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "AD/CVD News: Air Compressors, Paper Plates, Steel Products, New Reviews",
+   "src": "Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUhqNXh4dVFRb0daVDQ1dkIxYmFxVlVHY3JQV2JxaXhrcVRBWG5aZVFOY1I3TWNGZ1gwY0ZxRXNteU1SQjRNczM5MGpET0FGNFJoXzVUbkZkb2VJZVozLXB4MG5vNHMtdWxmc080Y2kxejNmcEZWaTM4VGVDRFNiT3M5TlRGai1fN3hMTlFYeHQ5X3NUMnVucVFCOU9VV242Rm9ER20yeXUwNFdyMGtVMDBuRERLS29TYTR1dnc4THAxRFNHaEpCOFZZVjZmbUNsWXc1REh3?oc=5",
+   "t": "2026-12-04T20:57:53+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Agricultural Trade News: China, Canada, Pork, Poultry, Fruit, Duck Products",
+   "src": "Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaGdGdThwRmZ5Mmt2MW9vYTJZbWJXUGU5aUdjNnpQaExLVmI5WlRMM0toOXVHTkpfSV9Wekl6bUJMMTVNSnl0RDczWHRIME5qLW96bnZMdW53aWtCc3dHYjRyM3Z3bHpHS0xUcldpczMtVUNQTHVUTFhVMVkxdWhtYXhBYlBNd1FLeXFWLWVfekR2Qmh4alpUYmNJeVlkRG9JXzJ0NTkxYTdtMERicm9oQ2RUaXVYM2RHdmFuYjhMZUg2WTBwWEs4NEo0WVJ2M2VPTHRKTVNkMWU?oc=5",
+   "t": "2026-12-04T20:56:23+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFFJeG9CUExrZlRONjAwNlo1WXN0eTl0T3R3LXEwZUJoekdDVU04WG41RlU1ckFRNDNjOUtLUmVmUEhobmd2Njg1NHBiZ0l4V3BOR0kxRDYxNGZ5WEVmWDhiWFByM1Ywbjc2dm1UNS1HVGEwSE11bDZ3QkN1NzluQmxNTWt0M2Y5dzYzS1M0UC01cmIwenA1LUxlaWRQdV8zd0poLTl6VUUwVkhOWHRPV0NuUWc?oc=5",
+   "t": "2026-12-04T20:49:58+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "U.S. jobs report shows payrolls down 6,000 as unemployment dips to 4%",
+   "src": "finchannel",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQS1OMEhzblFVaVRNRWNvLVpxRnp4R1dwd2tzWXNsRzZBd2pEWUdXbkVXUEctRzNmbHV1OXJsV3BtRWZnYVA5eVlvNzBHSGw5dGVBeTNsa3N5T0VaNENXN21OQVhfYnZKZ2NPdkQ2ZXo1YkkwQ1RFSW9YZ1MtTHphOUFkT3lodXpTc0M0a2NOX25ZNDc3bzNPSGZYQ0lTdGVJd1RvOVRxaVNxMEFrdG1WbTlKRGU?oc=5",
+   "t": "2026-12-04T20:29:21+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Weak Jobs Report Unlikely to Derail Fed Rate Hike",
+   "src": "Global Finance Magazine",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NnN6V2VxY3lFel95ZGlDOTIyUzRKNXdVVHhMVFZjalBtanlsVGxRMVpqOFNHeWFOaEhMb2hqMWZxX3VYYzl5MVlEWFQwazktRGNyUHFUTmFuQXNWQmNYbkx0SjNxc2x6bHRWVnVURU1heWRwTGVsNVAxVXFPZw?oc=5",
+   "t": "2026-12-04T20:25:38+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Fed rate hike still in play despite disappointing jobs data",
+   "src": "RealEstateNews.com",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdElhenM5OVVBM1hrRkp5cEd2bi16QjlIUWdwaHVjQkMtbF9zRGdVaTM5dk5MajNTcF9Ub0FqNU9uTWtiRWF4eTgxSEppSk1tNHpRRDJ4enFIWmpHekVzVmdjMkxhSUItT2RBTHJqLUQzQVZYQ2hIdVQzc2luTlZzaWowMF9QMklMaThxcEhpeVdnQ1Z3TVdRbFFGWXY3LW0tdWZV?oc=5",
+   "t": "2026-12-04T20:23:44+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "November jobs miss deepens Fed dilemma on December rate hike",
+   "src": "Scotsman Guide",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVRCQ3g0ZFFId3R6Z2dfdEp2UUNZdHNtdjA3U2J4ZHBhbTMxWFprQjdrcEFJVjZ0eXpXRmI3Z0R5U0FmdVNqeDR0elhYN21YTmlQQm9vTjNHNGhkTWszUDMweXFyTjM5b1BZdlB2TGJwR1MxbVB6OXFySkFpUnhZRERjdjFfVG9oMXl3YktJaWlVVWlYMU9PWjZIa3o?oc=5",
+   "t": "2026-12-04T20:17:42+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMkpaR0JsWEk5RU9BeUNYTnpJRGp5aURVN0djeXVTSm8yMlZxTXUzbzdxZ2hMVFJ4azNZZHJZV05hNE1PZ0p6ZS1ONzVKNXd4ZEhkSEEwemVUaXFmNXFQR0w4OWpUQ0R5V1JTRGlsNjhfbkdUeDFHYlFxaThyRURkWU1wTFRZTGJZbHhFQXI1NWtNcV9JUkRrbk1ucE1DZmNmRXlOR3NUZUMwVmVqY1pBRg?oc=5",
+   "t": "2026-12-04T20:11:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "What does the weak jobs report mean for interest rates? Experts weigh in",
+   "src": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTBLeW1tNHdocm9VV29xSWpwRUdBVFhHek02SWQ1d3BvbVgxendoelptOU0tZU5EUks3bU1fMWV2bGVHMWczNXc0ZmxqRkM5MVdTajNKV3F1eHI3cW1WUVM0czY0cVNyUHNmRlpsbTA0QnVGZXhKSjJqTUstbWoxbFl4X1Y1NE45QU9oUGJ0alcyV1NHcktsctIBngFBVV95cUxPcFN4VV9JMHpJeDJVdy1ldVJDVTF6TDM0SkVvekhvUmM0aURmWUE2Vm93emJmMzRIaV9XRWJwS1V4aTgxZ2lWTm5fNm5KeldnRF9jQjEzRUhfdW5kajVyLW9FSENlTEFnNVBrN0d3NmFxZWFKY1RVNFhOSXYzckE5U2hfcGQwVExOcWlkRnptWlhxaDhZWVhmaHBVc2x3dw?oc=5",
+   "t": "2026-12-04T20:06:41+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Oil Jump Sends 30-Year Yields to Two-Decade High",
+   "src": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWk2WC1hN18wT1RfM3dHUFA4N1RoVkNJSVNtdVJYaTZWQzhJbXlLV2RHcTlNVTRRa3dFcWJWMXkwQWI5QS1FdnFsTGg3ZjVQVE8xbjE3QjBuYUQyZEpzMHZzZGd2UzFfNlZqUnRXc1ljRGVWV25OUERiQnRiU0ZRMThjS1hWdw?oc=5",
+   "t": "2026-12-04T19:59:31+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Dollar drops after jobs report but set for weekly gain",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
+   "t": "2026-12-04T19:50:01+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2dGYWt4d1J1RzFxOXliZzVOTzlLMFU4UTN0dFo0UEJGcUJwNjJQbUtkdGhZMGZ0SWdTZWo4S1Y0OUc4N1k3d0xiRTlPYnJzdnB5V2VvLS1YWTBVZjlBbzZmb0lQR1BuTTkwNVJCS1dnbG1MZjN3bXdqMHB6Z090QS1vdWxUR0tEWWhlR0wwelBFZ283bEE5UjNPVQ?oc=5",
+   "t": "2026-12-04T19:45:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+   "t": "2026-12-04T19:24:13+00:00"
   },
   {
    "d": "2026-12-04",
@@ -60,6 +270,20 @@ window.MW_DATA = {
    "src": "Plastics News",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFZfQnVyelU3M0NreXRtTktrbE00eUVTNzJfRnlCeE9tRVFpLVc0eTFSOE5LeF9PeVNKMjBUQ1JUNVNoWTh6ZHU1Qk16YV9ud3lxUU5wVHQ0TG1NdTZNc0Y4Wm9wMFUya0lKZkNEb0UxajJaeDE2blVtd1NqSTVESzA3aHlNUzlOUHhkS09OUTRhdnJHRWVNTWNTZms?oc=5",
    "t": "2026-12-04T19:05:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "The US had a surprise drop in jobs in November \u2014 and it was ugly just about everywhere",
+   "src": "Business Insider",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm53bjVITlF3VmhnT1JPYVQ0NFR3Mk5kU1NXLXl0N2UtLVItSHJqZi00bTFySjBNc2h4WkJxd1NmTVZNa3ItR09IUFZrTzR4ZUFQQTJNZnhCYWxzclI4bjNySE8tOE1USXFnY2hnSHRrSVpxOGRrZ2l4dTBFMEVPRHMxVEsxRW9ibUZXQmJWNDdDaE1iZEhjSWVDNkwyZnVU?oc=5",
+   "t": "2026-12-04T19:00:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "4 Stocks to Buy for 2027: Wall Street's Top Picks in AI, Health & More",
+   "src": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVNPaHpDSk93Yy1KMFlRMVd5eExlUU9nQ0kwZm4tbFJ5T18zZTBsdUJYRHRLS01fQW9RTm02MWlUVENoazNlZ1M2bTMyQ3JLdjlIdjFPQlpuYWhoSmtkR0I5TjU4SmxRclAwakFpQ0ZaMmI1YldrY0tRRU9DSjdjUWZNLWlOdGZNbnp1aGRub0M?oc=5",
+   "t": "2026-12-04T19:00:00+00:00"
   },
   {
    "d": "2026-12-04",
@@ -91,31 +315,24 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
-   "title": "Gold Advances As Investors Parse Fed Rate Hike Possibilities Amid Soft U.S. Jobs Data",
-   "src": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZGplcWhESzZoZFI2ZmJna01sTF9HN1NxdjVubDZEcHpUM0xLd1N4bVlfQjFVLWhBaGh2YmZFQlBLRHloeEFaRFJkbmpMSW5PM2NhajA5NTlJczJJY0JLSnhCR3hPM3BwRFdDRjNHakJzQjJOdWFEOS1xYzRFSWxmOHZHbzIwbXpzMk1VT1h1anlURDVsMGNWRVdjVUZ0RVRSYXFDYjhIc0hTcTE1SHJCOFln?oc=5",
-   "t": "2026-12-04T18:40:00+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Fed rate hike seen next week, with two on tap in 2027",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWpJNGhNc3ZpMVR5cVEtY0k4RzJkbzRXQzVrNVJyeWEtb0VfaWhWZ1lMZTJCNXBQamZPdW9FazllU0M3TllQTjFRby1LSWJOUHZoVEFuS3A4Z3ZCekNwSFVUVUwzOGxYSnF4azlfUXBQYW5JYmdrNnBDYU1aelFpdUtDVzM3UVlVVjhyWUUyQU5MQQ?oc=5",
-   "t": "2026-12-04T18:38:43+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report",
-   "src": "MarketWatch",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0x0WnJYc3UxX3FScDJLWkRESWVmS3d1V29fOWlZR3lkOEdQc0lmajliZVYyNmRsa0o2N2RCVk44TlJKM2NTUE9zWGlId0IxOEIwQ2FVT2p3MmVhMkNsTHV3d0ZyTk9tNnRYRXZ4SUdtVVFYUEw4YW9SX3pLNEJzSUJ6MTZjVl9CU0VZUU9UNUJtMFJEWkVERlg2aFgyUUxEb25XRmstVmxhX1VmY2d0WUllVQ?oc=5",
-   "t": "2026-12-04T18:33:00+00:00"
-  },
-  {
-   "d": "2026-12-04",
    "title": "Gold Rebounds Past $3,700 as Weak Jobs Data Pulls Treasury Yields Lower",
    "src": "BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wWWwwX2hTbzBBVThvc2tOam1LVkRKNlpsOXJXelpSdFp3UzE0NnlRaHdaM01yT2JYWWZBVkFqWl9IY3hrTDNQUWVNQzAxcEZtRWNlTDhxM2hYeHo2NzhmOHVIanF6NC1iWXhUeXJLZC1wOGVSckE?oc=5",
    "t": "2026-12-04T18:25:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "November jobs report unexpectedly loses 6,000 payrolls as hiring slows",
+   "src": "Fox Business",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04ZHJsTTFDZ1VUaUwzVFRJcVliMzN6UzdSa0VMUEJaUlYtOUR5NHBLVDBzenR4c0IyQXBta1hNODloZXk2VkowcmZEWHJ1alN3a1N1XzlBZ1ZRV00?oc=5",
+   "t": "2026-12-04T18:16:11+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Fed rate hike all but certain, but Warsh's tone is the wild card",
+   "src": "Mortgage Professional America",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaHpwMy1fUzA5dHQ1bnd3NkJ4UnRMa3Y4MFNHUjlGZmlRTUJyc2FJRU5EMmVrdXB4dUVQOG1xZXZ2OEM1clp6TE1mLTJ1T0o4Zy1WcE5WaTlSZ2RQdGVLYXN0cVRjdlBuMWlGdDB1bE41akQwSWxoSDZwMTVTT3FwcDhac0NlaFhCZS1uYzN2WTRCbkdaOEs3OUJKdzNWZkE2Y1dYSGdaM1pIQWpzRTlaek1KbTViTmJvN2ozajFhZHdwOHZxOTdhXw?oc=5",
+   "t": "2026-12-04T18:14:32+00:00"
   },
   {
    "d": "2026-12-04",
@@ -126,17 +343,17 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
-   "title": "November Jobs Report Confirms Earlier Warnings About Labor-Market Weakness and Payroll Revisions",
-   "src": "PRLog",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSkpVclVwTWNiVVplSkRXd19OeTRjWE56eEFRdHNxMGxFNWVhMmxiVVhYd0tfRHpRVTdnNHltZzJGa24yRmNJbkNBby1zZUtNaHhxTTdVVEMwaVkyUUdKZV8wMlZNOE9pOUgwcFlqQnBzZi1ieTFCRVotTGlxOE1SeGlLTjhpaV9SckQxanJmZFZYUTlncDVhR0NQdUhkQWJpNjFoS1RFQ3lKeno2dkdBWVpzeG9HUDBETUpxMG5pZV9wazVSbTNvbVhFWGE?oc=5",
-   "t": "2026-12-04T17:57:10+00:00"
-  },
-  {
-   "d": "2026-12-04",
    "title": "November jobs report shows -6,000 payrolls, unemployment at 4%",
    "src": "HousingWire",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81V0FYUlpmZy01N0hNVlVDVi1oMjlKN2w5QnIyV1hPWTB0NXZwX0hsWWpEZ213eU5oOWJCUTB2cVB4WlAzQ0lHMEdlaENtRGVYSV80XzgxN2U2bWFpTGJhTlpEWXIwRXJEM3pCTUtkSQ?oc=5",
    "t": "2026-12-04T17:54:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "US Stock Market Today: Nasdaq Plunges as AI Sell-Off and Unexpected Job Losses Rattle Wall Street",
+   "src": "Stocks Down Under",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOU5DT2NsdTZnWENzcEl4N0xUNUkzZHI5Ymg2U3FVUUhVd05iXzY4bGpqcXlrYVZtZTIyLVpZRHBOb3pFM3ZQVEU5X2Ruak1PTmpvZVpQeFpDMEZaLWFhQjhXS2UwY0xDLVUtcy1kbURZWUtQbEZpelVxNDV5c1B6dw?oc=5",
+   "t": "2026-12-04T17:52:12+00:00"
   },
   {
    "d": "2026-12-04",
@@ -147,31 +364,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
-   "title": "Gold Price Forecast: Can Gold Reclaim $4,000 as US Treasury Yields Retreat?",
-   "src": "Coinpaper",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb19tZFVWMzQwMXZVYjd4Y25iVm14dmlDOENxaXhGRE5WX0hQeGJOcnFLcXFCQWJXbEJjTG5ETmhrbGVwbWl0YnYycXRQNXBBVmVMYmpHaVRjR3d2RS1kWHdMZXBOSnhXVTgwZG5NdzA1MGVaSWd0MmRSdDF1WThPZlZieGVyMkJYOGtHbUJJUnIwZmxrM3ZfWl9OR1FEbEk4dkE?oc=5",
-   "t": "2026-12-04T17:50:21+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Stocks fall, bonds rise amid soft U.S. jobs data, revived AI anxieties",
-   "src": "Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbkdWWk5vYXpUX1JpMUpLZktmRVhrdW4wTjZrZEFDTXdnMmNVc0pnTXBjMXF6SG0yVkZoWlhUVDdtM0ZsVC1hazBRd0pXRXdKWE9IR0pXQVJ1M1BYWmZYYVZKSVpFZnN1T2J0Y2xfaVhTcGctbHd1dGNfUGVYeHhPRDFtYTcxNlAyeHJfS2owVVFsdFA0TnFMR1l4aGxYWVNuckdTR3pZTmpvN1pKelY0cHZvSVJSU0JCelFGRlNKSHd5Yi1VdVltVDB3?oc=5",
-   "t": "2026-12-04T17:26:15+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Slower jobs growth won't thwart Fed's rate plans",
-   "src": "Axios",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pb3RET1B6eEFWcHdENFh2YU1RVHRYWVdtT2RiYmNNbnZXcnpEaTNmVVkwb1h2WmpnRFVPNkd0d3JZTHV5MlFBYmtGUW1uUXA1TE9FTEluakJYeGJGMUR0ZGxmNWZMcVR5a0Flb2VwLU5sNmVKWW9paDRGSkhNQQ?oc=5",
-   "t": "2026-12-04T17:23:06+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "US Payrolls Fall 6,000 in November as Prior Months Cut 78,000",
-   "src": "Altcoin Buzz",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DZVYxSjZPTE1YZFBfbmk3MkZPeWRMMFdkcFRrbzlUamxHVEpmVXMtVjNqMHp4NjdOMDNYTzVRcUxuWWZtWGlrQUw5TEM1Mmh4T2J5ak92R1FLWDBKcG1ZcUJUVEF1VGF6blFQQV9IVUw4QQ?oc=5",
-   "t": "2026-12-04T17:20:04+00:00"
+   "title": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market",
+   "src": "Boston Herald",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FT0ZkVVY5b2Vpb1BTQVhVRGIyTW91S0tVR2JZS3p0SmpqNlJTOHctZG5LelNPeVhvb0wzZ0JCOWtwQjJXaEQ1SGJaVm1QYV9BM3ZGZXppMHVmODM1ZGtKa2ltX0J1d1UycHdRR2NR?oc=5",
+   "t": "2026-12-04T17:33:25+00:00"
   },
   {
    "d": "2026-12-04",
@@ -189,17 +385,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
-   "title": "Wall St slides as Nvidia, OpenAI fuel fresh AI jitters",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
-   "t": "2026-12-04T17:12:43+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "US Treasury yields fall as tech stocks tumble and payrolls show unexpected decline",
-   "src": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMjl1bTl6dkJkWkozeDFtVkpaYjZhZElVX0VneFE0cWVtNHd5OHhRUHNCdlNPek1MZkszZnpuQzZNUkttWDNvVFMzZXh5R0J6LXlodUF5Q2VocWpRcjJnWXdEY2JCeEw0SkVpOS10QXNiajdkNDU5SHA4SUpGaUJVUWxFR2lJd2g5dnM4MDdFcG1tNkUtUVV6MXQtTjJid0Zwc1I0bEk1MTgwYXRkbmZxVkh1X05BRGZXOXdsTVhwZXVkdkt0ZEI2azJFejc3M1FCbE1OZTFIejVvNkVmcjZabm00cm5kNDA?oc=5",
-   "t": "2026-12-04T17:04:59+00:00"
+   "title": "Slower jobs growth won't thwart Fed's rate plans",
+   "src": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pb3RET1B6eEFWcHdENFh2YU1RVHRYWVdtT2RiYmNNbnZXcnpEaTNmVVkwb1h2WmpnRFVPNkd0d3JZTHV5MlFBYmtGUW1uUXA1TE9FTEluakJYeGJGMUR0ZGxmNWZMcVR5a0Flb2VwLU5sNmVKWW9paDRGSkhNQQ?oc=5",
+   "t": "2026-12-04T17:12:37+00:00"
   },
   {
    "d": "2026-12-04",
@@ -210,10 +399,24 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
+   "title": "IEEPA Tariffs Had Less Impact on Imports and Producer Prices than Trump\u2019s Other Tariffs, Study Finds",
+   "src": "Tax Foundation",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tcHJaXzdQSW5rR1lUR3U1ZmhFRGhzNU5fdFdGV1k2b3NIRF9OQk5lZXZTZXJtRWMyWVZhQ1VkZFZ1NHJNSjE4YkxvOWVDQ2wwbzNCWU1PaHd1d2RpWTFvRFZBQWZNMFJ5M1JqVjUxbnhQeDdXMVFMR3AyNUcxdw?oc=5",
+   "t": "2026-12-04T17:03:40+00:00"
+  },
+  {
+   "d": "2026-12-04",
    "title": "NYSE and Nasdaq Are About to Open Overnight. It\u2019s Only the Beginning.",
    "src": "WSJ",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNUtDUlhaTWE0WThsbW5LeEpTVW01bVBULTJjUHI3NXh4d1hYb2hxbXJFUXVTZTNIMjA2TXFHV2lEdFhpaDYyX184enQ2N2tqMVVlUHVoNVdZc1EyWEFHS1ZsZ0NNRmo5cjJQWTNEcEQ5XzI5cW40bTJndDAtSzl0UTJnakpEa182T3JFTzk5VC1rTE1yaVpOQzVLc0RSMzB4VlhmY2VhUnAweDJ4QTdHcVQwRQ?oc=5",
    "t": "2026-12-04T17:02:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Nasdaq falls 2.19% as Nvidia filing concerns weigh on Wall Street",
+   "src": "JournalArta",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRDJpRFA2eG91TjhaRWJlYnA1M2dHUW1INGZTMUdsVTBON1V1VDNDZ2xSZXd2TXRZV2pDSXM5eWtCMnJlREg2aGVCVGtGcXF2X1c4eFB1RDkyQ1hPUUV6VmZKSXlENWVFM1VCNW5wOFpEaE4tam9RV01wZ1pLYnhKd2FvU1hEZl9TRzZzQU9aM3JTb0pHOXJINkRhbEZiSUYxQ0x0UmlB?oc=5",
+   "t": "2026-12-04T17:00:23+00:00"
   },
   {
    "d": "2026-12-04",
@@ -224,17 +427,17 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
+   "title": "Inflation worries driving BoC and Fed interest rate hikes",
+   "src": "RBC",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2FiVnk4dkNHM2ZaUlZQdVNPYmxNc0R3a0F3WVlNQ2NKZ0EtM1pBQXVxYnpOREFzRnZzV3JxdVpJRVFQR18wS2ZfLW1MUWJibjZrSi1XVzJ0b3RpYXBYZjQ3aFlhYzhqTng2RmJ5WUhwN3lDWUZCczJ5alFocDBGZ1BZUzl0T2x5enJaTXhzQUlMb0tvNGNfMzMxOEwxSkRjdmlLZG1yU2I1Tl9h?oc=5",
+   "t": "2026-12-04T16:57:55+00:00"
+  },
+  {
+   "d": "2026-12-04",
    "title": "Gold bulls get the weak Nonfarm Payrolls report they wanted as jobs fall 6,000",
    "src": "FXStreet",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSllWMl9iMXFCSGJFVkY0c0tyY3FXVlVCeTJROG9XWTNZRzBtdHE0aTFNbjY0YjR2Sm5CLXd4RTBtbzh3WWNmOHpTSy1Ebkh3cVhkNjlpRHl1c24zcXV2b19KSjBDMlN6aFZ6TUFJUWhMdTJVUlpQU1Yxd0JUUi1ENmxGb25FYmxMc3ZCY2JjQWozNzJRRzJrMGt0R2J0eGpzZUstOFdrTm1yUnZFVXllRXc3bWRMM0tEc2Y4S2tSQnIyVE0?oc=5",
    "t": "2026-12-04T16:53:27+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "November jobs report unexpectedly loses 6,000 payrolls as hiring slows",
-   "src": "Fox Business",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04ZHJsTTFDZ1VUaUwzVFRJcVliMzN6UzdSa0VMUEJaUlYtOUR5NHBLVDBzenR4c0IyQXBta1hNODloZXk2VkowcmZEWHJ1alN3a1N1XzlBZ1ZRV00?oc=5",
-   "t": "2026-12-04T16:44:13+00:00"
   },
   {
    "d": "2026-12-04",
@@ -245,17 +448,24 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
+   "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
+   "src": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1QxUEpqam84M083UFVSRDhZWXVrMVBGMGJHVEF6T09wTVBDbGJTSmhmcEs4b1VnNEFsak1pNnNXb2k3X01zSHBwY3hwV05pbEdNMDdPX05rRkpIQ2FiVW1wY1JXM3IxYzVoRmxZWTlMdF96dzdCWGFJaWdqeW1kTFdtR1J0akNBRmhlYUxVUGZhbkcwYkxHVjh6dEJodnowbGfSAacBQVVfeXFMUHBGVmt4VHcyQmZmT0xkOEZxNVZXcWk3Wk02cTBGV0hfa0p4WlA1ZUVFZy0yR2NsWUZpdEFfUUhJM3EzVl8xS2lGWTY2MDg1QXdRdE95aVZmRFY0R0htVVBnV3VKZUFoRFBQNUpRNHdtZXJCVmF4TXF4RXdjZUgtVm9GYXFNQnh5OFZ5SjdfcFJDdlR4dFMzMHJ3YnpnUVpkYXlIRDJUNjg?oc=5",
+   "t": "2026-12-04T16:44:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Nasdaq slides as Nvidia, OpenAI fuel fresh AI jitters on Wall Street",
+   "src": "The Business Times",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDZjaHpvb3ZQeWEwakVBVXBzc2lvMUVYQXJMbjIzZHpQbEFiQklrMThUOVYyNHZXS2N3VXIzdlZCMDBCMEhXUEhrT3RSekZseGZsLVk1YWYzcVk2eFJfaEtEeTFXU3NtU2stYXZZWElDRExHemN1WUk3NkhRekFzc1JBdkJpdC1ZdE1Mei0xeEg5RGdGNm9oV0hvRXJUZUVFa1JyOXNkU0pLNUE3?oc=5",
+   "t": "2026-12-04T16:42:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
    "title": "Kevin Hassett Says November Jobs Report Doesn\u2019t Signal Weakness: It\u2019s 'What Full Employment Looks Like'",
    "src": "TradingView",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVE9KRmZlTE1HRVVHMkJmLUFvNXQ0TXhPMGNnaFkyUDJZbVhhY3ZyZFAzYTFRcHR4SGNSRGxuS0lPOTZCYWVoSjJoQVpUbjFPUG1XTUZhbUJjNEJua3hNRkFGejdBdjE4U1ZBZHJROWNFUDRadk1ERFdDa0hBNUl0NmFKQi02Njd3UjJiNXpwT202TDNHcjdQRWtGTGtMMzRMQ2NiS1oxbXd6R2dsQ3FCS1k0Z0FzVHkzeG90M3BEVGpKemVtV05ybWFucWpRS1J0MmV3MWljX1JVYVRfR1pQTGw3VFVtVjdDQjVWYWF6U0JIYVk?oc=5",
    "t": "2026-12-04T16:34:49+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "NYSE and Nasdaq Rivalry Shifts to a New Battleground: Tokenized Stocks",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHM4ZGJ1LUNTYWVmTVBra3pxU2tnYTZUbU9VaHlFV2RPN1Nvc0p5RXF1RnJISEFFS0NoODg3YUFXeUFZb2lEbEZSV3EtbGcwQnE1SlYxVjBmTGRGZVRSZEtRN2pCREZTWXBfdlpTYTd6U2E5VHVaNGdmNHZRQnlpcU91QzAzbHRfalZ0MTY0VFlhUUoyZ2pyOFRBVXZnWlZnZHB3eTJHS05USFdEUEUxdUZ5NA?oc=5",
-   "t": "2026-12-04T16:30:32+00:00"
   },
   {
    "d": "2026-12-04",
@@ -266,24 +476,17 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
-   "title": "Gold erases at $100 decline and turns positive after non-farm payrolls",
-   "src": "investingLive",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVnRfYXdDTHFEQ2hySE9TZGdWa3ZDaDUtRUZMRERDUmhwUWtZQ3hnSGxpUjBrNm90ZGxmanhqMG1EZ2p6YmpEVlBjZThLam14QlE4N0dQOFN3TG1IRmEwOWFvSm1ESmU0ZElXUm5DeTNmM3hDeW5tRm8xbHVKM014NU5TQzU0bV9ZajBKTWFZWFRmV3ZQN29kYkZOZXJzaTRyc2Q5a3M2N2ZpZUcy?oc=5",
-   "t": "2026-12-04T16:08:28+00:00"
+   "title": "Broadening \u2018core inflation\u2019 behind steeper rate hike",
+   "src": "The Financial Express",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2dlRkE1UHM5V3htT195Yy1zdHRtMDF4SC1FQUltcUlLRFlxZ0IwMG1EVXRZQlFMM3FwcndGM2tkSnJ2OXpnSGNqa2pjajRoZjFSUUN1SUptak9WM2Y2ajU1RVphbHJneVZJaWRoWW42ZWtDZzFNdHc2ODg1aE9KOXNSSEJGR2VDQ2lFdWYtM0lQUzlGTEVPTzJNaGhhdVJPN2JQQldJVExKdEXSAbIBQVVfeXFMT1g1TUlPM21BWXdiaHNjVXhwcXB1clhpcnhlYU9iV2hFUW5YVUNlYmI2elVheXlNSll1Z1BjRGNvSlgwYTM5cEtRaHNKbVVUTENYT1pIeFR6eEFyUDEzeTZ4cTdVWWMtblNvaHREMUpBa01LLWwxU01adDRvM0s4VUszb2kycEtkTWhyNUsyeUxvaGFweDNQYkpBemo4YkdWVjlOUjM2MTRBcWhmVWtFSTRSUQ?oc=5",
+   "t": "2026-12-04T16:17:55+00:00"
   },
   {
    "d": "2026-12-04",
-   "title": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market",
-   "src": "Orlando Sentinel",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YcVhNREgtMTFiZVZ4RWFiZmNFUW9teXBVSTkzNVpsS29DZm1RMHBxcHVoVzUyeEF1cWZScE1xV2JMZnpHLTR6b3RIXzZrVXd5YlJNRmdLbkxweXcyZXM5VVdBalBTSTMtbVliMkVWWnFPZw?oc=5",
-   "t": "2026-12-04T16:04:05+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Sour November jobs report isn't likely to stop the Fed from hiking rates next week",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOVA5TXlUSHdMb2lGQlM4VTdqNlN2NDFuUVc4cG5PVzlPNmxjTjNlc3AzVzNIQmZjaEZRY0E5My1MZXFjZjBlNzNaQS1BOEgwU0VmUzdzMk03eXRsT3Mwc3pvYkNHVjBrQndfcTdSMFNwM1ZZNFpiWXRmUU5DamgyZVNtSWt5Qk9aejE2RjFHRG0zMGZlMks1bVlSNVdyd01SYk5yTFlZTEdtODYxMFlpbnFBZWtpdmpsa0Q3bUdYVk95VFNUWklhNVlRbEVkQ2FqY1k2MmxIZ1pHb250VlE?oc=5",
-   "t": "2026-12-04T16:01:50+00:00"
+   "title": "US payrolls fall amidst weak wage growth",
+   "src": "ING Think",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03MVJ2SXh6WXlTNk80OVdHaG9MNFpScWZ2RVlCTmJRS2xDREpFQkhZek94Z2hOV25tTDdVeWtuU1llVFNzZW15VmljaDVEaG9UT2IyWXlldmRzV0I4YnBKcXpZUjl5MG9DdVc2NlNTZS10b0QyamQxTm9INjg?oc=5",
+   "t": "2026-12-04T16:17:52+00:00"
   },
   {
    "d": "2026-12-04",
@@ -294,17 +497,17 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
-   "title": "Dow Defies AI Selloff as Weak Jobs Data Curbs Rate Fears; Nasdaq Slides 485 Points",
-   "src": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45SzF0U3BCQXQ1d1YwZE91REVpcnpiWm1EVGZWcGhYVU8wTjVBRk9ueEZHRzkxUUNFWEV2WGR4S1lQMGltbE5DVGNpaWJUZ0gydjZPbDZYUW9fOHlrM0FFRmpvVE5NMXVLa2ljRTNwNUVhcHIzY2c?oc=5",
-   "t": "2026-12-04T15:55:00+00:00"
+   "title": "November Payrolls Fall Unexpectedly, but Unemployment Drops to 4.0%",
+   "src": "RealMoney Pro",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWGhaZGozcDRsM1dNVFh0SFZsM2MtZE5yZDlJeFpCX2xIN1ppNGl4YkhHdXdYbUZMN2VSUmIwMm5MSERVcVh5WFpPUmVkcWdEYjk4cTlzajEzeEV5dU8wRG92dHd3elNIQ0ZKeHRjQTU3SjY2X3VZczBEaEx6NWVPdVFzbTU5QnY0OUN3VlpBSDRVY2h6Z20xcy1vdE94LTAzLUxCaW13NVBhd2JycFYtUlZUMDB3QQ?oc=5",
+   "t": "2026-12-04T15:56:00+00:00"
   },
   {
    "d": "2026-12-04",
-   "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
-   "t": "2026-12-04T15:53:06+00:00"
+   "title": "Surprising November payroll decline won\u2019t deter the Fed from hiking",
+   "src": "RBC",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWGtGak9XWENBU0hGVzB3QkFNU1YxS041TEdrMV9PY0RXdVBlenlvTVVHb1FURmItY3FzbGJMWGY3VE9zcDdBczNQUTEwOVJ5LVZHWkxGbDVhQWpXc2N1RC1sVjdFalN6NFJxUFZ6OFlLTjY0d1hTYVluckxVT1FteXdrc2I2WmdSVmFLT096QXpVcW5LenFRNk55UmFLdGR0MUp4d1Vub0FZTzllcXJLeVdvdUF4QlZPSEZxQVJHbHdLX2E3UEFR?oc=5",
+   "t": "2026-12-04T15:52:55+00:00"
   },
   {
    "d": "2026-12-04",
@@ -329,24 +532,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
-   "title": "US economy unexpectedly shed 6,000 jobs in November",
-   "src": "Fox Business",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pelFYYjhJS3d3R3dQOWVhZFZ5WFI2Y1FyVTN2WG9WSXBBUUtWcTB1RUlFOVR2bkNZaUNwTEpweFFsVk00d2N6LVhnSlpEN0V3QzBNcW5FSVFiTEhxbVoyM2FMczNwNS1yclUtYWNZNUVoQdIBd0FVX3lxTE5lZ0J6RkpKZjFfZUl4YkNlcDZlMHZpNDhLRi1iYkg4Q2ZRNlY3TzVTekg5SDZSVDVvM00yZVM1X09UZTB5SkttZ3VmbHJQUVc4MmdwUl9JQTVnMVFTazVhM1EtVDd5T0Y1WkhCc1k1SGNlajBldUVF?oc=5",
-   "t": "2026-12-04T15:48:00+00:00"
-  },
-  {
-   "d": "2026-12-04",
    "title": "Jobs report November impact on Fed Interest Rate hike: What does unexpected payrolls slash mean for US Fed",
    "src": "The Economic Times",
    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSWdPUjRPckVZNkgtaVFOdU95Z3RQN1Rxb2VQYUNaWXdSWXdvaVdESzZObTNzNHU5dG5acDI1d3BlNXdCaUtGQ2I0ZWpNYlRBQmhmODd0V0JKek9nMEFHRllKYWJ6OVFtWHdnNjIwSlFpc2d3SllsazNmalc2MUZyLVJXaXp5Z1NYa0xGek96UldTOG0tMW9ObzlJV1hRdVc4MVJ3LTJjYnlpd2N1Z05FQTdxTFRWUlFtNVdRTEs1VUJoaDZxbGRLMFFSUjQxaWdNeG1rUmRHSmJGUGRNMWxWYmRoRlotQTdrNWl2bnFJVVBvczg4QVBRUGVIZkhNZ2Y2ZjJ4cjBGLTVSa1dDSkxzR0cyZ3lvMGlCZmZIT1B4ZjDSAaYCQVVfeXFMUDByQ0w1ZUNId2lfeERmQ0lHQmlOelNCd01xYng5UXNKQ0VyUFlVYnFJOUJpSnc5X1lxWHVwcVJpWjdkdU9wdzlULUpmT0IzQmVIRTVBaTZOcDVQbDY3UW9Meml2SS1mWmk4RlRCeE00dTZzb3JtMEJvdk1ONlM0cWtKQ2tCUkJMWWlDLVd5bE1JNW1DZ3prYW5RNkpRQ0NOY2lpZlVPMGRFRHlfSzVIV0NJUU52Wl90S3laQkRrRWxWTFZ6cG1HazBOSjdmQmJRVmNRb0MzRjRwRm5ORmlWZldqeFZkRDNsY2FYUUFIeDJHM2lZWTBLQVdSUmhhVVFjT1BVc0huOWtPRmo2MGtIckxIcThHRWhzRUtMUFUxa3Nlck8wZnN3?oc=5",
    "t": "2026-12-04T15:40:41+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFFJeG9CUExrZlRONjAwNlo1WXN0eTl0T3R3LXEwZUJoekdDVU04WG41RlU1ckFRNDNjOUtLUmVmUEhobmd2Njg1NHBiZ0l4V3BOR0kxRDYxNGZ5WEVmWDhiWFByM1Ywbjc2dm1UNS1HVGEwSE11bDZ3QkN1NzluQmxNTWt0M2Y5dzYzS1M0UC01cmIwenA1LUxlaWRQdV8zd0poLTl6VUUwVkhOWHRPV0NuUWc?oc=5",
-   "t": "2026-12-04T15:36:52+00:00"
   },
   {
    "d": "2026-12-04",
@@ -357,20 +546,6 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
-   "title": "Nasdaq slides as Nvidia, OpenAI fuel fresh AI jitters",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGpEajB6a1NWdzBSNENrTHhzaXBZRWFlRmFPdkdBSUlnSmhJaEpJaE40SkdNdTZFMDdUa2dIQ29MeGswZjF6UW0yajNQRVNLQ21YQm1hZVlfMF8zRzhYN1c2Uy14VFR4VDVjWlR1ckNCRDBGd2ZRa3Mtc0IyYUhZMjRMUTNJdkRuN1U1RW9xVVRaOHY5czhLTDVn?oc=5",
-   "t": "2026-12-04T15:30:21+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Steve Grasso: Divided views on U.S. jobs data as payrolls fall and unemployment rate dips",
-   "src": "Traders Union",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN0dScG9GZFoyMUFKQ1dxME5fUTAtaDlnQThCeVd6WXZNSlF0bC1HZ3psQmRLbHJpWm1UaTQyenpnQkdTUU1QUkZNa2w2eXZzTGZsUUxsaXJFOG9iMWoyTUxxOVVLWm45eUhyUFNDUnNmWXIwT1JoM3JHa1NWc0czNzlkQm5vUUw5dHpN?oc=5",
-   "t": "2026-12-04T15:30:14+00:00"
-  },
-  {
-   "d": "2026-12-04",
    "title": "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
    "src": "Barron's",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVFDUF9neHZnVmN3MDlXc2VHN2NYNUtrVlVIN3gxbUM4ZDFnX3RxR1JENG5HZkdRY1h3X1dVSUp2OGJITEk5Qm5DQTBvYU51dGQwU091enNTLXhKNGotcUp6X0xWSExSMXhua1Z2WWhjODJRWDlXWXdIbGJkdzdDV21nREZSTmM2MEE?oc=5",
@@ -378,31 +553,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
-   "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
-   "t": "2026-12-04T15:13:47+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "US payrolls fall amidst weak wage growth",
-   "src": "ing think",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03MVJ2SXh6WXlTNk80OVdHaG9MNFpScWZ2RVlCTmJRS2xDREpFQkhZek94Z2hOV25tTDdVeWtuU1llVFNzZW15VmljaDVEaG9UT2IyWXlldmRzV0I4YnBKcXpZUjl5MG9DdVc2NlNTZS10b0QyamQxTm9INjg?oc=5",
-   "t": "2026-12-04T15:13:39+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "US payrolls unexpectedly fall by 6,000 in November: what does it mean for the Fed?",
-   "src": "Invezz",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU01iRHMtODAxU1hCODdIcU1GdGNBbDBwSFRoWGpuOWk4R3l2M2E4al9SX2Vwc2s1ZVgwd1JtcWRGU1lDRDNfY0FaVXJQT1M2Qm9PYkFTNUZ1aVlsd3I1em91ZzRid3ZQYlB1cEtNbmJ1Y3BTdW5CT3cwSWcxeWVEUkRwVU1uaDVLa21xd2pEQVV6Q3RDcm1Wdm1uR1phY1FVeTJaM2hBbnI4YmV5TDc0eVNVRFduczNDQnc?oc=5",
-   "t": "2026-12-04T15:11:01+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "A Decade of Bipartisan Attempts at Tariff Reform",
-   "src": "www.wita.org",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lQndvdFFnb0pKLUtLQWJRVmdJTmhTS1hXa2F4REtreEVTNllZWjBYT1RnQ1lCR0hlQldVd2ZweFdsb3luWVFMek9vdUNrUTZabTJMbnBqbl81QWxnMUs0M0JqWQ?oc=5",
-   "t": "2026-12-04T15:06:47+00:00"
+   "title": "Iran Claims Three More Tankers Hit Mines in Hormuz",
+   "src": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdVVlYUpGdVg3OXp1eDRzazRZV3V3Rm5pMXZUTE5IX2lacWo2ekFqdEtRM0J6a1FvQWxwWnZJbHQyZXl5V3dqQW9VZ0NRLVE3MXcwWWQyMEhzMnFEcExveUtGQWFQZFBuQmRYUnFaWXlWWEh2ZkVQb3V6NHlQTTUtb0xNYkxzNHkzOHhWc19MRkRMZkNWRTZ5aTFCV08wX05aWkNkWkV6RFVCd9IBrwFBVV95cUxNWnFMOW5rUHhDbkR0NHBCNzI4aTc3VnlZSXVYR19qZC1GSTZldjFwbEw4WDVFcFRBQmllR3o3YlZZQXByVkItZmdDaHlGbXFDX0xFbEFYT1pCejN2dFJudUpPUTB5cnFOQXc2N0p2dGthdnpqQXBCQlVZdVA5VFVWb2V0V3dKa004MUhuMUN6OGl0aTliZkY5TGdvbTBDdWpQLUxraE1VbDUxSHZSeHNj?oc=5",
+   "t": "2026-12-04T15:12:00+00:00"
   },
   {
    "d": "2026-12-04",
@@ -416,7 +570,7 @@ window.MW_DATA = {
    "title": "Huge Miss in Payrolls, But Lower Unemployment",
    "src": "Mortgage News Daily",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iY1RSdXk2ZF9oT25hYndKemRXdWhRUUZfbTRUN0dBem8tZ3lmcVNBRmtqeXNKZXFwVXdHVnZtSmQxUHFXX0JqQXY1NW1JSW1CYkN0T1hSX3VkSFVGMnFyajVOeUJFbmdPeXBSYk54QdIBdEFVX3lxTE9CYzZiVGQ2bnhNYzRuVW9VNFAtQ1RSUF9NWXRLSW9xWGV1YzVXdE52ako1clpaUUJQUWdfVGNuMFdkeUk4aTVNM25FM3VtS1VtWTBaOGNYZkd3ckU2T2haTHMzZWZ3UFdjZzFXQ0RNVnVETFFZ?oc=5",
-   "t": "2026-12-04T15:02:22+00:00"
+   "t": "2026-12-04T15:02:20+00:00"
   },
   {
    "d": "2026-12-04",
@@ -448,13 +602,6 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
-   "title": "US economy unexpectedly loses jobs in November; unemployment rate falls to 4.0%",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
-   "t": "2026-12-04T14:52:21+00:00"
-  },
-  {
-   "d": "2026-12-04",
    "title": "A Surprisingly Weak November Jobs Report Follows A Surprisingly Strong One Last Month",
    "src": "Jared Bernstein | Substack",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ySzVVQ015a1RqVW9DUV9QMm1KY2h0ajlnVGl3cWVqUThfZU1sZjZabzdFZmo4Y0htUEJoTE12MmJiUVR0eU9tcGFucmRTVEwtZG1fN2hDMUtaUklQUWNDNjQ2b1lqNHc2UWFtLV95bzdqRzBr?oc=5",
@@ -477,9 +624,9 @@ window.MW_DATA = {
   {
    "d": "2026-12-04",
    "title": "Dollar drops after jobs report but still up for the week",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
-   "t": "2026-12-04T14:49:57+00:00"
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQm0tUXNJUjZta0tBdUduQ2drRUhPU2diSnpfelZkdVZpcGZKclpueDlSN3ZkRjY5ZWgtWWduWUIxRGh3dVdlUTl5TVVtWk5WUzVyY01hNmtmck1XWlRmejJNRW8zajBRSXRFZFZfRmRSNFNOR1BEU3lUdTVRbmZLeFpzQ0NjZlVWZjJrYTJYMzEwdU1leTVFM21ySF8tX1BT?oc=5",
+   "t": "2026-12-04T14:49:33+00:00"
   },
   {
    "d": "2026-12-04",
@@ -501,6 +648,13 @@ window.MW_DATA = {
    "src": "Business Matters",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBITjNjN2E2aWdTSnY3SnpCYjZoaFhqRUpHeTRGVVMtS0J3NlR2UU9WcFZYdngwX0RmWUtsV2FuTHhTSUYwdFE0V0NxWXNjeHZnUTBRTGtnQnJMZmJOTkx0VXotOVJmRjdmWjA3SGFJZGpVemRfMXI0?oc=5",
    "t": "2026-12-04T14:45:04+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Bitcoin Rises After US Payrolls Fall by 6,000",
+   "src": "The Defiant",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbWY3bTNXckdlcTlwTGZnWVlNLUcyci1NSW1kSDlwSWxxM1ZCVmk5MkVSNS15UklQQW5uaGhkSS1wdjJsdk5jaFhGeE5ZWllWMmxfbEczZHltZkRjVUxCRU9WbzFoQkRubENfLXlDWDlMSjZULWk2WWdxY1ZCczhDQ1dvQ1ZXekk?oc=5",
+   "t": "2026-12-04T14:43:39+00:00"
   },
   {
    "d": "2026-12-04",
@@ -539,10 +693,31 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
-   "title": "TREASURIES-US Treasury yields fall after payrolls show unexpected decline",
-   "src": "marketscreener.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQkpXUGxJdGJDWlMzTjQ5Qmc4OEZfbjlOb29mR0kxQm5UNjBVbEpkRS04MzJXN2t6RmJ0bl85U1A0UkdnRk1PVnl1M3BqZ3hLS0V6UGdLNnRiLTZHSUtoaU82Q1NaeUp5UEpTTlJDU2pBandQa3lBdE9BYndPbWJtTzBYemRPLXNJcFlKeFZDSEVmNU9BMm1sRUwtQWdsLXRSRi04LUFvdXZFakt0ZUxCY0pGUlR1clFaR004NHhiOHZ0cl9B?oc=5",
-   "t": "2026-12-04T14:30:25+00:00"
+   "title": "VIEW Soft November jobs report complicates Fed math",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcE4tR29PNDVLaXhuWGFrRU5QdzgwOTlQXzRNOXdObzd1TjJBZlRuXzFyZHJ5ZWNvd0doZ3kxZGZKaTdHblFpMmZYN3ctUWFMWmI2MFFRVXdkRTRvYW83bTlwMVFHdVd1cU1GTFkta1AwVGpjY25aOGRuSXlFcWlOV25laGZHdnVoNG5qU0hMN3Rzb2F5cHpacGlHRGw?oc=5",
+   "t": "2026-12-04T14:33:18+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "EUR/USD Forecast: Federal Reserve hike priced in, but what will come next?",
+   "src": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNy1LZzVPLS1qRnNOZmZ5anhUekJrNThjZjAxY0RtV2tCcWRSRmtHZGgzRG1vd0FTSWlxVDhLMU0xS2RYQ3VJeklwVjZoSDk1WGs1QWtEYnlneHAwSU91eGFwamhUZGRsNk42MjNJUmYxWlAxenNXT3Njbk5VNF9pYXp4cG1Iak5iX0RkMWplOHVnZTRFbkNfSmY0aVR5bHUxYVI4QzlETUFrTFhoVnluNUhn?oc=5",
+   "t": "2026-12-04T14:32:52+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "US Jobs Report: Payrolls Fall 6,000 in November as Unemployment Rate Slips to 4.0%",
+   "src": "kalkine.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRHBNZXgtYnJqZ3ZVWE5MR0JSYkQtUGNzYUs3ZWZ2RGpmTGtwUVZXVWZKVFhLaFBOZFVhZm9MREkwZ2VyWlhlVXIwUkMydFhSaW4yYS1YZlpfQ0ZlQ0hEY0pPT1I3QTBFN0duWjhCZmdRbTlYeWJfOXN6ekxiNXplMEpQR2hiX0pGcjNmZndnOURvSkcyTFZneGpjRVMwQzJkZXQyck83MnBZOEpqekVmb19qcWM4UWM?oc=5",
+   "t": "2026-12-04T14:29:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "US payrolls unexpectedly fall by 6,000 in November: what does it mean for the Fed?",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbWtNN0lLMlFjZE5KNFhtSTNBUG0yTWF4dXUwMXhZTXVmbExQMEtOdk1aWUc1OWhhWTFRVXVKcUhHMHFsVVNvN0ZMZWpQdXh4anhaRUoxWUhuZnMxaVR5YkxsUmpJNUMzeGZTRzQwbTFBejlaWlprNFRralBKS1JOQ0otVnV2ODFaLXRkclFoYWlXSFRZNWNKaER6VmJBUmtsSnpXSGR2blVtanE0US00dXpoS01yWFY5QnhLaF9MeF9kVmJ5UHVkUkpab2QxMlNmeUZr?oc=5",
+   "t": "2026-12-04T14:27:43+00:00"
   },
   {
    "d": "2026-12-04",
@@ -553,6 +728,13 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
+   "title": "U.S. payrolls unexpectedly drop in November",
+   "src": "StreetInsider",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0ItSEhndjlnNF9BMEtwalFheDVVOWgxblJ2N3JPZjhTVFd1WTcteVJBREZUOE5HMkxBYjZDWjFrcWJ6MFplVDc2NFBlcGtmemthM083OFpaVTZHY1pTV1BuRVpTSVBLRkJnUTkwYjMtNGlQZXplRjNhX3RNOS1wR1J1RDdDc2Z3LUdDUlhGRElERURwYk5pM2lETEhidw?oc=5",
+   "t": "2026-12-04T14:23:44+00:00"
+  },
+  {
+   "d": "2026-12-04",
    "title": "Hyenas vs. elephants: How can middle powers come out ahead in a trade war?",
    "src": "Phys.org",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VWEs0cFVRc2hLa3p1enNhSlhHczhJWnh5dGFjbi1lZFlhaHZLMllua3JzSExkbjE4bGxiOTJ3OXhLZElnYWJUMkNnYXk0bHR1ZVFJU3hqbE50UUhPWmJuMFlCbENFYU5zOWtZaG53bHdPV2ZsQnpPSg?oc=5",
@@ -560,10 +742,17 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
-   "title": "November Jobs Report Delivers Surprise Setback For US Labor Market",
-   "src": "tippinsights",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2ROclAxZE9tTjBzWTJ2ZE5hR0dORXRzX2hsYzNGTnFIa01TRjNFbmNHcDdrMnV6bW0tNmpIQlA0SC1SVm5GSjdQRlo4T3Y4WEtjRnFKaWRFU2M3ZUhubWFXTWpnd2k2bE40TEowUUFZQ2tCU2s4eHdETTVNZ0N3Mzc2S1ViWTJQMG45d2hEcjJURE1jQmo4?oc=5",
-   "t": "2026-12-04T14:18:34+00:00"
+   "title": "November Jobs Report: Payrolls Sharply Miss Estimates",
+   "src": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTUx2bjhNM1hwN29fMjlhOW9VUTZjZDdzalUyMW5UX1pDeU9JckV3RG9feUJWQUFnakdDRlJxeUI0bkxLamM1bDFQSWRjVVJBSmFHS3F5R0RiSHBTUEtLX2JLcUptYm5raFluLVdyN2xWZHpQU0NDTjhWXzFhUzlibFBORU1zLUpKczRycUxkdDVGcmk5ZXFiWXlCVkxSZmhDRUsyVGw0NFc0d1M4eDZjVXd4M1ZSS1RV?oc=5",
+   "t": "2026-12-04T14:19:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue",
+   "src": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYXYzeTN0cUI4SkJiNWFITmdMVDRZZ2lLekltNEJXT1dkaGk4d285bHI0TEhNbU9FdDBkS1dnb1h4b2FWdEdlOWg5QnpJX240cGp4TXZjN1lKMG5aSkRwZDUwZzJYNTZYYk56UnRGekRHSGlPX2Y1bzF6ZGZMYW1pNzdCRzQyZUlqeW1RbGUzTTlSNThUVDNsSmhvY2Z6bXA2VFZObldJTHpsajJtdTRqRUdwcnVRUmU4R29ueVRR?oc=5",
+   "t": "2026-12-04T14:17:00+00:00"
   },
   {
    "d": "2026-12-04",
@@ -577,7 +766,7 @@ window.MW_DATA = {
    "title": "India central bank hikes policy rate to 6.00% on inflation risks",
    "src": "ICIS",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZUtIY19EMVFyNDhZcDRrVy1XaVpSc282aUdocVpUcE1vSlEzd0NfNHp6OFRtM3BuWGRNOVZ5UEdFRHptMFZfeHUtX09KR2E4amU1LXFWWW9sZnpNWVRNdDFZNlowc0w2elBGeV9uclp2Q0FIeXpvemp2RkJsYWRYdnh5TWZnN1JjeUJsMFlnMG5pVWRIUWcwR2gxNTRDcC1YY0d6RlRQM3dnRUI0SFZ1dU9DRmJhaHpLRkZSS3ppalF2V2kyR3c?oc=5",
-   "t": "2026-12-04T14:15:00+00:00"
+   "t": "2026-12-04T14:15:29+00:00"
   },
   {
    "d": "2026-12-04",
@@ -588,10 +777,17 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
-   "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
-   "t": "2026-12-04T14:14:00+00:00"
+   "title": "November Jobs Report Disappoints, but a Rate Hike Is Still Expected",
+   "src": "Kiplinger",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb1cyNE5oRC1VYmtaRzU5akFRekpHRm5IUEFtOVBzMWxoZ09aRW9QYmlmZ1JxazFRenB5dWctTVZtSGtzZ2ZSU0cwaFVYVG1rVXduWm9CZG9jWDJjX1lxQXM3YzFJclVoODVjRlc5cDNXNDZyeW1lS0RMT2RNdGdNcV9jX3NicGFidC1wTA?oc=5",
+   "t": "2026-12-04T14:14:26+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "Breaking: U.S. November Nonfarm Payrolls Fall by 6,000, Missing Expectations",
+   "src": "\uc870\uc120\uc77c\ubcf4",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc2YzUjZHa3pmRTJ1T2tvbThmcjBNODVkX0hSVUt4d3l3OWpvSHZWa3hZaTNqMWxkYVhOWHRfYWpxYVloZ0FadW9KZXBmcEJOZDNHSzhER25yTTd5UmZ2OHZoYm9sbmlXOTlVY1J6bHFzdnlZRm91T2p4WDVFR2NYS2xYTmtwQmhYWGhpMmp3?oc=5",
+   "t": "2026-12-04T14:12:01+00:00"
   },
   {
    "d": "2026-12-04",
@@ -602,6 +798,13 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
+   "title": "US employment \u2014 November Nonfarm Payrolls Drop by 6,000",
+   "src": "The Korea Daily",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUNmMwNUFTNUg0YzNUaVBkQTI5YlpEaWdHb2ZhenJiZGdKQzlhX2poSy1DSnJWZ3pUT19SWEhHYlcxODdQVTNfTnlvRXFXSF82bzZkcl8yRE8yQUdINkNHaWs4UE1qdUU0VjZORnk1SXZaWTFIWEdGT0pjRQ?oc=5",
+   "t": "2026-12-04T14:09:46+00:00"
+  },
+  {
+   "d": "2026-12-04",
    "title": "U.S. Treasury yields fall after shock payrolls contraction",
    "src": "Investing.com",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPejlqR05WYWlZdk1EVGJhNElRS3dCTzBSaTdNakozYTV0WWV3OW4zRDdCWVhRTGtsVHMtRjhiSUNKS0ZMYjdyQ2xfbGY3QWN3NUZVdVBqVjhaRnNZc21tZHhRM0VOTGpPcm1wMUVsZ0xwWTFFSDVpWF9LVXJId0lfU2d6M203MkNfLTBLbnlfQW1sQTZjY0t4Y2RpVGVXYU5mNTF5T01kdWFabHlZVjYtUUZNR0FyNlVVZFR1TXpQMA?oc=5",
@@ -609,16 +812,9 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
-   "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRGhFQ0lxZjdPcGlhT1NvY05rdHRjWFpIUGcxWDhMRGlEcjEzMXY1X2J1VU5FSDJlT0Q2bmZ1Zjg0MEdxV0hxakNGREZTRlZIVktTWkEyaFlUUEhsR1plcEgtcWRaa2hnMFRUZWVIb1F3N3U4aktFdGgxdFMxOG9BcDRwMG90RTVqLUt4eGM2MVUzNm1JZDF5RlpMRkwyRTNTYjBSWHI1dGZINzNBS016MGRkYW5BZ1FJcjVSbDNTRWpFZw?oc=5",
-   "t": "2026-12-04T14:06:53+00:00"
-  },
-  {
-   "d": "2026-12-04",
    "title": "Treasury yields slide across the curve in response to the latest payrolls data",
    "src": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb3RyZDFRSHBOTlhUUU16eGFXUDI5Q1BMNzV1dDlnOVdFVl81YW1Jdkh1X0ozdWFzM2Z4NzJUMXRGbnM0V1lTT0RGcFFGalY3dUQ4ZzMtaWRuZ1dWMEk4bnEyU2Y0S1JHeC1WT1g4VzhITUtDbnRYWUdzM2V4Y0pXb1Q3ck53RlNZdnpiRFdONGhheHBESXNMdEFNY1JJUzQwcXdnU28yUmMxdkVjbmxIZUhuTUwyNGs?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTlQzdmZSU25CbnlqakVxVVlOaXU3MnlPSWZQTlpraW8xdDJkZzk1YzJnWE5UQ3BJcDRLLVM3U3VGd3hwZFBHRjJ2dVpSRElrMzB2UmlSWXVTb1RHU3Mwd3RZMDl0VldNcm1BZkFKMndKY2Fnb0wyTktHZDh3dkllQnBHZXdWbk0yR2VDYndoc0NHalZReHF0Vzd1MktsS0NxSXpwcmJud1pSNEpGSS0wX2JiMGZsTFl6ZGRkZGF4M0J3cm00XzIyc2xhZjJRd1ExaUJFUDhPXzVnU2pFRnlhWWRvQThKUjV5ZzFRRllySWdsLUVzbGJZNmtxLWZ2MU41Nm1sVzZ6QURSY25KNkE?oc=5",
    "t": "2026-12-04T14:06:41+00:00"
   },
   {
@@ -637,6 +833,13 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-04",
+   "title": "US payrolls shrink by 6,000 in November, defying forecasts for a gain",
+   "src": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FZ3lka29PYm9iUzFZSXVTS25ZZ19QRklRUHRLNV9QbGUtdlhua1dIWGN0OENDek1kQmJCdHpwSmFLMnBKYi1hWXhWNVNPdGxJa2dvcGRaMnNNX0RfR2pkM1Zqc0hLZXVvWnQ1cU10VXlNdHR4THc?oc=5",
+   "t": "2026-12-04T14:05:00+00:00"
+  },
+  {
+   "d": "2026-12-04",
    "title": "Wall Street Is Moving to 23-Hour Trading. Why Patient Investors Can Shrug.",
    "src": "Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUF9oa0xtcGdhMHB5Wk1ZVEExYS0tdG4zNkZqNVFvZXZIZnNnZkt0dm5UaFpLcEJHTEUxM0s4RzFSWXREaHJWN2dXTDV4OWZxRndyQ0dFYkl2VUk1LURWeFBXUmpjY0djVTRuQUNHZFJMRjN3R0N2UVJjWk84N180TC1hS0JDNFdrbmVrdWpvWDlfT3A5QUE?oc=5",
@@ -648,6 +851,13 @@ window.MW_DATA = {
    "src": "American Banker",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMEVrMlhqU1dwdWVFY2lsVW01SUNPRHdacXFoVlZxSHVnS0hWUXhKWnhzRzRsd0RYUnlKY2NhWUVyMjlHMm0yYk9HM1JGSTd2Y1FfMGJXYVRfYWFSeW5DTW04ejhka3JvcDZYa0p0eng0LVJCb3l6eUdwNzdkYURWZWdjdG5fUHR5OE1GVkhrYUtJc0Z0NmhDdXo2WQ?oc=5",
    "t": "2026-12-04T14:02:27+00:00"
+  },
+  {
+   "d": "2026-12-04",
+   "title": "U.S. Treasury Yields Fall After November Payrolls Unexpectedly Contract",
+   "src": "PrimeXBT",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOURmbDByZVlJbnVpbm9RX1JHeEdCYkd3Mkh6SmliNmFIcG1Gczk3NzBCMXlPMTYxbmN4OUE5aDdkcDZVVS1RYk95MXhkV3VJSHpGWnUzYnhmajNpNnBhMDJHY3dveTA2XzZoY3c2UTlSU3YxU1N6Q2c2UkNRcEwtUlFrSXR5WnBaek9kQ19WZ1FNSDM4Q1cxMTNnQ1g0Zw?oc=5",
+   "t": "2026-12-04T14:02:26+00:00"
   },
   {
    "d": "2026-12-04",
@@ -676,225 +886,15 @@ window.MW_DATA = {
    "src": "Stock Titan",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRNEdneE1kbVVCTDJvNzNOeTBvRFMxZ2RVU0o0dGZGWlBpRXlLQS0xd1pBOFZ6YU9rMUU2RWtMeG1rSGxKeWVEZlNzaGdpenVmWnVQSDk0OTBadkFvQ0swV3hTWnU5R0VTWXA5S01n?oc=5",
    "t": "2026-12-04T13:52:24+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "US unexpectedly lost jobs in November, report shows",
-   "src": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSEszQTRUZkJyZUlIZ3J5TGZNYkNudVVWRHBkZWZNaklibDNLbFZzZXl2Tm9tYW5aajNHLW5Hd0lJNktEaXphazZ5QTJwbGk3XzVpVDVXWk5KSG92WnNGdEJidGtMVU9rOGE0ZGlscF9QdERFcTNzYTU5dmdhd3NYUDVBYVlyaUJqNlh6SXNneHJsNWcxNU9VXzVxdGNYMkxZdVdoOEVB0gGrAUFVX3lxTE5MVEtLSkd3bGxyRkZBVzltbUQyc0xTMXJVdFMyV0ZpMGg2T2JqR3VHUnEzM0JjOXNabnNwdWRLQ1dzVXktRDNpbk1xZkVPaENxc0UyX0phRW93SkpDdUphcXpHM1JCTVQ1RHIzaVdhZkQ2S3J4SHFaZFRYbWRnZjE2LVlJRXJIRnZ4RDZudERZa3Q3bDlPUDlyNDF2U25nb0xycVZHa3JrdUtXTQ?oc=5",
-   "t": "2026-12-04T13:51:37+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
-   "src": "The National",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2VvYmlwbE5maXRad3RGdEhZSHlCUl9hZ2pMMjhlNmdqQTVmY1JPX3Y0anFnRUVmQTN2UkVOYW9jN2d5REd4QVM5NjE4MjBWX0pKNUV2QmU4ZVl5WGNDZWhhcENlZm1pSVFfTW96dDNjOVYtQ3ZUbjJ5UjNLdDFqcHRiZUJ3bjFZSUNDVllaaHVaOXhVcS11M1NiTG5DRjlUTl90bVppMEdRWUZqdm40ZnZIM0lZTDdlYzVUdGpJWjRqMERHR1E?oc=5",
-   "t": "2026-12-04T13:49:45+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "November Jobs Report: Payrolls Sharply Miss Estimates",
-   "src": "Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTUx2bjhNM1hwN29fMjlhOW9VUTZjZDdzalUyMW5UX1pDeU9JckV3RG9feUJWQUFnakdDRlJxeUI0bkxLamM1bDFQSWRjVVJBSmFHS3F5R0RiSHBTUEtLX2JLcUptYm5raFluLVdyN2xWZHpQU0NDTjhWXzFhUzlibFBORU1zLUpKczRycUxkdDVGcmk5ZXFiWXlCVkxSZmhDRUsyVGw0NFc0d1M4eDZjVXd4M1ZSS1RV?oc=5",
-   "t": "2026-12-04T13:45:49+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Gold tumbles ahead of US Nonfarm Payrolls amid tech rout and US Dollar rally",
-   "src": "www.tmgm.com",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcU13MXhBYnFZM0FsT3cxaXR4eVczcmE2OXBCUW0tcldlMEs2aHRhQ2JaVW5YM2hWR2dRbjJaYUlEcThKcURSSlBweGNQQzNNQm1mV3c2d1dCMGJVLWlZR2NjeFp6UHYwT29aM0hmbnduaE00elpVd19leDE5alpQcF9QV25NMzhvZnlfRXZzY2lkYVpYdEJDN1U3MUZsbTVpN2pIMmFIaXhDMTRYVDFKeFdhTlJldHZHRktuVm1IbzFHa2VGeEptZHhTUjVqT3F0QnZlRjc5cFMyUQ?oc=5",
-   "t": "2026-12-04T13:42:19+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "US job market stalls as payrolls shed 6,000, unemployment rate eases to 4%",
-   "src": "Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15ZHNmMl9ySmJwSjFxM3lSRlcxRk5UbFIyc3pRMVNDeFl5a2RQNXBpSTNPalRQUnZyNnl5a2UwelFzSktoZ0RremxVMzRqeThfZEF5R3R4a25KX3MzTVVKang4RXNLSWZzd2dpaVpUNA?oc=5",
-   "t": "2026-12-04T13:41:12+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "November Jobs Report: Payrolls Decline 6,000, Unemployment Rate Holds at 4.0% - News and Statistics",
-   "src": "IndexBox",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbEQ4Q3RjR1BvNU5pNEdJcHo2UTctWmpRTWo3NnFGUlpUZUFINTh0M1NkcEtRWmFpS015dDNTQWZjQXdYQkU0dVF1UEh6UWZQTG1OVmJIdVU3NmZLeHNZR2U1V1lKeS0wejFUVDk0aXA1TFc0d0Y4SjNBd25pNDlQMU9nel81eFBZUm5PbUJCUkRnOXIzRUI2NkxnRmJMZkpjMFotcTgtSVk4VFBm?oc=5",
-   "t": "2026-12-04T13:40:42+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Breaking: US Nonfarm Payrolls decline by 6K in November vs. +90K forecast",
-   "src": "FXStreet",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZjh2RC03dzhVNTZtaFJuRm9sTXpFMVFGNjhWcUs0dUhubEdrSXZ6R2dPcWJMa2JfOURnVlRrT2MwZUFnQklXWXduSU52Qno0RTNHX0NLWngxOW9jWmtMeWtFbmxVLTE4enBoUm1VM3N2dllydlNsaU82ZHA5Xy1RZUJPNllCSlE3VDlES3hjanVteGtkWmc?oc=5",
-   "t": "2026-12-04T13:37:40+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "US Treasury yields decline after nonfarm payrolls report",
-   "src": "Breakingthenews.net",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUNFNFpqQjVVWkRzaDliNzlPS3BMSEFkb3FzekNBbmZhX1BRVlNnUGgxYmpTVDRUR09ldFloMEM3bFdUZ3JDWVVLLXpEaGZQanZra1dWRC1ZV3Fubm1NcUZsNlNUVjNRZF81di0xM1lySlI0OGxhMmpsR1AxdG5xckZZVTQwbW8xVVhSV0FQem9jeU9zOUNvRlZxWkdIcWVuQUpr?oc=5",
-   "t": "2026-12-04T13:37:00+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "November US Jobs Report: 6,000 Fall in Payrolls, Sharply Below Forecasts",
-   "src": "Morningstar",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2ZYdWNBcFVtYjRBWENxcHljOVcxSk5GSGl1Q1VxVzdreDhmQVkzLU9GdmRfMTkwdG4ycHdOVFl5WEY4bkJHMlktTk00bXhmdzFzSXU4SnFFTUpPdVV4NmNCWVhaVUU4OXJ6U3NHS1Jfd1hkSTA1bFhSRlhaa3d4bnh2UEp6Q1R5dm5lTnlVSjlJdlZUdjhqTkh4dVkzMXNvWktyRg?oc=5",
-   "t": "2026-12-04T13:36:07+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Gold Plunges More Than 2%, Ounce Falls Below $3,700 as Dollar Surges",
-   "src": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55eFpud0ctZXVxR2J6NnY1M041QjhfNzd6cUtsb1pxSTBvdDdFQ3RmVUJheWRsdWxGeVpFLURkYlBlckV1SDdiZVVFLV9qdldMWmdZTWZWVTJEaHJydG9xcG9jLTdnY1g4bnl6NVViOFZET1lCanc?oc=5",
-   "t": "2026-12-04T13:35:00+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Nonfarm payrolls edged down in November, but so does the unemployment rate",
-   "src": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUno3X1k5TDR5QW9MTHR2TzBtRXJCaEZ6eHh5MDJsZDljQzJKbDBUbzhLZjNVbjRvaE81bTVjdzZOLWpFRllQUlFCenRYUWJzc2pMUFpCSGc5aXhyLU9kaElZcnZ2TFdUTUQwMDNyV1JtTndkLW13SFlROUJtX3lpN3V3Tm9WM1FIQWJsSks1bjZlUXF6bjl6enFrd1ZfMmVNWGtQWFNOamhmbUh3empFSjduTTVac01UT2c?oc=5",
-   "t": "2026-12-04T13:31:34+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "US November non-farm payrolls -6K vs +90K expected",
-   "src": "investingLive",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM2ppZUdJUmp0OXZPQ1JESEpuOTEyVjdzYUNuTWNMYmxWTVlxdVRDeGtLNUdtRm1xZzdnV0h1VTJndDBROG5kNmM3RUJ0TFhOQTdBU0JDczRraUtYUTMzY1JUWTBDOFloZFpFY0sxaFlmR1JldHBOdWtSTkZuRE1DeEQ1ZXJDdw?oc=5",
-   "t": "2026-12-04T13:30:13+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "src": "CNBC economy",
-   "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "t": "2026-12-04T13:25:44+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Citi Raises Brent Forecast for 2026; Sees $150 Oil if Hormuz Disruption Persists",
-   "src": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk5UVWpBQWFNVy1reG1ZeFlEdlQxcWlxWkMzTFNfUmFKdVFZaWRqNm4zTFo5V05Pd2o5b3hpOXNLeWJ3Tm9XdzR1aEk1VWd1S29vaW1GUVZ1OTU5c0hsUE5fWnhUV1RoakRubVlGcW14cHBhaER0VzZmeDVFNGZkeEVUb2l6WGhtTVlBUXBMTFFYNkMwalRYZmYzQUItWEhDLUhiVkdaOFBoU0Q4Vnc?oc=5",
-   "t": "2026-12-04T13:22:03+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Locked and loaded for the November edition of non-farm payrolls",
-   "src": "investingLive",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVUhDbnhhQk1zUG5BM0NuWTZBYlVhcHFwSk9URDNBQ3BKdXF4S1YweTdJRl90cl9IVmZJRnZmVVNha2JsSGQ5THBEeVdGLWc2MTRzZjVTUDZ0UGxNWUMwbHB0T01yLWhyVG9qUmZXYUhGck1XeVZiYWM3SEROMDY0akNlT0lXZ2Mya0k1RlNfRjJQOWFjWWxqRW5fTQ?oc=5",
-   "t": "2026-12-04T13:12:11+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Gold price today in India: FXStreet data show prices lower",
-   "src": "www.tmgm.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVHNJYmhzdEFzVFVoMjN4M0hqOVBtWTdUalppRGYyVjZPQW11VFJWcXhHX1RIZmNUakhIRXQxYTZIcEcxcEtfYzVlVEVsT2J1MmctZHlVWFVLRHVFcV9Ud1hMZXJRMW50QjVFQWprWGg5ODJYUGFabjVsY3pnVE5GWnBQV0IwSlRPeU9MYWpaRlBpTktSU1pWUXFpN25ydGhvN0FoUXY5Y18yMW9MWWZBTGV4S0F5MHFpMkVuUWowaGFIQnNNenc?oc=5",
-   "t": "2026-12-04T13:08:27+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Experts agree: US jobs data may do little to shift Fed outlook",
-   "src": "www.tmgm.com",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNem9ad1BPMDZJLWZqRC03NjNDWU5DQUZYVnJsRVZJbWpJUGNJS3lfdnZiNDhpMEVvSk5xRWVpbDBCajVTSjhlZ2RsakhVZzhRRnFQUUtqaDlQeUhFR1FmblZoWENMNkhFNUJOeFZhZUxBUjNVbXpSQTRCcHJVSHh0UHduNkk0R21iMXFvTi11Zzl2OFNGUXVldEJoRFpTbWNTMlpxTDIzTjJlRURXNldiRVE4bUYwMnJ2MndEUk1HUGVobnFPV0o5NFBn?oc=5",
-   "t": "2026-12-04T13:07:29+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Dollar Rally Hands Gold Buyers More Upside to a $4,500 Bank Target",
-   "src": "Crux Investor",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeEhWeDRBVzNvNlpVZzFtcTN6Nl9wMW5sanA1TnZHU09Jb29GX1Y4M0s1aFVJWXRiUE1ZaUV2RndPRG4zMkh6RVVPM0pYTV9UQlFxb0g0QnpUYUFTRnVFMEY5NVBZNE1VR0c1UTN2SjV1VjRxOWtQbF9FbHlEVjBHWTJwSkU5UlVKZUVOVkh6UldGZGpRU00wQ2ljZWEzNUJ0RUE?oc=5",
-   "t": "2026-12-04T13:02:17+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Anthropic Stock Hits a Record as It Gets Fast-Tracked Into the Nasdaq-100",
-   "src": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWNCQm5abkw4aUlBeDVfX0dXa2JFU2kyYS14QkVIczc0YnVUNGp0R0FWMW5rcUNZRTkzeWIzMTJfdU9Yb080enRIN0RXQjRXS0FYUUtZMTZzeHo2SHNwSWNKMUUyb284dVM4VF9jYWhaOHNObzZ3VW1kSmlsZEpITmYwaEo1RmV4d1hidE55UTYzYzdsMlZDeXg4SUhzbFRoRlQ4c1BDbVBQTnVDS1Jqa2NwSmdYdTBF?oc=5",
-   "t": "2026-12-04T12:57:00+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Signals from RBI: Buoyant economy, stubborn inflation",
-   "src": "The Indian Express",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM0piMUpGcEE4U0dPcUdhMEpYb1UzMEpRbXFValNVUk9SbTlWdnAwNGo3Y3h2ZHBVT0xZMzFZdWRmZm9TUnVObldrcFRMdmc3OUVGZ016dWxmWk55aG1udVp4V0hWRElKRzVXRzR2Y3FPWVVBRkZyR3AzLWhUSFlqVGo4ZVQwQmI2QmtGR1E0bTcwY3dlcmJUWGw2LUtvbGJiSDZhY3VqUWNQa0NwcUVJc005TVNSYXd1ZUZGX9IBwwFBVV95cUxQcndLaWM0a1BRY1AwbWhPZkVHVUlnUjd0ZE5NYVFha0FObmtfT25yU3BWcXdxbGJjd1hsbHF4SWpjdmM0OGNZQV9hV0E2cWRYWWFmTUdFVHZad2JWbWptZUVWUTRVRmMycFNfcnp5bmpnMWdVdEVNTFZOWHRFS0ZMQ3MxMHFHcjNWNndDelhzdFRrVzF2Z1pPLXFsRUpfVUJNcThIdUszM2ZhbDBERFd6ejBuak13OWxDM1JLYnhrMEJtNlE?oc=5",
-   "t": "2026-12-04T12:53:07+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "US inflation slows less than expected, lifting rate hike odds",
-   "src": "AFP.com",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRdHA1dDB2T1Y2MWNnbmRKcmpsdWVrZ0p4cGdQZ3ZoaHh3SHZSbDVpMDdveVZVQ0xpeFhjNGZudlB6MDJnanBndDZ6bw?oc=5",
-   "t": "2026-12-04T12:50:08+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Why softer US payrolls may not derail the US Dollar rally",
-   "src": "FXStreet",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcDViRG9rNEdiWjU3enRyQlFocXBiZ3JEYUtBZFE1SFJyTURxQmJQWFFMQk5hdDZNc0h2YUZ3cFZ5czk2SnRQNzVaLTdMUVd6VzFRZkg5YXVfR09zT01COW9oWkxaSDdBdU1aTkt1Z2NGUmpNazQydDZNMFI0Y25oUW1WaHZQSENfTjA0aHJKbVpYdlJ6Sm5yRlFTYmZUcUlGcTdJYmthcw?oc=5",
-   "t": "2026-12-04T12:48:33+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Firms raise year-ahead inflation expectations to 3.5% after Bank Rate rises to 4%",
-   "src": "Financial-News.co.uk",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkplVHNSMkJPUzEtbDk2dzlrRHR6b1R1NE1aSzdWS21NWjAwR1lpRkxXNlVfdWJJTVh4TWhQOFFiUzNpYUxGOUxKTkI3M2libXJ2R3NCWkZOZzNoV2Y1YjJxaVpfeHNqaTFqMVo1YkpaTmM0ZlJ1Y0tfVFkySGJvNERhYWF2d1lRREItVV9jVGhKTS1sUnJn?oc=5",
-   "t": "2026-12-04T12:31:24+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "US Dollar: Payrolls set to support Fed hike expectations - ING",
-   "src": "FXStreet",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGdLbmZKOExDWmJJbmlWZ0pBdEpPME1JcnVCNkI2WEgyb0pyN2w4STBEUEVvZnNMSDk3YXpMWUROYVdKaFUzQVZpSWVKTXRYcTVZZjY1T3JIeWtlMG9zVW85RTNtRVJ6UFJ3WHh3bmJBeGVHYUR4NHQybFpqYVhUNTNCVXN0cmd1RXF3aE96QVpfTGVJNW9PSTFzcXBIcUdSbV83WA?oc=5",
-   "t": "2026-12-04T12:28:42+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Treasury Yields Ease Ahead of Jobs Report",
-   "src": "Briefs Finance",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb0hWTXNpMnJfRk9ZaG9fclA3TF9HQklPTWxodFM3S3lGWjEyZGhrOHN0alBRRlZ0Nm9ZNXgzMU1kRHdOZ0JYZWFyQmNIcG1vSzBGcGd2V3hSYWlxVmVTQ3d3QWtKbU42aXh4d01taEtqQzBWeWF1OTNRbHdZMFpYMUNVVVBQajdPN2ROTA?oc=5",
-   "t": "2026-12-04T12:26:00+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "U.S. Money Market Fund Inflows Hit Six-and-a-Half-Year High as Fed Rate-Hike Expectations Rise",
-   "src": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdDNpQ1NKSmR4REhoR3hVSUVsN2FsZjU0a0Z2bkdIcG90cno2QURhWlFwR1JyeHBDNUJtc2MzQ0lsMDhNZ19lejZ1bXVfWU10QnNNMVBPRFF3TXBtUWZBY1AzZ09uRjBhMjBBMFAwRjBkem1rdEtWczZwV1BuZElWeHY3VUw4TTZ3Qlk1UW5xLW1XQ3JmSHc5ZG41ZkpwRlBoSEdBV0w1TkxKeF9ReDB5U1NnTEdpcEFTUUx2ZUVXbWxfblphdjlpUGVYZW5YRjVPZ0xSbEVzbjFZcXV1WnlWcVNNcC1ZWEZ2TVZhTg?oc=5",
-   "t": "2026-12-04T12:19:55+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "US money market fund inflows hit a 6-1/2-year high on expectations of Fed rate hikes",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDFIOHNTbk90RlFpS0JGNlRLTEJHOU9nSHdrbGZjaTlrajdnenpHRm40WmxkX2pxOXhtcVEzS1d1VmdCUXNNWGxMU2M3WGtMT1VrVWNES3dWekcwbms0NExBWFg0RlBMRzBpaGV5V2xpNDNhVXhzYXZIODM5ckhpOGw2SWREeGwwNjJ4RnNvZnlCOUJHLWFzNnp6TmcxRFFYZG8tX3hrX1ZvN2V2dmIzUEJ3aWZjT2ZkY1I3cA?oc=5",
-   "t": "2026-12-04T12:14:19+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Weak November Jobs Report: Payrolls Fell 6,000 as Labor Force Shrinks",
-   "src": "Briefs Finance",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmFORlphQmdsZE0yUnBKNk1nTTBTdFI4MXZjV2hLQ2sxOFpnd3FOMkNMWDBlVmFvSk03bnE0TVBEY2E1bmc1aXZSNUV1ZXQ1TWxhTW1SXzJaMGVMdGNLYnhTczFBQUVoWkJndE1pc3RiODVKRnBQWGlrVk9VSEhaZHE5SldTNGQxUGVZdG1VTFZaUQ?oc=5",
-   "t": "2026-12-04T12:12:34+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Trump\u2019s proposed tariffs are the same ol\u2019, same ol\u2019 for U.S. farmers",
-   "src": "The South Dakota Standard",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUNRaktYQlo3ZDQxa3RJcnM4LWxhajFfaDdCbU5RUDBzYkhCNDduMmpxNnhJVVZESUExSUNMMXN3YUZQM0lXUWQ2ZGpfOFVocVp2TlRoWUt2UnFsRFhXV0RBMFByalR1cEIxOEpScUU3R2tnX1lCQUV0a1F2a3pPakZaQzdWeFBGQ1ppRVhqTTFRYk1FUFRYbjRINkhKMmJsb0N5MjkzNTlpdU5KN2ZKRU5BRGVKdS1Qejhj?oc=5",
-   "t": "2026-12-04T12:07:29+00:00"
-  },
-  {
-   "d": "2026-12-04",
-   "title": "Gold plunges as tech sell-off and US Dollar rally weigh ahead of US Nonfarm Payrolls",
-   "src": "www.tmgm.com",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcWdVVEtnaDF6anlsYXFvN2FTWXFUMHFFUkItcGNtandnVVlYYkd6NHQwR042ckhyNlNOWWNyWlp3Tm5yaFRpMHZUcnRvdGl2ZHVUdmt4OE1CSE1RZXNVYkVNNFZMUVEzV0otN1V3WVRNX09yWVJ1WHQzZi1id1diTzdtem1WdFZGMHo3RHV0eUFkTlVHS3FxeFpmOV84RzczRDhsWmJIbV9RM1hJeXZ4RmlURl9ibk9SVlZyejdzajdJWGMyN1VMaDNBOGFlbjhOUVNzVGsyZ3J5YURQSVE?oc=5",
-   "t": "2026-12-04T12:01:05+00:00"
   }
  ],
  "stats": {
   "feeds_ok": 13,
   "feeds_total": 14,
-  "raw": 806,
+  "raw": 844,
   "kept": 120,
-  "newest_t": "2026-12-04T19:37:12+00:00",
-  "newest_src": "FXEmpire"
+  "newest_t": "2026-12-05T00:41:00+00:00",
+  "newest_src": "TradingView"
  },
  "report": [
   {
@@ -939,14 +939,14 @@ window.MW_DATA = {
   "quarantined": []
  },
  "read": {
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "summary": [
    "Rates: the 10Y yield is 5.08% (+1bp on the day, +23bp over 5 days); 2Y 4.86%, 10Y\u20132Y +22bp. Over five days the curve showed a parallel rise.",
    "Policy path: the 6-month bill yields 4.52% against an effective funds rate of 3.89%, so bills price about +63bp (+2.5 quarter-point steps) over six months. A rough proxy: bills trade a few bp away from the policy rate even when no change is expected.",
    "Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.13%, +1bp over 5 days.",
    "Jobs (Nov): payrolls -6K, 3-month average 47K (the three months before: 69K), unemployment 4.0% (-0.1 pt over 3 months).",
-   "Stocks: the S&P 500 is 7,310 (-1.3% on the day, +0.2% over 5 days), 6.5% below its 64-day high; VIX 20.4 is elevated.",
-   "Oil, dollar and gold: Brent $91.53 (-4.1% in 5 days); dollar index 104.91 (+0.9% in 5 days); gold $3,809 (+4.6% in 5 days)."
+   "Stocks: the S&P 500 is 7,297 (-1.5% on the day, -0.0% over 5 days), 6.7% below its 63-day high; VIX 21.7 is elevated.",
+   "Oil, dollar and gold: Brent $91.44 (-4.2% in 5 days); dollar index 104.94 (+0.9% in 5 days); gold $3,820 (+5.0% in 5 days)."
   ],
   "leads": {
    "dec": [
@@ -955,7 +955,7 @@ window.MW_DATA = {
      "n": "The 6-month bill yields 63bp above the policy rate; after a normal 5bp bill premium that is about +58bp (+2.3 quarter-point steps) priced over six months, a rough read of the market's path",
      "v": 1.0,
      "w": 0.8,
-     "d": "2026-12-04",
+     "d": "2026-12-05",
      "src": [
       "live"
      ],
@@ -966,7 +966,7 @@ window.MW_DATA = {
      "n": "The 2Y yield, the market's read of the Fed, moved +25bp in 5 trading days (now 4.86%)",
      "v": 1.0,
      "w": 0.6,
-     "d": "2026-12-04",
+     "d": "2026-12-05",
      "src": [
       "live"
      ],
@@ -977,7 +977,7 @@ window.MW_DATA = {
      "n": "The 10Y inflation breakeven is 2.13%, +1bp over 5 days",
      "v": 0.13,
      "w": 0.4,
-     "d": "2026-12-04",
+     "d": "2026-12-05",
      "src": [
       "live"
      ],
@@ -985,10 +985,10 @@ window.MW_DATA = {
     },
     {
      "key": "oil5",
-     "n": "Brent moved -4.1% over 5 trading days (now $91.53)",
-     "v": -0.51,
+     "n": "Brent moved -4.2% over 5 trading days (now $91.44)",
+     "v": -0.52,
      "w": 0.5,
-     "d": "2026-12-04",
+     "d": "2026-12-05",
      "src": [
       "live"
      ],
@@ -996,10 +996,10 @@ window.MW_DATA = {
     },
     {
      "key": "vix",
-     "n": "VIX at 20.4 (elevated): stress makes the Fed less willing to tighten",
-     "v": -0.2,
+     "n": "VIX at 21.7 (elevated): stress makes the Fed less willing to tighten",
+     "v": -0.31,
      "w": 0.4,
-     "d": "2026-12-04",
+     "d": "2026-12-05",
      "src": [
       "live"
      ],
@@ -1010,7 +1010,7 @@ window.MW_DATA = {
      "n": "Unemployment is 4.0%, -0.1 pt over 3 months; a rising rate argues for patience",
      "v": 0.33,
      "w": 0.5,
-     "d": "2026-12-04",
+     "d": "2026-12-05",
      "src": [
       "live"
      ],
@@ -1023,7 +1023,7 @@ window.MW_DATA = {
      "n": "Brent averaged $94.83 in Nov against $108.62 in the month before, -12.7%; oil feeds pump prices within weeks",
      "v": -1.0,
      "w": 0.8,
-     "d": "2026-12-04",
+     "d": "2026-12-05",
      "src": [
       "live"
      ],
@@ -1034,7 +1034,7 @@ window.MW_DATA = {
      "n": "The 10Y breakeven moved -17bp over 20 trading days",
      "v": -1.0,
      "w": 0.5,
-     "d": "2026-12-04",
+     "d": "2026-12-05",
      "src": [
       "live"
      ],
@@ -1047,7 +1047,7 @@ window.MW_DATA = {
      "n": "Unemployment is 4.0%, -0.1 pt over 3 months; a rising rate argues for patience",
      "v": 0.33,
      "w": 0.5,
-     "d": "2026-12-04",
+     "d": "2026-12-05",
      "src": [
       "live"
      ],
@@ -1058,7 +1058,7 @@ window.MW_DATA = {
      "n": "Payroll growth averaged 47K over the last 3 months against 69K in the 3 before",
      "v": -0.37,
      "w": 0.5,
-     "d": "2026-12-04",
+     "d": "2026-12-05",
      "src": [
       "live"
      ],
@@ -1102,52 +1102,48 @@ window.MW_DATA = {
   },
   "market": {
    "spx": {
-    "last": 7310.35009765625,
+    "last": 7297.06982421875,
     "d": "2026-12-04",
-    "chg1": -1.29,
-    "chg5": 0.18,
-    "chg20": -0.59,
-    "from_high": -6.5
+    "chg1": -1.47,
+    "chg5": -0.01,
+    "chg20": -0.77,
+    "from_high": -6.67
    },
    "vix": {
-    "last": 20.389999389648438,
+    "last": 21.670000076293945,
     "d": "2026-12-04",
-    "chg1": 10.46,
-    "chg5": -14.36,
-    "chg20": -20.48
+    "chg1": 17.39,
+    "chg5": -8.99,
+    "chg20": -15.48
    },
    "brent": {
-    "last": 91.52999877929688,
+    "last": 91.44000244140625,
     "d": "2026-12-04",
-    "chg1": -1.52,
-    "chg5": -4.1,
-    "chg20": -6.88
+    "chg1": -1.61,
+    "chg5": -4.19,
+    "chg20": -6.97
    },
    "dxy": {
-    "last": 104.91200256347656,
+    "last": 104.94499969482422,
     "d": "2026-12-04",
-    "chg1": -0.12,
-    "chg5": 0.87,
-    "chg20": 3.31
+    "chg1": -0.09,
+    "chg5": 0.9,
+    "chg20": 3.34
    },
    "gold": {
-    "last": 3808.60009765625,
+    "last": 3820.10009765625,
     "d": "2026-12-04",
-    "chg1": 1.0,
-    "chg5": 4.64,
-    "chg20": -7.41
+    "chg1": 1.3,
+    "chg5": 4.96,
+    "chg20": -7.13
    }
   },
   "auto_lean": {
-   "dec": 0.401,
+   "dec": 0.385,
    "cpi": -1.0,
    "nfp": -0.02
   },
-  "changes": [
-   "The data-driven lean for the next Fed decision moved from +0.28 to +0.40 (more hawkish).",
-   "The data-driven lean for the jobs report moved from +0.50 to -0.02 (more dovish).",
-   "A new jobs month arrived: 2026-11."
-  ]
+  "changes": []
  },
  "scorecard": {
   "summary": {
