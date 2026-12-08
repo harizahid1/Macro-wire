@@ -1,4 +1,4 @@
-MACRO WIRE RUN  2026-12-05T02:24:32+00:00
+MACRO WIRE RUN  2026-12-08T00:28:42+00:00
 
 1. COLLECT - sources
    Treasury               ok    2 of 2 requests ok
@@ -11,24 +11,26 @@ MACRO WIRE RUN  2026-12-05T02:24:32+00:00
 2. VALIDATE - 32 checks: 32 ok, 0 warnings, 0 failed
 
 3. UNDERSTAND - what the data says
-   - Rates: the 10Y yield is 5.08% (+1bp on the day, +23bp over 5 days); 2Y 4.86%, 10Y–2Y +22bp. Over five days the curve showed a parallel rise.
-   - Policy path: the 6-month bill yields 4.52% against an effective funds rate of 3.89%, so bills price about +63bp (+2.5 quarter-point steps) over six months. A rough proxy: bills trade a few bp away from the policy rate even when no change is expected.
-   - Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.13%, +1bp over 5 days.
+   - Rates: the 10Y yield is 5.01% (+0bp on the day, +8bp over 5 days); 2Y 4.79%, 10Y–2Y +22bp. Over five days the curve showed bear steepening (long yields rising faster).
+   - Policy path: the 6-month bill yields 4.54% against an effective funds rate of 3.89%, so bills price about +65bp (+2.6 quarter-point steps) over six months. A rough proxy: bills trade a few bp away from the policy rate even when no change is expected.
+   - Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.12%, -3bp over 5 days.
    - Jobs (Nov): payrolls -6K, 3-month average 47K (the three months before: 69K), unemployment 4.0% (-0.1 pt over 3 months).
-   - Stocks: the S&P 500 is 7,297 (-1.5% on the day, -0.0% over 5 days), 6.7% below its 63-day high; VIX 21.7 is elevated.
-   - Oil, dollar and gold: Brent $91.44 (-4.2% in 5 days); dollar index 104.94 (+0.9% in 5 days); gold $3,820 (+5.0% in 5 days).
+   - Stocks: the S&P 500 is 7,223 (-1.0% on the day, -1.7% over 5 days), 7.6% below its 64-day high; VIX 23.3 is elevated.
+   - Oil, dollar and gold: Brent $89.37 (-6.6% in 5 days); dollar index 104.68 (+0.3% in 5 days); gold $3,808 (+3.9% in 5 days).
+   * changed: The 10Y yield moved from 5.08% to 5.01% since the last run.
+   * changed: The data-driven lean for the next Fed decision moved from +0.39 to +0.15 (more dovish).
 
    Data-driven leans (-1 dovish ... +1 hawkish; the page adds its typed leads to these)
-   next Fed decision  +0.39  from 6 leads
-      +1.00 (weight 0.8)  The 6-month bill yields 63bp above the policy rate; after a normal 5bp bill premium that is about +58bp (+2.3 quarter-point steps) priced over six months, a rough read of the market's path
-      +1.00 (weight 0.6)  The 2Y yield, the market's read of the Fed, moved +25bp in 5 trading days (now 4.86%)
-      -0.52 (weight 0.5)  Brent moved -4.2% over 5 trading days (now $91.44)
+   next Fed decision  +0.15  from 6 leads
+      +1.00 (weight 0.8)  The 6-month bill yields 65bp above the policy rate; after a normal 5bp bill premium that is about +60bp (+2.4 quarter-point steps) priced over six months, a rough read of the market's path
+      -0.82 (weight 0.5)  Brent moved -6.6% over 5 trading days (now $89.37)
+      +0.42 (weight 0.6)  The 2Y yield, the market's read of the Fed, moved +5bp in 5 trading days (now 4.79%)
+      -0.44 (weight 0.4)  VIX at 23.3 (elevated): stress makes the Fed less willing to tighten
       +0.33 (weight 0.5)  Unemployment is 4.0%, -0.1 pt over 3 months; a rising rate argues for patience
-      -0.31 (weight 0.4)  VIX at 21.7 (elevated): stress makes the Fed less willing to tighten
-      +0.13 (weight 0.4)  The 10Y inflation breakeven is 2.13%, +1bp over 5 days
+      -0.38 (weight 0.4)  The 10Y inflation breakeven is 2.12%, -3bp over 5 days
    CPI                -1.00  from 2 leads
       -1.00 (weight 0.8)  Brent averaged $94.83 in Nov against $108.62 in the month before, -12.7%; oil feeds pump prices within weeks
-      -1.00 (weight 0.5)  The 10Y breakeven moved -17bp over 20 trading days
+      -1.00 (weight 0.5)  The 10Y breakeven moved -12bp over 20 trading days
    jobs report        -0.02  from 2 leads
       -0.37 (weight 0.5)  Payroll growth averaged 47K over the last 3 months against 69K in the 3 before
       +0.33 (weight 0.5)  Unemployment is 4.0%, -0.1 pt over 3 months; a rising rate argues for patience
@@ -42,6 +44,6 @@ MACRO WIRE RUN  2026-12-05T02:24:32+00:00
    tile brent  refreshed
    tile gold   refreshed
    tile spx    refreshed
-   headlines: 120 kept of 844 fetched from 13 of 14 feeds
+   headlines: 120 kept of 832 fetched from 13 of 14 feeds
    scorecard (machine lean vs what the data then did): jobs 0 of 1
    wrote data.js - reload macro-wire.html
