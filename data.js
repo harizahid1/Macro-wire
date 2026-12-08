@@ -1,13 +1,13 @@
 /* Written by update.py (collect, validate, understand, project). Safe to delete; the page then shows its built-in snapshot. */
 window.MW_DATA = {
  "pipeline": 2,
- "generated": "2026-12-08T00:28:42+00:00",
+ "generated": "2026-12-08T22:20:35+00:00",
  "levels": {
   "ffr": {
    "k": "Fed funds target",
    "v": "3.75\u20134.00%",
    "s": "Target range \u00b7 next decision Dec 9 \u00b7 effective rate 3.89%",
-   "d": "Dec 4"
+   "d": "Dec 7"
   },
   "un": {
    "k": "Unemployment",
@@ -18,883 +18,883 @@ window.MW_DATA = {
   "y10": {
    "k": "US 10Y yield",
    "v": "5.01%",
-   "s": "2Y 4.79% \u00b7 10Y\u20132Y +22bp \u00b7 +0bp on the day \u00b7 +8bp in 5 days",
-   "d": "Dec 7 close"
+   "s": "2Y 4.83% \u00b7 10Y\u20132Y +18bp \u00b7 +0bp on the day \u00b7 -5bp in 5 days",
+   "d": "Dec 8 close"
   },
   "dxy": {
    "k": "Dollar index",
-   "v": "104.68",
-   "s": "-0.21% on the day",
-   "d": "Dec 7"
+   "v": "104.74",
+   "s": "+0.09% on the day",
+   "d": "Dec 8"
   },
   "brent": {
    "k": "Brent crude",
-   "v": "$89.37",
-   "s": "-2.5% on the day \u00b7 -6.6% in 5 days \u00b7 WTI $81.15",
-   "d": "Dec 7"
+   "v": "$90.72",
+   "s": "+0.9% on the day \u00b7 -4.3% in 5 days \u00b7 WTI $82.28",
+   "d": "Dec 8"
   },
   "gold": {
    "k": "Gold, front future",
-   "v": "$3,808",
-   "s": "+0.6% on the day",
-   "d": "Dec 7"
+   "v": "$3,783",
+   "s": "-0.0% on the day",
+   "d": "Dec 8"
   },
   "spx": {
    "k": "S&P 500",
-   "v": "7,223",
-   "s": "-1.02% on the day \u00b7 Nasdaq 23,826 (-1.5%) \u00b7 VIX 23.3",
-   "d": "Dec 7 close"
+   "v": "7,257",
+   "s": "+0.48% on the day \u00b7 Nasdaq 24,026 (+0.8%) \u00b7 VIX 21.8",
+   "d": "Dec 8 close"
   }
  },
  "headlines": [
   {
    "d": "2026-12-08",
-   "title": "Trump Administration Shines a Light on an \u2018Intriguing\u2019 Fed-Treasury Idea",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVlVajRPZXByMlQzUnZ1RlRZNVk1enJVNG9YOWt0RHlMZ1RFSDdiT1M0VEMxRkl1bzZDV0VvOXpfaDBHcWZ0STJld1lLT1ZTbHR6eUhQVlIwTHJtWXg2ODZwU2VQOHl3ODVZWVE1NE5UT3hhN2VPMmplREo1eVdNWm43LWNjRlFxMnZQeDJ0OHdGd044Z2I1X3Vta3RJTTNIcmZOeVQyTW1HYkVSUHZjUnJrYnJDQ0xrZUVUdTJtVXBYZw?oc=5",
-   "t": "2026-12-08T00:01:29+00:00"
+   "title": "U.S. Sheep Industry Seeks Trade Relief From Lamb Imports",
+   "src": "RFD-TV",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVFozLXdBeEZuWXRndF9lV3lkNVhXSHRNb1BJV2xqdnA4MDh0UnhZNk0tRFp5SXFnT3pzQmpJZDBhQ0V3NzN4UzdJbDllcWRLM1ZQcGkyRW8welE4RGdfWnZXV1Uwbnd5WmpHajgteEJGZkN2UlVUcFV5cnpNT3hSUFFEbw?oc=5",
+   "t": "2026-12-08T22:03:27+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "The Federal Reserve's interest rate decision is imminent! A December rate hike is all but certain, with market focus shifting to how long elevated rates will be maintained.",
-   "src": "Moomoo",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXVLWmtEaUt0U3dJSElvazNGQ2xfc1FnM3dFbHVQeS1rdkxFNTZ3TWIzTTdDSmlhNEpRdzVReU9leW14N240c1ctR05QaHVzQTlIN2stOUl6NnV2YjZvYTlsY3ZDWlRuY2tLbWxDZC1VX1NFLXlzNGtoREM0UFJwTEd4Y0FSbHpZSWZ4NlZpRzlmakpuZmVaWjJwU2VXQ0djdW9fSw?oc=5",
-   "t": "2026-12-07T23:50:28+00:00"
+   "d": "2026-12-08",
+   "title": "Treasury Yields Steady Ahead of Fed Meeting",
+   "src": "Briefs Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDBkWURESlBJZmw5Y1FjalpldHJXUTg5Wk4tZllRSGxDeFFYcGNtN3BYcjVrZWVSZ1lMODFOUWFlTHpnbFo3SlJxRWxacFp0blQxWWdFYnZEQ1NOUTlHa250SzRZeWY5bTUtWWIzeU1DRTU2OTlzdmc3N0M5ajdMTmF3eDNJQy1lYVlhQTluNG5tdw?oc=5",
+   "t": "2026-12-08T21:55:00+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "ASEAN: Caught between China\u2019s export surge and new US tariffs",
-   "src": "Lowy Institute",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHVOUWpRMzRLejF4eEhvQThfYVdxNnVFY1NiVFVaWm1pRGhQYlJXQ1ZqX2l3bFZseUY4aWxmTG1Qc0V2UVpXV0FnRHBYcTZ6ODY1eTN1UHQyRGhpOVRLUUluMnQ4MHNWNGFBS2xyUGltZTJOeE1jZGV5ZkVuZDlRVXJ5MllzMWV0U1o0Yjg0aTBVanBFcjBrV2RCZ0xWdnAxUlVnWGx4MUNxZw?oc=5",
-   "t": "2026-12-07T23:00:00+00:00"
+   "d": "2026-12-08",
+   "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
+   "src": "Yahoo! Finance Canada",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUmtteWZWZ0IxZzNENW9VOFdQTjlsaFdiNzBhT2pYY2JtRkI1Y3RDajY4S2JueUJmaE42WTJHNXpTdHhRclhnY2RUY1JvUS05RDJuOThmLXZUMTg3NFd6M0J6Z0NUVTZqVUw3VmVxMjB5Y3lBZWZiRHNKV2IzSi11OEhzMFl5bmZuNWc?oc=5",
+   "t": "2026-12-08T21:48:18+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "US Stock Market today: Reasons behind S&P 500, Nasdaq, Dow Jones, Russell 2000 big fall, check key Wall St",
-   "src": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNXF2Q01jTnlBQUUzWUdPTWRNTFNuMHVCamVpRGpKUFNXRmh1OE9aNnNESVdhTXZSa3ZOU2lwYjZ5bi1PY05MbUthVUpVSFEzbzJsQUJQd2c4a3RCZXNUVWdnV0V5ZW5kb0IyY01sWkJoZkhSeG5PWEg2bEJrd1gydlh0YUFtcDFGMDE1NnhxbGdKS25POG80Y1ZnSUFaa29zS1BfN2NSZVlnWVBVeGEzVkYzbHhyM1lYT002WVZKUjFNS21wclN2OFJlYnpQNFJWU3owZVVKSkszVFZ6bGxnMkNvcWlaRnByRFVMQ01qWDBLRWdWLWZNdFBWbjVsaHFMdVpiU19jblN0X0RWYUgwOHNCNzRTMXBIUlEyT9IBogJBVV95cUxNZUFHSU9fd21feTZaTW11ZHFXVGFsdkh1dF8wbHpTd0ZSMDhWN1VkNm5rTG0zcVpNN19zeC11a2hpNDVvZnJ4WDQwTlJDSFdKbnVmNHdRQktVZWlKT3lNUUFSTnlqRXBlOFcwLWhTNGJqajcyNWhlZU5rTS1vS1pCNzlXRVE4RjhONkVwVTVSbVlGSWkwS3VQTzQzbU5OckVJVlMtZjNLeml3eFpXMjBveEVQNnZDWmRHSVg3T3dDTEhPeEJUdHhSblFqanRpUnRoMnJuUFpBUXVQWHd5cHhnOUdCa1RleGVWRjB4Z3VFd1lKbUNQUHV1bnJxMkhnVGJNSnpjdkl4aV9Nb3BITmVtbnQzV3hwS2hFTGtaZUpuZkVWUQ?oc=5",
-   "t": "2026-12-07T22:37:53+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "South Korea says 25% U.S. tariff risk is not a major concern",
-   "src": "upi",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdmI0a3M1dVJJcXAwTUpwRS1FbHRHTjB6ZTRaeHgzeUFRZzZWV1FaYm5pSGpqUE1fVTFqYnM1b0NPeXFDSjU1SVFvSzlaMTBTeWRRQllKVjNJaGF6bm9vbEtUcnlfcGNNUnoyNlRwd0VhbVo0ZEJJYjI4Sl9oOFhwamlUYnRmZm1ubnJYRERHOGFTdTNXSFZURnNEUGtic0NE0gGmAUFVX3lxTE53ZEI4YkRzYWJ4TjBObUF2clN2UU1Za1dzMVBrR1Z6Qm1rdXJ5X08zNkdZazlxcVFOOHhuMlB0U3pQRmFCTnlpT0E3SmVjNzRfWEJCLV8tODZqSlEzNmNZMWhPRlgzUmtVSjBLekhhWWY4bTZwZXZsdFMwQWdtQVRsOGNsVXhuTEIwR3hsNUp5TFZmX2pYYmdYOTV4cU9wLUQyVVowSnc?oc=5",
-   "t": "2026-12-07T22:37:05+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "South Coast payroll employment trends mixed",
-   "src": "The Coos Bay World",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRW1oeU9ndXg1dXlETmtQejcyQ2F1N1M4SHl4bTBIUTZjVzZrR3AyUDVGaDZRcFhERGFYZmpTdWQ3bW9xVkVqNGRlaG9tbE9KcEN4SXo2ZFFmb3lCWGdOTXAwSmk5Z2pCNTBGLUdFbWNaeTZDMG9FNGpidnE0dVBDTE1jN2E0aTdKUGp0R3R4UlhXYXE3cHozYVlSNk9fUkdXZFRod2trTnVOdFpNUGVzNTRYR3BVazNNMTNEZ0lqaEE?oc=5",
-   "t": "2026-12-07T22:18:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
-   "src": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNQklFRjgtbF9NTmRRVldhWnNoOGFwRXpISGVNM1pLWXlORUJ0azJ4TjBRZVFZZHB3VUNVeE8xTkNWa09YdmJMRzdnaFViZXhubTNOSzZrSXktd0trR2U1RHdWS3l2QTM0eWlScnVrUE00NW1ZTUVVTDd1cklrbUVaRjE5dHdnOUxlZHljUTFRd1BpcDVKNFVjZWV6d3ZrSTR6WmluR1B5MWJMNjhuMGI1VzNLUVZ1ZFptSExpY3dkWEFKZjlaVFlBWmxtWFM1ZXg4d1VtQWdpQ2c5eXlPV0hwWnZWY3JsWXhrWVBNa21aVHZTanEtTXVTaEJOaGZONmFhQTh4TlI3bmpub0lKQmR4eA?oc=5",
-   "t": "2026-12-07T22:12:13+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "U.S. Fed interest rate decision looms, global markets brace",
-   "src": "Ticker News",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUhBa3B6WFplYTJIeHRwdTE0SGhVM3c1UHhsNzlMYl9rWmJSR1Nkb19pLVJ3empjX1R4ZUJfY3Z5QmtOOXlxWGYzZlNJbEJDaWRZRk1wMnMzZFJWX1pPV3BaWS1CQU03Z2Z2dnllRFJLUXpCQkdmektuaU0xVUQzdUJlRWQ0OHdNTUhWQ0lWU1FMT3c?oc=5",
-   "t": "2026-12-07T22:09:36+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Will the Fed Raise Interest Rates This Week?",
-   "src": "Investopedia",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVk5SlM2ZE4weHhEejNFWUlLWU5uYUR1dVozVlVGTl9hWi1nclkxWFVubVhlZ1JVb1lqc3U1OWxIN0hDSUJfZTN0OE1QMVhmTlVJUTBpSUR2bzQ0TVB3ek9CdVVKTTNHZXBVczJxeDVMcjFHd0ZDNlVCa25aWTdTNG1lbnB5RUktektwa1FMSGZxcGwtQkp0cjd3bTJrNWxpeGFmUEExZUZCYlU?oc=5",
-   "t": "2026-12-07T22:00:23+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjB4NjVCSXFTQ3pTd0VQajVSN0dBVERLZm1WTDZXRHQ1UHpGXzZIVWdSek13NFJ6OUw3ek03RU84dkFYWVhXX094S2xDakh5Z0RVNE84NV9hTFBSb1ZlOHNSTUxKb2tJVGVETzMtYzJhb0ZJOUdjTEtFZEhQek0wQnVldTBoYlFWSklnSGRVZUc5MzBiMWxjNHBB?oc=5",
-   "t": "2026-12-07T21:52:36+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
-   "src": "BNN Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWjZWMklxa01HWExxcll5NUNaS2V3UThMRUlETVdsTHNBNTc5NDZxS29fTmQxaGVqQWJJclJoYm8zMkkzU0RpWmZwVFg3ZHktZkxHQ0tldk83Q21BRnpSeFdSdEhtV1ZmTG1MR0hIUXoyQjJ2Z0pCOTVHWWcxRXVCYW5SYUNPTnBCaFQzOXg0WTZvS1VMV0NUeDJITTl3eFJEc2JXbTVhMVFPamRYaGtwaFRjbzAyQW13VFhRWF9NZ2UzZ3BrenhaMg?oc=5",
-   "t": "2026-12-07T21:24:56+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Economic Analysis of Trade is Focus of ITC Inquiry",
-   "src": "Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdURoLWQ3eU1QTjI1MXNhT1NhWndVcDZIa0VwTGYzTWVMMkQ1bXpIQ2FxS1J4MFg1YTJKWjVrYUVuUlBBQkF1azEtYlFkMmI0ZVo4VVZ3M194Y2xnc19reDRtQ0JTTmtEdlhNNW5wbndVTGstLUZsTXE3UUdqVWZhbmRFSU5GcE4td3podHpCbjNaMFdMc3Jwcldfdlp2b283aExSVVF6cnRURGdLWUh3elloZkxHVmk3Vm94a3pERQ?oc=5",
-   "t": "2026-12-07T21:23:02+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "AD/CVD News: Chromium Trioxide, Flanges, Pipes and Tubes, Tin Mill Products",
-   "src": "Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaG9QLV9pZmtfOFNjSlpLZ0dQbWd0M25qSjJyVGhUdFE1Yl9yak5JNGlVQXlwZTNoRHNBR2ppakVETk55ZHFZaW5ZMTdqMjhtUm5MM1lLY1hwWGlFSDd2Mld5aDlHV0ZpSjJ3ZHphQ0haRE5ndHB6VWxzS2xXZkgtUFdVd3p6VU8yZ0ZWc2labkJnS3hobURvTDJuQXI3MkwzZlM5aEI3MnYtUzA3QlZPa2hsdlowaDNDdGlaWThqXzA1UlVXOFpCbkI3RXAwQTg1ck9QVEVFZnBnZE0?oc=5",
-   "t": "2026-12-07T21:22:41+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "What to Expect from the Fed\u2019s Last Meeting of 2026",
-   "src": "Morningstar",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdXdCckNxYWlFRDdwQnBxUjBzcExkcWpUa3ZSaEtlVEFINzlzdFZzcmExOUhkS1dZTmtCclhHYlRmTjl3NHQxWnFmeUR6M1F5c3pLc1FUaHVlVlpNdS1jUkRUSkZlc2R4cVc3LU1QdkJ6WnJhNTM4bk9n?oc=5",
-   "t": "2026-12-07T21:11:57+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
-   "t": "2026-12-07T21:11:16+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Gold Price Today on December 07, 2026",
-   "src": "USA Today",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbU1CQnVEcmdvTWdqNjlSSFc1WXZ0U1p6ZkhJTDdPSDJoZmpuRnVpNmxfUmhrbGItY1Q5YjBJRk41TlVYajhHQnVyOGl5RS1Nc0ItQjQtdnVLSDF5Mkl3MnBMTU1uREVpU2VOenFwZjVETWFIbDBvMmJEenpZRk1ERFNJOWhvM1hjV2hiczlBUGNLNnQ0MHhUSnlqaHlfSGhVQkFz?oc=5",
-   "t": "2026-12-07T21:04:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
-   "t": "2026-12-07T21:00:22+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQcmJSeFRTVE1NQ08wOWFLcnlQcE92RjhCcnlGR2t6YjBiZEF1dGd6YVVzaHR0Z3g1VVBBY0JCWDN6NnZjTVJHRUlFaUdiMkY3NDA1SENlemZJY2VsSHhZd051djBha09lN2dGUW5RcUJkck1ta0VaWnNmNkzSAYIBQVVfeXFMT3JEQi1zV19nV00tVmxueERrTHhIYkJGSmlORWp5dXJJRDB3MExsMWFHLVRydUNIMjFtN0tyZHZUNVRUUXR3cG95Y2hMYlp2X05JaXhpczB0Q1JGYnkxSGtVMjRZenNpbVM4ZG5TOUt0WW9yUmh1RWxqQkJtaWswUVl5QQ?oc=5",
-   "t": "2026-12-07T20:42:19+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Treasuries Hold Jobs-Report Gains Amid Pressure on Tech Shares",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVldLNlp3eDRkTjE4aHVXRW84N1lLY0xXZHJhUnZ0VlpzcEJIcVBsa0FyOW9fWXN0M3c2UHEtSGRPaWFramVOZm8zNWtkbTZoTmZqU2ZaUi0wNUZPNWxLUDFCaDl2NzlnN3VWczhQR1hSSkRhUTJxZWpKQ2RVcXRNWlh6bGFHWElNQ3pHSlcxZGc0X1FOME8yaFdtTnFyRENDZ2VhenRyY0NuTkxVWGJmTFlNbw?oc=5",
-   "t": "2026-12-07T20:35:47+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Oil settles down almost 2% on mixed supply outlook",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
-   "t": "2026-12-07T20:19:31+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "When Is the Best Time to Buy CDs if the Fed Is Expected to Raise Rates? | Banking Advice | U.S. News",
-   "src": "U.S. News & World Report",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2ZvMzFVRkN5bWFsZHdEM0JhLVpSSE5fZUJiWC01WV9tZmFuaU9XbldhNjJELXpWbnp2RnE2S042YmVHTlBGMlpaYnF3QUVWUG42QW1ocXR5a3dZb1hDN0V3NkNsZjNtRy1yNUNua3RwbTFRMlZFQnE0aWp2bFZWXzhEazNJVnlVVmhzalpsdDdZbzlEcmxiZlp0SFh6UXRyWTF4c01tWlBxbWtwTGFB?oc=5",
-   "t": "2026-12-07T20:01:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Dollar eases before likely Fed rate hike this week",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
-   "t": "2026-12-07T19:59:23+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Wall Street indexes drop more than 1% as Tesla-SpaceX merger talks end (SP500:)",
-   "src": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTEQ3dVRpRzVORVQ2UlZZcElHQVZUZ1NPa3JwUUdrV3lPWnVBdFF3MkJVR0I0ZThvNGU5MUlWeTJYQkpsY1Zabnpra1JvUTM5MGhQUkY0R2RxWEhiMzdNVWllQ1I2Y2xNOGQyWVpOanpNdFExUHNDUXlGT1FGQloxbXZtN09hR2hjLUE?oc=5",
-   "t": "2026-12-07T19:35:34+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmZpWjFUdmN1RWdVeHhkdFpJVFVhZVdUQVZIaXNPUjRDNEhkZGM1MUJuVWtqYnlrcHpndzNsbTROWGhxclpIblVPcGdNczNVNXRXOHZCRExoYnh5SHlHSGFNeG1USlA3aktxT0Zydzc2R1h5VlpOUlJQU1MyYzV0RzVINkRienVYLXM2b09WUEZzQXlPSzh2VzZFQ1h0dnByREZJVFY1Zktxdw?oc=5",
-   "t": "2026-12-07T19:35:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "U.S. Treasury Yields Steady",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXdabV9fcWZYV1ViekY4b0JzU0NobGVkSVNSNEJWTG5EX0RUaEo2ZFFQcHFVNmh3NDYweFJEUUY0T28wTlNTXzhQLXRDa2dsSGNNYWlJUG1WNlVQbnF6NnVjT3k2UTNQcVd2enZsYnpHbzVSOTVranBiODdOa2IwWVI0YzFQcnlUakNwcVFMTDVUVEpLN1VjejlVM0Zrczk0ODRFTVY0QUZJOGlkUGc?oc=5",
-   "t": "2026-12-07T19:27:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "$3,800 gives way as gold price retreats ahead of Fed decision, US CPI",
-   "src": "www.tmgm.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNXRyNVVCZlAzVkJndExUaV9CaExNRklqSmFzX0YyTVdwanc5bXY4QlgzdGNXUmg0RWZrdlMtemlVUlo4TGJHMERKZ3dRSnVLVDdfQTR5a2g1ZVRiZ0ZUZ2E4cm5zNzRGLU9INENYLTR4bERNUmE5SGVWV0NqRnF1ZlJyT1pzUUd4aTFBaVVjdU5IRFVFTEl0bzBjQXBncVRQWWxRUGNzVGk1UXc3c3NCcmFUbGh3Z0hMMlNtSVRiSQ?oc=5",
-   "t": "2026-12-07T19:17:03+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "US Dollar Edges up Against Canada's Loonie as 10-Year Treasury Yields And Gold Prices Fall",
-   "src": "Moomoo",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb0lydmlrOVpudWNMbFdILW81RFF1RlJBeVB2dmsycTdIZS1VNGFpX0NBZ1JvZXc3T0NURUV0TmVQQUdCN2V5MGhoczJQbkdMZkdiRFpla0F5VmZ2R1ZKTktTTURhZGdTMUJleXdnVTZ2aVVVbUNQT09FRUZmWGU2QXh6MDV5VUwxYkdMdHRRRGZQWFp2akcw?oc=5",
-   "t": "2026-12-07T19:14:24+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "News | US jobs outlook brightens despite recent payroll losses",
-   "src": "CoStar",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSGU0UmF3TTRJaDR2dUFaeDAweFh0WVpLVWUtMlhOdXJmMUxnaURrYWdvZm05V0tKMTBsNWViZTdXVW0yRURRc2kxRmY3NW9XMC1lelRFVWxMMjhycmFwV2E3Z2V3TnBaUExCalZHbXI5TUwwQWhjbkl4ZDFrSlAzM1lvamdPSzJFc19GeVlvc2stdjY3Ni1pMUFCbmo?oc=5",
-   "t": "2026-12-07T18:58:16+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Gold price surrenders $3,800 as Fed decision, US CPI lurk | FXStreet",
-   "src": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpMnNiZmdMMEYyQTg4bk81R0VlVTVlbzlubVV1NEljQmM1UVJtLTJNYk9zQWhsSjNzUThFWXcxS3NkTVNxaTZfcWFMUXNxbW56NFk0?oc=5",
-   "t": "2026-12-07T18:41:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Stock trading is expanding to 23 hours a day. Here's how it works.",
-   "src": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YWEFENm1McThmVGNpMGxyX2xRZjUtdVh1cVZOanVyWkZJRWNtQ0haZ1l4WFUtdUJkUEJ5WGMxMlVwckQxc0lzRE8zYXFLTXZ1SGtTdHgyRlhZd0MtQXRpRU5QMmJXNEJSZHlMYS1CZ3FEZw?oc=5",
-   "t": "2026-12-07T18:40:35+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Economists: Markets are pricing in multiple Federal Reserve rate hikes in 2027, but a single hike may be the optimal path",
-   "src": "Moomoo",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYy1qakN2N2d1b2VfUllYTGpKQ2xXWGxtN0syc1JINjJzeXZzNlhhMS1zT1A4MnJ5MmRob0IySE01dllBRDhkZWJieUk4U0lQOXRuY2JuendtZlIzblFpS0xBY1dfcHUtZV9TOEZ3WEd6U0xuMm1zV3c4TEVjd0VVLURBQ3dPZFVxbmRZM2Fmd0xCWWhUS05SWG1Ua3gwRkRwekJubTRlVVI4UllkWDE2ekZxVQ?oc=5",
-   "t": "2026-12-07T18:39:38+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Nasdaq and four U.S. exchanges now trade stocks 23 hours a day",
-   "src": "qz.com",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHZSWlFqNkVmb1ptX3NVLVBXT2ZPZkdhTlhBZDhyaXNaeGRORWFwd09kZVBsX016OW9Kdl9aM2RwRkFUZ1hvT1htRkppMjJUOHFSV1ZDTTh5WkNvMzFNQm9aa1F3djcxRjQ2TTZTcVV1RXNzU1lTQkRlSl9aeHlZUTdOQ2I?oc=5",
-   "t": "2026-12-07T18:37:19+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Gold price surrenders $3,800 as Fed decision, US CPI lurk",
-   "src": "www.tmgm.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUFUNkxkWFVSZWV4YmhocENvZWl6WGxDdW0xMDF5Y29mRG55eW5OaGloeTdfV3pLUGw0YWNfTWhDdHV3Q2czTVg2SWlKNjg4RENobHAwMTA0dC1mdThSamxvUWxhTE9aZDRMNmQ5S0RwMlJJV3dzMkxBUUR1LTFNZ0hSbXVJbE4xZjlIUHFxNUdpX0pBc1daNGx5VUYzZi1zWkpEaTEzcHVsdXN0b0lCdEZmbmtfdHBCUEprbU1BUVBaUQ?oc=5",
-   "t": "2026-12-07T18:26:41+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Bond investors brace for Fed hike, but some wonder if it's warranted",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1BsWjczajBuazdKdXJUNmlYYk9hOVhVdnFJMmpWWE95WXR6akpieWoyNmh2d0tBQjcyaFVuSHRHQ2NDamEwOFJMVlNJZENNT3lKWnJSX0pScTRPQ2paVEFaaFF4TWI3TGZvZFFmNHRUTlRpVU5ycG1iMG5ISGlhSFIxdGZoNXh5RE5sQkotSkJKMGM2dGc5ZlI1dTNucERkSEt4NFF3?oc=5",
-   "t": "2026-12-07T18:23:49+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Farrell says Canavan told him, 'I believe in tariffs,' ending trade unity. Canavan says, 'I would never.'",
-   "src": "Politico",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQOUx5VDNUZ0FhcWdhWFpRbmF0eGFwR19qX2U5MWQwNnhoeHdudXVDcy1LbGRrdXpOczltRDhSaVM5N2VmMDl0Z0NXZVh4ZzkwVEhWdlUybVd0eDJKS1VfNnFUZUZNbnZpMGVfZnpNX2NyUVRGZEJFVks4UE5pRHFLVHBCZ0FuYW5SaDZETjJKNUVpam5la3l1XzJKQkppZDVBVExGLXRZV0xtdW5VQ3R1c21MeFVRbV9YMUNOWkNCNTNRWWItUGprOUVHX3Uzem9RTzV5V29QM1NXbXpuWS0tN2lYUzFWU3VVYUdsTWFBMkRTV2lQcGJCTS0xeVhTRFhJQ1FFTA?oc=5",
-   "t": "2026-12-07T18:15:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "U.S. economy \u2018near a cliff\u2019, next Fed hike \u2018could be pushing us over the edge\u2019 \u2013 Phoenix Futures\u2019 Grady",
-   "src": "Kitco",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLXZsazdKaTdSaVBZamY5UG1hOVBqT3VCcTZtWUsyWF83Y214bVNxckhCNlFUbG5NQmtSZW45QzRqU1RtMmZLY1hBazlJNEhMM0pEeEZUaHNRNkpIS3c5YnB0VEtXalVMdWJpMl9DdHNrM2lNdUlrSlFpcThwR1F0eGJyYUFtVEotczVyaE9oRlp2MTVINk1ZdkFXQmtxaGlCUU5nRS1ZQ2JET2RMd3FuOGY2S3VfaUQ0YzVn?oc=5",
-   "t": "2026-12-07T18:12:26+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Fed Dec. 9 rate decision: where credit card, mortgage and CD rates sit",
-   "src": "MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVVQ3YUloNXI5dnNaN1dvbE5XYW1GRkZzeFY4c3VHY2I5Ul9ESmVRUnhham5yN3BodFJuLW9rWVNYaTczZ1d6Z0pBMVRtUEM0N2JfSFZrQTlPU1Y0cTZMVTNqRHprb3BMbU56RTFwWm5lSG1ESjlWWXJxN1RuT19vR2FQV3pTZzJvM3V1VG9qUkNRdw?oc=5",
-   "t": "2026-12-07T18:07:07+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked",
-   "src": "Business Insider",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3JmTHM2TFlmS0sybGY1aXZhNGpnR0dNXzFmUl9XX3VDZVNFVnRRUmdwZ3lSU0haV1QtTE5qUlZrSjcwcFV2SDczaktuTnBfRHQ5ZTVMTl9PWGxMejEyTFgyYi1WaEZaTDFlaC1TZGU1djNJanJWSVlzLUdabmc1Qzc5MWVzQTVVMHI1NmUtUUdPQ2R5SGc?oc=5",
-   "t": "2026-12-07T18:04:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Why 2027 Gold Price Forecasts From ING and State Street Differ",
-   "src": "Discovery Alert",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWlVGdHRFR0w5b2RCWE04ZzBnbDZCUzItZjdaeDJtX1F3bS1yOHp3M2l5Y2trTjhfRXUxcld6cUNOYWxtNUNPd3IwZC1oYWtHc2k2d1l3QjJrMEMtUU1NaU00ZzZxaEw0cUw5X29WZG9rODBuVlJPbkE4UTJrNDlfVy1uNlRjWUJxVGFVbDY0bHlFekZZa3FHTQ?oc=5",
-   "t": "2026-12-07T17:31:40+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Wall Street moves toward 23-hour trading as NASDAQ, NYSE and three exchanges expand access",
-   "src": "The Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3ZqMjAtd3BDQS1YdkE5dFBMVWNVNmlCTWcwQnotcmJJTkhEZDN6RF8wczlPLWhNZ2tLTmlMYzR1Y1l1QkxlcjdKT0Fmc2xYa1ZvSElObmNsYmRFV3l2b1E1RUw4dlpzY25NLTZFVXNOS29waU4xejhCSHNlR2M1Ykc1SDJRUnFBamlfd2RqU2VsVEZmeDNJZlQzdjVDU18wTmRXWm9vNzhreHVnVXJ5ZDcxang1WmNmX1ZGaVFiMA?oc=5",
-   "t": "2026-12-07T17:30:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Fed Expected to Raise Rates Dec. 9: What a Hike Would Mean for Your HELOC and ARM",
-   "src": "The Mortgage Reports",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CenBEQUdGeHd0SFB3UE9oQ1dNa0prX0E0WnVLaVF3TDNna0VhQ0NFcHBYT1RqRDZrRUhTdVpoYkNlM2dRSW5SUDI4YVM5TXJ2UEtjSW53QmhxNEdrNDNaMTY5NTRFNEFZUFFOaXBFVV83YWRsMXVpbw?oc=5",
-   "t": "2026-12-07T17:19:41+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Kia Hires Lobbying Firm to Address Vehicle Security and Tariffs",
-   "src": "Legis1",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HLWdGMndlaldINDFUYXhna05JQVotRExoc01OZDhkMUZHUURMM2pxUktscDF6OGhxU2w5SXlzbFpDSHlZekI3U0wyYUJhLVRudDI5UU9mLXVVS1lMdEJQeE13ZlQ4Zm1MSUNrdDJIenFDRVVQUG4tbDJhdGM?oc=5",
-   "t": "2026-12-07T17:12:34+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "CPI Inflation Report release: When was it announced this month and how much did inflation increase?",
-   "src": "MARCA",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUHVUS2JTbXBTOG5rTS1oS2Z1bG1WTFhFUkRwNTZGSkVxVDhGZlpuWXd6NDVtZUxWakNuN09RVFRKTnlqc2thcXVfMGpZTF9yalMwckFpdlVQMFRDRkR6ME5wSFJnbExFaUpLbFJaNEJVOU4zM19sdHhSeXMwZXBKQjJPdEtMS1h4NUdpcTd5WEJFcW1RMXF0eG5sOU9JaGtiU0lZNzBNdlg2VGFEdWEydll6SWg2dkZuaFJxVGFXUWkweENZRThUNWgtZzE1dXp5ZmxVbHpQVjdHWm9ZMUxIZ1UtSTlDbk52N25SbUpIdlVUbFBqMnpETjE1WTliYW1kdlZz0gGDAkFVX3lxTE5HMHlER010VFdUeFpQcHU5ajV6R3ZMQVNjT1puMGdYdldVS3lXVUlsRzB5MlZweFc3UnpfMFpPOThWTDJrN19udzltc29CaFJ1WmpmcUtDZDAxU2IyR2p2eWUtaEllU3FEMnRYeF84ckhFVk9yMFlYZEVCeFlJaDlwRUd3QmVQOVBEc3BSZ1Q1dzViU2xsX0hyT0hjSjcxWUhHMlhTSmRCQnlITE9wRmlEanI0cXV0bmZOMlowWEFlQVZXMGE3QjNJdjVKSndNR01fRERPeWJ2RnpPdzcxSTNzdGdEbDRqTGp5Ymw0ZUd1MEJVY2w5bWZ1UnlOOV9NdGRtb1E?oc=5",
-   "t": "2026-12-07T17:08:03+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "The Fed Is About To Make A 'Big Mistake.' Trump Isn't The Only Critic.",
-   "src": "Investor's Business Daily",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUV8wOVBnRjF6UWs3ZWg0c2NqZVJ2OU5jSkpFMFVyeWpDV3pkM0NISGFTdEZsYl9peHFwQTBMUHR5NlFwYW1pNnZtSGhsbWZXLVZvdXJfWnFNVkVFSkRjRXJqbjFMdGtWM2R6MjJfMnd6LTc2WFpsR1drSnNDWnNyYkxBVEl6N052THVONW1WUjctNkJ6SGxmQU0wbV9ERzNqUHZWMXlWaw?oc=5",
-   "t": "2026-12-07T16:53:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Treasury Yields vs U.S. Stocks and the Gap in Fed Tightening",
-   "src": "StoneX",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazFJOVgxanpya1VRYkpBVGNJTExQVkZwdXFSMzJ1SDYtSGVTeHlMY0JjZ2JXQ1A5YV9BMHNLRlo0M1ZUSlBaSmJ1bDVndXVGSVBhYWtIZmVxYl80bHlXemo3VmpMRTlCNDJlOExJT2poWW43TC00VDBQZGVEOWF3R19seFRsRWFNTTVLbk5fN21BeXFUOVRjQkpaNA?oc=5",
-   "t": "2026-12-07T16:52:38+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Treasury Yields vs Fed Guidance and Why Warsh Wants Markets to Judge",
-   "src": "StoneX",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNFZ2OC1UUlZsVDdYZ19ENTZsNnM4TTZ4OTNCVS03X0tjY1lxbkZvWTFNWkhiQUJSVWFfRU9uNWRsMU9VcXJqQXJFallzXzlVWkFaaHl3bHNTLTlEOXNUTUNUak10NDJLYm1wNFpQWGlqWnRSRC14dVM4OUlyRUVSbjVUWUtYNTRPX2Fhd05PdVF6NGdRY0QyM1ZQcTg5Nk1GSlFhM3lTOA?oc=5",
-   "t": "2026-12-07T16:52:37+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Market turmoil hits tech again as Nasdaq slides 1.5% and Tesla tumbles 10%",
-   "src": "WTOP News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1NlcUhDcjZnSGlQaVVtNVhXNmVMaF8zVFg1YndtdEZtMDlsVm5USHlld292N3VmRW5nNzVuV09SUHdlaGpqVDNRLXAwVVlrT1I4TnFtR0tLQUUtdjEyWUtwSV9xZWgyZGM4bWJicXc3aHlYWm0wWlV2eEdRWkQ0SThEc3o2N2Y3Q21KOTdCdFNtLVNrbjhweXdPblllLTA?oc=5",
-   "t": "2026-12-07T16:34:54+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "US Proposes New Tariffs: What It Means for the Glass Industry",
-   "src": "USGlass Magazine",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ3BfMG1VcnY4OVhkWmhQYnZneGh4OFhNRXFvNUhXNzk3TlpDdnpiYnVZd2xOZEo5X282Q0hHSmgyNEpWcGsxTDY3N2I1NDhzWktIRFJvRndXZU15X3VUcVlfZS00RW53dldLNGxnaXF1Z1ZMY09tVF9PMHBVT2ZhUTFrNjh4U3RJTElDRXFhZjloZw?oc=5",
-   "t": "2026-12-07T16:24:02+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "U.S.-Indonesia Security Ties Deepen Amid Aid and Trade Uncertainty",
-   "src": "Legis1",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4Zjhna2tFU2xDRkU5ZEpkQjNFT2pvaEw3NmlPak1GLU5vTmo3ODVQZmdweUFrQjgwVktLejBWMFVIcDdtN3BCUTQ4QjB2LVpXV1pvLWJSQmVzaEprZ3lBTTF3QUxzY3U2SUdtS2tFUXRGbmlNZHFuXw?oc=5",
-   "t": "2026-12-07T16:22:31+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "The Fed is likely to raise interest rates on Dec. 9 \u2014 here's what that means for borrowers",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZW9aazM5Mmc2ZjIzd1p5eHc4N0w3ZGNKd3R2LU5VLTczTmJ6bmpvSlJBRTdIRUgwOUEwNFA2M1hvcmNlTDdwWEU1X3ZCaTFzdGRSZXRPbERjVm1kc012V1RkZ0RkMnIxM21PM3dQUXVicFdNWDE2VlB5bWFrYXhkaHJOQTfSAYoBQVVfeXFMUFdkMkJya3h6X3hNYkJjdmtuSmJDd29IQzh3SF9JN0pnVXZGXzdhOWlWS0NOcUxJQ2V4U2xUNk93d0xMdUx6dDdCZmxNT0szQWZ6SkdNQUtBTUl4emg1anljd0lXNXZBSEduYm5WVmhRbzI2dVd1ZTJJZ1lJS1ZnVWp6Q09EQzZpcktn?oc=5",
-   "t": "2026-12-07T16:22:28+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Tech Sector Weakness Continues To Weigh On Wall Street",
-   "src": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdGdwdGhJdjdaNnA1a3hrTzk2ZXFwa0xZZGNqN2o1Zks3aktBaENBNmpNaVoyeTRrbUVJMEFock9wOGRTR2YzbnpKZmZzZGRjX3QtcnJvR3NuaWtUQ1ZRVVJ4QnhKb3p0WU0wUkcwNXIzNlFESDF6U25FdUFoaDBQdGI5bC1LcWs?oc=5",
-   "t": "2026-12-07T16:08:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Wall Street's 23-hr trading day opens to limited enthusiasm",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZVdZV0dBR0paM3lMc0RhbVZHM0tLeS11SnBGS2U4MFl6cU9XQWZJTEd3bkVDLU5mRG5pRml5VW1Fb3Z2WXpleHRaQ2EyaVlkeEdPWFg3QU5GbEZubDhyeWY4a0N0aThhakFPdFp4RzdZMWJ5XzNjZ2s0NlE1LURkcUp0VDVZVlg1OUlTbEVySXM5dnc4bFE?oc=5",
-   "t": "2026-12-07T16:03:48+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Fed expected to raise rates in December with more hikes possibly ahead",
-   "src": "USA Today",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRTVMYS1qNzliT25DTUpORmEweXAtLUdCOU5abGFLU3o4LWRsblJ1VVVHam1Jc3lIZjlPUjVYOG9HWlFJdXo2cVk3U0p1SlBVc1REbVBKRG9aS3BFeDJ0NUZCbTlpR2Vxb0ktWHVuX19NeU40bmV0dFdHVGdqU0xudW93NkpDbEpxM0dOSC1aWFNZVUw0MmxlOXl5NkZtN3REZHo5dEJoM0M0dUp3?oc=5",
-   "t": "2026-12-07T15:47:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Farmer sentiment improves despite input and tariff concerns",
-   "src": "Capital Press",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZTctblVJOFdydWY4RS0tM3h1b1htZUpVbkpfOVc3cUIzZE0zcFUwc2xuMWZUR012a3JGRTFueG9pZWVvX1NNS3RNYTM4aUw4WW1YdWZoU2RLU19MUG1hcm5SMGtmMzY0WlFZbk13djBZNnV3N1J0RXVsWUl4NDVKRWhqbGh2SXhYTTl4WjU2MEtueHk0b0RDbE5PcEg?oc=5",
-   "t": "2026-12-07T15:31:44+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "The Dollar Finally Turns Lower, but Gold Lags",
-   "src": "FXEmpire",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2VTdFo4QVpTdGNFUmo5YktnczE0cmFUOE5xX0hlVDg3N2dFSW5HQnFSRGtyaWFXZU1ZYjJvZU1UbnhOcmNhMDh0S3ctSzV5VUZvbXBzUzRDREFjVE82MVNPbEh1a1JjUFJLZDd5VWNoZTN5Yi1pTG1KY2JxNWFvS01fOUJxdVJoVGRPLV96aDZkYTNQYWhmd1dxUQ?oc=5",
-   "t": "2026-12-07T15:15:27+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
-   "src": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYVFadVFJLVhaeDUyaElsU1JpUzkycHA1YUpZMVBNai1TTzdWdVZjaVN0U1FCeVNweTR6UGx4c2lPeHM4cllJZjBxU29lRW9qUlR0c3YxcVlidTNPNmJUWXFIaVRXVlN0THEycTl1OE5ZRzlmNmtRZDBFMUZmMFl1dmdB?oc=5",
-   "t": "2026-12-07T15:15:09+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "CPI inflation likely hit 39-month high of 6.3% in Nov: FE Poll",
-   "src": "The Financial Express",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzFYX0ZROWNjaW1NU0lTNkpJRExUTFQ1RWJjdmd5OVEzNV9BblRlYm9RWl9wdXhaM0hDc1BFWkhFdVhRWWU4TGNnZVJudFpPVlVQdVR2SlNBdXF6S3B0MzVmUEJOaWVmZ2hXal9vTUhmb1p6VWlFLU9wV2d4VHp3cVV4VUNGUDl3TUJyaDhiUFllS1VZY3Q2aFZYZkRCTlBqZG9Sd0ZjdjR5S0d0U0lTZkc1ay1wbzFM0gG_AUFVX3lxTFBqbWpiWGFidVdaXzhEdmdQX3dfUkNtdUJtckRibV9SVVlDeVVibXpydWkxWHhKdjA3cTNGUkc1bUNpcTRPcnNjRFpjRlVLVGVicXAyUmwyUVliYzlMV3FEdm53V2RDcFBWRTd1S1VvbWpsTmRKRXh2d1VhSXhOWVNtd3B3ckw3a0h6TjQxamxERTFmS1duRjFCemE5anRncUlTMTdaZC1ocmhwRU9zT01hYU1KbzhLRlhjUnIxbVA4?oc=5",
-   "t": "2026-12-07T15:13:46+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Oil prices climb as Brent approaches $94 amid Middle East supply concerns",
-   "src": "Dunya News",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRHdhazBHUVU3TWpLLTcxOVdJTXNyWVdrMUxTdFZwdDhydkdnREt6b0IwM3VaaG03U2lKUkZOVm1KN2I0TFplRFhXS1hwRDYyZG5jdVV2cFlLanRFQ2NzOHNwYkd1VWNERUNHNjF6YzgwU25idHFWTjlMeU1rVVZlVDVIalJ0bjAzNFppb0FfVV9Ra2RYSWRRa3dlTUllRTk2Y05UUVVnMkpYZ2pKVWfSAVZBVV95cUxPRGlnTEhIVmFfUHRwc0ZnWV9hNHNKdzVNVlJxOW5KRGVjQ3ZpUDRFdjY2cUpBLUJJYTV2YTBtSmxuSEJJb3pOMUFRcDdtQk8wTnZvRTY1dw?oc=5",
-   "t": "2026-12-07T15:05:50+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Oil Prices Settle More Than 1% Higher, Log Strongest Month Since March",
-   "src": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1hxYUNYOVNkdlVySWM0cDd2VnBIOFY5MU56eWRhTzZvSjNBNDFjYzhzSnB2TS03V01tTUtRMU9pZURsaVdUR3BGa0VIS3VwMTA3QVR6ZWdEOGtyT1BNRUxqUXNyRnBsU2J1Mk10bjZtazlFelZCek8zSy1obXN5VzBGQlU3bnhzWHU2QU1xdGM?oc=5",
-   "t": "2026-12-07T14:59:53+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Citi Raises Brent Forecast for 2026; Sees $150 Oil if Hormuz Disruption Persists",
-   "src": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk5UVWpBQWFNVy1reG1ZeFlEdlQxcWlxWkMzTFNfUmFKdVFZaWRqNm4zTFo5V05Pd2o5b3hpOXNLeWJ3Tm9XdzR1aEk1VWd1S29vaW1GUVZ1OTU5c0hsUE5fWnhUV1RoakRubVlGcW14cHBhaER0VzZmeDVFNGZkeEVUb2l6WGhtTVlBUXBMTFFYNkMwalRYZmYzQUItWEhDLUhiVkdaOFBoU0Q4Vnc?oc=5",
-   "t": "2026-12-07T14:57:22+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Trump slams Fed for housing slump as rate hike looms",
-   "src": "Mortgage Professional America",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGhsNVp1R2FkU0VFZnNuYk1QNTJfWmNJdW9nZFFpQm02VlNXcTVCQ2xEODdTVk05WHlGbXZJYzRpdXZ0UUlkSktCQzltd1IzMmZ5OGxwNk1aVGc1Sml6bVJIakRDbUVkTHFHVjYtUmk1dldiNk40TkR3OHdvYWZCcWNpVmQ2ajM1NXlzTC1LS2tsdkJNNUNmZHQ1R2d5SUdqUzN2MEprbFg0WnNsQVJBZmRKdW9TY0NNMUg0?oc=5",
-   "t": "2026-12-07T14:46:54+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Federal Reserve: Rate path seen below market pricing - Rabobank",
-   "src": "FXStreet",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTzFGcHNSVjFOdGZndDlCeEFaNUtXU2wyWEpQd1dzZkxRa08zTS00X3ZYTl9YREZFOExLdlJkN0pFSUtkc2xaVXVrQVNpdkIwOHZRNjF2MVZpeU1GRGcwLXpLWjNDMlk4UU03SzVjOXVrMThvaDQ0bHdpbG9lQmE5X0d5elkzNUQ0bXRtWGVPYVlwSGdIamZRcmlfWGZITnVWdkdTVF9n?oc=5",
-   "t": "2026-12-07T14:46:22+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Trade, tariffs and policy shifts set the stage for another active year for logistics in 2027",
-   "src": "Logistics Management",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRFFLdlpjdWxTYlhxNEtvS183V3RVQTNCTi1mNm1zbzJ4ZER6RGRmMlBqZlNheVRsQzRpOE9YNDlqT19sU1ZMWHR5N3k4S3Z2YUhwNGtGRWw5Qko4aUlNbHRDLWJVaGJRaDhaTmlGNVQ5TEZZcnN4N2NINF9NODVKOVF4b2xBTTYzQkpjQkpnNjBPb19nYzFDbVhjOFIzVkR6MzVWQmtsVzZvUGN2TDhRaDBoS200d3ZIb3dVb1Z4NTJfMzRfZFg4NA?oc=5",
-   "t": "2026-12-07T14:43:23+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Oil Jump Sends 30-Year Yields to Two-Decade High",
-   "src": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWk2WC1hN18wT1RfM3dHUFA4N1RoVkNJSVNtdVJYaTZWQzhJbXlLV2RHcTlNVTRRa3dFcWJWMXkwQWI5QS1FdnFsTGg3ZjVQVE8xbjE3QjBuYUQyZEpzMHZzZGd2UzFfNlZqUnRXc1ljRGVWV25OUERiQnRiU0ZRMThjS1hWdw?oc=5",
-   "t": "2026-12-07T14:32:34+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
-   "src": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODc3dDlDcFUwMUdORzhPRTF4MXBlX0h2RFYxb0NqTkRocHZTUWhGQUtDX3Q1RlZHdk9Bd29NU3Jlbkp1S29WWjVzQm5VZmxrSklVaEpWeFR3XzVZdXh5VjRxRjhaNjdacXFKSnJqOGlrMW41SDJsNldnaUhDZ3hZcFpvR0pDcTcyS3RBYjNvY3NvNGRBZ2VrRG5ld2FfQ2RZNldvdndkTk9LdFBta3hScDJYdVdueWM?oc=5",
-   "t": "2026-12-07T14:20:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&P, Nasdaq",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdjN5MWhaeVJ0cDg1N2xlWkJOUThvTHZYbWVGSUE3REpTN2ZCUnE3Rm9weG9Hd3ltcG9rdGNpQmxpZWZ6QnRXNXFPTXgzMGQwemhFd3pqNXhUOHlLY2QyVzczTHY2ejFsZDNwVHhkLURQOEtWY05QWHZNeUdZMG13bEhmWGlkYjZQcTJ2UnMyeVotM3A0cGpwWDA1X2Nsdw?oc=5",
-   "t": "2026-12-07T14:17:39+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Nasdaq 100 Futures Drop 2.4% as Technology Shares Extend Losses Ahead of Fed Meeting: Dow Jones, S&P, Wall Street",
-   "src": "Yahoo Finance UK",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtUDMxMlowRjh5d3RmQWhxQzFrcmdha3dueGhuSWNiOTJIT1E4dDQyYWR2YlpEa0d2Ync0eS1fdUpOSmRmQmdDRjNoYldhR3N5N1k2OHNtb29UbVJNWE4yOEc1MzBUeXVfMXNoX29TcUszNEhDanpZdnQwa2lSU28?oc=5",
-   "t": "2026-12-07T14:17:29+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-   "src": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVDRkREFrdFRxRmZyLU1wbDJHYmJ5LVI4NEZZS3hJMHo2OVdnemFCck1TMURZVU9BNFVuM3JOVTE5eVNxQWgtZEpLakYxZ0IwTmxTR3Fxd2d1cDFrS052TEZzdElPaXpBNEQyVjAweFVEVzRsQ1g4WnpQQ1ZMYzZ1OEpFZ3kzelN4XzhyNV9mbldnS0hCUWZwQ0Jab0JmXzFyaTZlT3lDNlpQYzZuWmZqLUFqVmNEdw?oc=5",
-   "t": "2026-12-07T14:15:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Fed on the Hot Seat With Likely Interest Rate Hike | National News | U.S. News",
-   "src": "U.S. News & World Report",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjhKMmlpdGRzQnJtd0tWV1FXVjRzaFBodnQtNF9VMU5pWWNKNUxacG9QVEhCN2Z0ZFlaYUNXMHpWYXFjVWVwX1FTWWYwVVJaZUtna3dQR3RjM0RZcm9NZ29CcnpZMWpTZ0JJeUZDUlRyVXo1dS1lckpXWWdURC1NQm9rN1BLZHhsRnNWRWREcEJhY2ZRQlhoRk5URVFCX3ZiX1FGT0ZCaGY0enNGYlhwcDFB?oc=5",
-   "t": "2026-12-07T14:09:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Gold and the Fed: What Matters Beyond the Rate Decision",
-   "src": "GoldSilver",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3p6bkRQRXBNODVQSi1ZSDdHbE1yTzN5b19aUjR4cjFyQ1R6cDJicXVhLXF6M2w0WHNhLXhwbGFrci1aV0o1b3hUeGFkdzBIcVNJWXhtTjM1ckVZQVp1M19vRlJkemNaQjBWY0dtMTNNY3FLYzJBV3drcjRpTUV0VER5U01mUjV1WEdaUy0zd2RkOFB3VFByY1dtbUdmQUF3TEE?oc=5",
-   "t": "2026-12-07T14:08:33+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Wall Street\u2019s New Trading Day Begins Monday Morning in Asia",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0Q2SER1NVB0TGhYeWdsY3Q1c2JYT1dLRVJNczNhUHlaOUphMTJabmpEMHpfN29NX3F3bUtYdE0xVlpibWtnRWxvNTRuTy1oMXVXTEtvdlFieFduVnRva0xDMndWNURHQk5pX0NIZHExemdUZXRSVndsZ3VUbDNmSUo0SFNVUTJMMGJDV1hQYzhOVmlFMFE2UmEzNjZWaF9wcDlGZTB5cVg3WGpsb1hn?oc=5",
-   "t": "2026-12-07T14:02:48+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Where Will Anthropic Stock Be in 1 Year? Wall Street's Answer Might Surprise You.",
-   "src": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ1pZM0lGQkdxWGdlbTJleWdOaktIM1JMV2lLVEVsZGJZenhpbERRaXNtbnR3aEY4V2RwTE1MbFRKZTJPZ3VPakQ1cFRoZjItUGRRWHlHNFJ3MWE2TXczZ2N3QTA2azdfNWFnTy1jMEtNWExHOEdkd1FkWGZqMEc2TldJWjhCY1ppRmtxRDlJeDZCbDVlOVF2YmRob1dFc3h4TkRnZWpjTG9VSk0?oc=5",
-   "t": "2026-12-07T14:01:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Wall Street Analysts See a 34.6% Upside in Amphenol (APH): Can the Stock Really Move This High?",
-   "src": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHlTNGJKbFVFM1lOVE1qSWN1WEh5UzZFUkx5cWxhVkR4R2RmWmJaQ0xRNzZiTV9MZ2hyR1pkanVOZFZObDhqcWRUdDB2R253ZmNISFlxemIzbFprc3p1OWREQ2Q1U3NqREw4eVZtdXpqdFh0eDEzWEpBblNfNEFRY1dybFQ1dndIUm93dW5oUzVMeUZCbHNWY1FaUm5BZ1pqbm9DTmplNHNVYVk?oc=5",
-   "t": "2026-12-07T13:55:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "U.S. stock market today: Can Wall Street stabilise while tech stocks remain under pressure?",
-   "src": "Traders Union",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOW5SdGJOV1Q4bk4zWHNDdHBjVzQ0ODdtcDcxUUNzcEctWE9GUTVScldocGVMUUtWN2JobHQ3dlZqN2hvalZQVzJJYlRYM1NkZWNmVldmYWtqdjlUX1UzMVdXV0RDWkt3QXpDZ1c2ci1neDI3WlllQXg3eUgzTnFJeXhR?oc=5",
-   "t": "2026-12-07T13:54:51+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Fact-checking Trump's claims that there 'is no real inflation'",
-   "src": "PBS",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdExXZmNlYzhxb19EWkxrSy1IVE92RjQ2dE5tWDJfeVduTW9WdF9aRXVpXzQ4c3BpY050cEJjRFhqeDBzTmdkVjEtbEFNZmNCQzF6eTQzZWZGNmV2aTdlQmtESVV4b3FHQldvRzh4RzN6RlNnOXFZVXVTRUREQlJaZXMzQ3pqcWNMTzg3QmkyWDBjeUJLZTlhNngxcEJwZ9IBowFBVV95cUxPc09hbjRvOWFwQmFsLVZwQ215NndrM082MkFlcEJPSVhIVFJKVk54a0dnaVVvOV83VTF5eXB5Z1E1Q2k3VFhjN1RZOTh3UHVyTXlMaXlPaVpCVVhKaWNFM1YzQ2xLem10U2FCRkV6LU9zVGlNVklMX2V2U05MWlhZb3hKbDFydmkwSGRzMTU5WEpyOG5laU1Lbkp0TDZSS0VmOGJN?oc=5",
-   "t": "2026-12-07T13:53:17+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Gold Falls as Firm Dollar Shifts Focus to Fed Meeting",
-   "src": "ASHARQ AL-AWSAT English",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHZicG9tMVJQWmE0aUZQeVVVNkdnVjBBS1h3X2tySW9GYXRHalhnMXdvVS1rOGRuWmxqVUhiLUlKbmlLWHdFT0dpa2lSWU9wZGotUEhPTGw4WTVSRzlWWXU0VmM3Mks5WFdoV1BzLXphTjR4bWI0eWtBaHptVjVqQVY2d0RqZ2syQ3YwQmlQa2FTT2x0RlE?oc=5",
-   "t": "2026-12-07T13:35:19+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Gold (XAUUSD) Price Forecast: Can the Rebound Survive the Fed and CPI?",
-   "src": "FXEmpire",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc3E2TWRFUG5fNVpJck4yTW5KZTBTQW1WX0VMdFFsdkdGRFZyUTZpakotZHpmQ0o1VEk5amVWMVJOc2lNMnpFNTB3VU9oNFFLY1VQVGFfS2hLNmF0STM3ZVRMZHB0RmxKQ1ZwRFdHa0l6T0M3YjgzQmJxZkphSzNMUTU2YnRwbDJQN3VGWHFYMy1OWHVoNDJta0JEYThKUkZKaXEwUVB0WFZNU3VDYU84TG9UREl1MmJP?oc=5",
-   "t": "2026-12-07T13:33:46+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Should you open a CD account before the next Fed meeting?",
-   "src": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lSnNXSldpbXpla3NnZDAxM3d4Uy0xVjN6TUthMnMzOU1kS0hFNnU2NnF5c3ZEdkRfeExycHRNdzdzdFRiMjJHa3FkeDFrM0F5alY5UVh1cVhKT2RubmZDbUFzSjFNOGN6VmtrZExvQVU1WWRzUE1jWGIwbG4?oc=5",
-   "t": "2026-12-07T13:09:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Could tariffs backfire on US resin producers?",
-   "src": "Plastics News",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT1VyVTBWdFNieVRYSVNuTTc1VGNfT2V2WnFzc21JaXRRMzNJZUFJSzFKUnpkTXZydExrZk9qVXFCVHEzZERYTmJkdDVYNTFqNDdpTDNDV08ycnVEd0NMdmZSYlN4SjJmSzZYOG5YQUtiaVpSeDhYR2thN1ZjcGZPSnNJZl9MOEN6eDBGRU9nN3JpbTF2Mm5pR3NmOHQ1LWNHUi1hcENTbVZoSVNMZy1ZaVdoWQ?oc=5",
-   "t": "2026-12-07T13:00:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Fed and Bank of Canada Decide Rates a Day Before CPI",
-   "src": "Altcoin Buzz",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcDRWSFN0dC0yRkdSX0ZHbnJzN2ZEQ05sSy1waTBZOFBhbUNhd205LW1ZdkwydFNfMHdxR0trRVlvWWJyRG1HOXVmN2d4c0RqenYtVFlPcnJPSV9DQ1Z0NWhTN1RucXpCLXpnbnoza1dUTVNjNWcwSWFheEcyN2E5ZW1rU2dwdw?oc=5",
-   "t": "2026-12-07T12:59:13+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Trump demands \u2018giant' Fed rate cut, days before an expected hike",
-   "src": "NBC Boston",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVGtpSHV5REdsdzVwRDgyeDdqTmRSNVVrY1Y5dGI5UTV0Y0xweE5QMmF5LVFDb2IxcGdYdVg0Y19RS2VjY0x1NzZQbUl6a1VGb0VlamJuRnVyRFE5THVzeV9lZmx1UmxhTXh4Z3owbHlnRnppUURCSnI1cDNEbWQ3dFVZb1g5Vks3Yms4RGdkTUxIdzRSS3YxQUpxNkJMTmNWOGZPdnhoU2pVYkdBNUd30gG3AUFVX3lxTFBJNjVaenpmT3pldXVvaFU0VHR0alp1RWM4eHoyWnRMa09RU3RFM1E3bjlUSlJLdEQzdWFmVExRb0xWZ3ZtWVJlNVJMLWVPdnkzX3ZuNjhxZHZCN00wQWM5VmV0SlNCblh3SHZMTkhOYjhYUHFWNlV0MmlZQkRjSEZNYW5ENGU5eTNrb1MwZFhrUWJIbFI3MGt0U250Mlp5MG02bnhCd1A0ZnZkNHA0QVJUbHVVbVF5Yw?oc=5",
-   "t": "2026-12-07T12:56:27+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "U.S. Treasury, Eurozone Government Bond Yields Turn Lower -- 2nd Update",
-   "src": "Moomoo",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ1RQN2tzYzRxMGw5ajJ0eFlLcjNKbS1kaDBnM21lZzByeHNVUUU0TzlqT3A2SUJFVFF1MHplZnVmbVpkUmhWbHJKYkI3enVxX2F3RDNEdGRBRmw5Y0h4cDh4c01nVGY5Qko0QXhNYllQVDExNGhGRDM2UlZMYkk3M0ZpMWZ4ek82WDlmVzhXNS04b3BuemhERFc1ekJxV1ZCRXVVMjJNRnFpZS1rR3c?oc=5",
-   "t": "2026-12-07T12:53:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Apollo\u2019s Slok Says Inflation Has Peaked and a Fed Rate Hike Would Be a \u201cBig Mistake\u201d",
-   "src": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU3d3RndqYVhmSkhOSHAwazhseU4xTGYtSDdJOWRQbS1zUmxuekhkUW5hRTMyT0t0Y28zd0lVT2NNMnllRWduOG1mODBXanRjSmhoNVZuZXBUczVBcEZ1a2dOVVJqSXhfaU1UUF9vMnZGdl90TjZxRFd5dDNVVUxIWXFNQzhPMTdieVdZZWQwTUMtdGxrRW53aHRRc3FYcDE0V1MyT1J0WUFVUkp4cHNLVXVmRUNXS3hqZ1U3WTN5eVZ2enM?oc=5",
-   "t": "2026-12-07T12:38:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Soft November jobs report 'seals the deal' for December rate hike",
-   "src": "InvestmentNews",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdDg5VUgxRlo3SkliTGtIUjZib2xQcmhmUlctSjVBS0hwaU1mcVpxcFYwN2xiNjBTWnpmb3R4eWUtQmt6c09TOFZuVVVyRjktSW4wRzM2amlvNE44Yk42SldaWTVrc2dEMkdSa3g2MmdJaXB5N3NSbmYxTkpVNHVtS29oamVlTlFMOURMMkZIR0dTdFUtcGI4Z3hHOFBrYWVtT0JR?oc=5",
-   "t": "2026-12-07T12:37:30+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Goldman expects US core CPI to ease to 2.8% year-on-year in June",
-   "src": "investingLive",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb04xNGNxUmNMSzhqN3p3OTZRdDBGanBpMmlNS1ZYN0VoS05jZjF5S2VHTmxkd0VXcFVnZWhPZy1uT1lWaTYtWUZfS0NuTl9PSFN5NnpHb0RiOEFYMGh5Nm5MSFdPbnpxWmFrcDdlWDNjQ0U2ekNJLVlWUTN3Nmh4OVU2Z1ZiamFQMTR0WmlqMlc1ejVFU21vUE90THNhVmFJbmRxcU9iaw?oc=5",
-   "t": "2026-12-07T12:37:23+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Markets expect Fed rate hike as inflation pressure builds",
-   "src": "CBT News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05X3B1OEtCRlVZc1doNGtmU2FkOEUyUWdjUTI0TUdlYnpiX1pXUnUzWk9GaUNDLTc3T3R5LUt5bl9vT0ZKLXhyQWdhdEJLTklkaC16bXNBaGgzVTQ2X01RNEEyWQ?oc=5",
-   "t": "2026-12-07T12:34:38+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5",
-   "t": "2026-12-07T12:26:29+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Wall Street's 23-hour trading era ramps up pressure on rivals",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
-   "t": "2026-12-07T12:25:34+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "The end of the \u201cChina+1\u201d loophole? Assessing Trump\u2019s latest tariff offensive in Asia",
-   "src": "ODI: Think change",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb05pSkdCbTdQQWo4VzlQZG8xMzdackdLVW1xci00ckFSeG52aGl5NElFY3J3dFlJblNIa2EyTXZyanEzQ282QVM0OFNvWHRwbWFiZzBxMkFXUy1nZlJydWRNUnI1UERQVE5pUkJNTklIalFvcGpVR2I3NVVCTHhtYXVKU3JuazQ0Um04ejR1eGJoclZ4d3hwcV95Sno0MmQ1M3p0RXFTaGtzNXVB?oc=5",
-   "t": "2026-12-07T12:25:14+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "The Fed is expected to raise interest rates. Here's what it could mean for your credit card debt",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmN4b29mTDlnN3JGS3Jzc2YyT2ZJUFB4ZnhWLTNaekdJSDE1WllSbmZwb0tiWEpsZzhUOFJ2OUQ5UkpIaEpZM0lXYnhsYVljMjM3ZE1oaGZId2dPWTVTNWZ5UDFGcl9UTGRhZlQ3VjExN0FyTmNmLVlXTmN4RDRJOTB2VGxKclZweXJz0gGQAUFVX3lxTFBlNGVPdGxmNXVPZmc0bDRqTVJRa285VXBIT3VtbkdHbF94VUpnc095SGx5YnZKWnBva3h0ZmIxX3Y3bjFnZE1sbnVsUkVtMGptOWcydjYxOTE5UUcyb0FKZTdMa216a3VRRndXVlM2bFRvY2pkWFZXNGtjelJEMC1WbWg3Tm0zMmVfUzBjbTdIVw?oc=5",
-   "t": "2026-12-07T12:17:39+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Americans have rebuked Donald Trump\u2019s tariffs, Australian trade minister says",
-   "src": "Politico",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON3pOLWJRRDZaeDlJQmt4QkdUZEdzQzNnTjBYWV9zeHJsWmkybU80VlBuSWFmSGE1Q2ItRldzakE5MlY0TzlzeVdwY05oZHAyQnM2OUVqel9SeFRuNXpoWGZEaG9BNXFhbmVScXc4bmE5WTJUWkg0OXZpU2NwQXhtY0pxZjNXU0s3TXpGNGdxbnVuT0NKS0tMWVpvV21PY09ZLXpfNVRPSks0c0JBUF81QlM4eG1YTkttY2E0dGd6U21DM2M?oc=5",
-   "t": "2026-12-07T12:11:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "UBS sees Bank of England raising rates in December as market pressure builds",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1JjNVFJNEtkX0YyQ1l1SW1yRF9pRE50ZHF5ckVJenpzSERhemE2M080Wkhac3lpclY1aVdxVjhkaXlWWUowWDgzYVNyRlowMXUwQkkzTWhQOHVHMVBmUk9zcWlST1JpZXhtWkx2RGJ6Q2RwbXEyZUpRXzU1Y0dMZ0xEMkxna0VFdUFmbHVCWUlVSGRhaEFwSExoWjdXdXZSUExRdmI1aEI?oc=5",
-   "t": "2026-12-07T12:04:40+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Gold Price Today: Why Gold Prices Are Falling Ahead of Fed Meeting",
-   "src": "Coinpedia",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWVhoS1p2anhpeW0wMnJMcnJNaEc2Y24za28waWlaQTAyUE8zMENiNjdLQUtfUGlVdHRSOVo0TmtvcEI2aVduNVI2RmQ1SGlEN2JRd0MxZ3BtYkdwNlQyS3JuT25VMHVMcXAtQ1IwTm03Y3JHNlVfa0NLRU1IYkYtQ1FNVHczRnc2VlBHeUg5SEtDNlpPelVLcFdhc2xOMXA0TTNhRnlR0gGrAUFVX3lxTE5wVXo2cy1GM0ptcVlPWk9qWjNGZXo3OGk3NkUyQ21SSlEwNnAwMXFMbEFVZGJJbVpTMC1XcHRUSHpCOHozZTRLNldwZ3F5TS1HQUpLM0cyOExQYjlucko5NU9pNExHNktKejh1SnYwaGVQd0VTR3VVSnlHWDY2Ri1ScGk2VkNxX245NUl1amVLT3A4YXZsTlJJSDRmVUd0ekQ3dFFYd2xzVXN6QQ?oc=5",
-   "t": "2026-12-07T12:01:17+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "The Fed is set to raise rates this week. Its next move is less clear.",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQnR6ZE9LOVAxN1FpWThBSURWdm14Nnh3eVVIV1Q3dENqcHR1Um11RFZDbDZQQS1fa0oxRGIzbUNwUzhNZVIyd3N6VElrUmlmT0ROVnphR0dHLTRraFFlZHNIcFRhWWJaN3FId3pCMmo0ajY1cUE2V2lTNnpiUC1jRjZsallZbVBSd0NudlRZUnY0QUZVZ2Vfc0VqM1duNWx0X2ZzOWdnMi1EVnRCTS1RcWMtbmFrWllLR0hic2ZhOWVlUQ?oc=5",
-   "t": "2026-12-07T12:00:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "New 23-hour-a-day Wall Street trading kicks off",
-   "src": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xYUVQMDZyZGJCelh0ODkzY2RvSnV0OVNiclZmU05CMlRKNnF1NXJiU2tKTVVyQkF3MlpsWTFuRHpIT3pDOVRCcU1xaTI2U3lBdHBWb29ma2pJUEk?oc=5",
-   "t": "2026-12-07T11:56:44+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "What is happening in the US Treasury bond market?",
-   "src": "Bradenton Herald",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBaEZkYlZqQVZ3LWVuTERPdEFES1JKZ3dlcHBpQThwNmp6eHhDLU1KcVc2cE1uSGlJSW1PSkQzUjNEQjRUdFhwc3JpdWEwTmVQU0FTM04xR1l0cmRGSGhvaFYyZXNUUjRnUThEcHpJMFNtUUY0?oc=5",
-   "t": "2026-12-07T11:44:07+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Wall Street Enters a New Sleepless Era",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUh4Sk0zUnlLTlB1bDViSmxHYllDUjRVSmFPU2lxY2s3dU5mR25ZUEdnTGpaSGVqVjVZbEd5S0piVnpBc2o3Y2JiNmRjREJablBRWWl6eVMwcVY0UnNuRm5iVVlfOTFyU216d0thOGQtcUE1akFVZTEwQ21iSVZHMnJva0hFUE1IY1dDdEZFWFl1TXlOZXJ3?oc=5",
-   "t": "2026-12-07T11:27:13+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Treasury Yields Stabilize at High Levels",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNy1oWHBhYjF5aHlBVzJtODNuaWRuRXpENHFkaG5fTjFFa01ja0dZZlo4R0tyaUdYNU15NV9NU2xJUFZFNnVSdHRRdkdOY1B3emRDNG8yZTlIQmlFTEdZOE9TRVdneEZEREltQVBQRUIzclJnV3FKZGRLLWJhbjUtd2VVVVREVTFQVTgwYkdFaTFFMENtVlFTdko2c0FZTmhrVmtobDU4bDVKYVE2a0Q3M3dwTGxOaER3eDdJ?oc=5",
-   "t": "2026-12-07T11:19:43+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Brent Swings From a Hormuz Spike to US$92.94: Oil Volatility, Woodside Energy (ASX:WDS) and the Woodside Share Price",
-   "src": "Kalkine",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLW5La0tzMkptdVI1VzNTdW5rNnBicHhhVjE1Qnc2SlhaRnBneldYWGhGT09BQkNhbmYyQTdSTHo2SGd0a1FBdlJYVTVuZ05zQ1FNRlRQMFFSaGd4bkZVSGo1N3RTVzN0bnhfNndVdnpTRmJOZ1g0OG93V3ByR1llczRxX2dYZW5BdS0wcER5SlJNbWRwZDVXOXRKNEFkSlhLVHFUdU84N2tZQ2oyeUJUZERHTnQxMXVhak84dWpJNU5XYk1UUENnTVpHclZsQzRRSjZma3VGcmFWdnUy?oc=5",
-   "t": "2026-12-07T11:19:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Why unrest in the Strait of Hormuz is leading to rising oil and gasoline prices",
-   "src": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYV9hZVVCdEgxZVc0S1QzNGtXQmYxN25zTGp2eWFPQU5JNHFMZ3dDTENuYkQwRE1EUm9VRnVPTi1QN2hyU240YnZyeHd6allSczV2WUpIdlAzTHBTNkg3aDJmejc0Z2wycGZYRkZ2aEIxYnY1VlYtdTFxTExRNTBrTWtRWEtMWUo4VkxDRjVJUVBVWVNhektsaHpqcnZvTjJkSndLR1lR0gGrAUFVX3lxTE9aZDdiY0E0V1NsYjdYQlZaY3ZQdjR0QVA5QVoxa0tNTTlvMEE2QTJFRTU3X2lwVklxSXdJUGxEVl9iaU9VLW1PdW4xa0FoeHEwbXFVelVJcTBiU0lRd3N3NG82Y01PRFNmb1MtbDk3REdQOFhUSnFCZ1RqRDc0cEtpX0kzbmtiWTFUeDRjaTNDRzd5TWdQWGJIUXJLZnByTlJHYUg4YlRuUnUzUQ?oc=5",
-   "t": "2026-12-07T11:08:50+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Wall Street\u2019s 2027 Stock Market Forecasts Are In. Here\u2019s Why I\u2019m Ignoring Them.",
-   "src": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZUdaWFFBb21wYzRKYy13bHF2enlsa2JOaXU2QWZHNWJKcEZZNEdGUWZ5QmJDV2lxcC1FT3JQaU1lblJtcGd0U2hwVmRxYThuazVzU3FzREplOG5ZM2VlVk1aODVmOHFreU5VUWVjYm5EdWNlb1A0bFlBUk1VU3RrVm5NRm1VRGlnWEgzWTdVZE1ONnYzbVdLUVY5dG15d3VsRzZ5SmFB?oc=5",
-   "t": "2026-12-07T11:07:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Toyota calls for a return to free trade as auto industry struggles",
-   "src": "The Globe and Mail",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOW1OTVpDVVJDM2l6YWRyVm0xMXFvbFpGaF9fcDk4OTdnZGQ0aHhwTFFCVFJqY0xpM3ZlNkM1RWxrNWQ1VzZnZUVqX05WaVJsUW0wVFpDcUZVU0pUcjBPZlNocmQxczN1LUdlSzlGaGVNNG40Mk5zWDFOSTdESlY5SHdIMFQ3V0huWE43S28yaFNCXzNXM3Y0d3MwQkRad0ZlQm9za2NGVi1IMkdZd2ptRV9yVm9Xd2Y1?oc=5",
-   "t": "2026-12-07T11:00:00+00:00"
-  },
-  {
-   "d": "2026-12-07",
-   "title": "Nasdaq 100 futures plunge 135 points: 5 things to know before Wall Street opens",
+   "d": "2026-12-08",
+   "title": "Dow Jones closes 313 points higher as technology stocks lead Wall Street rebound",
    "src": "Invezz",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNWVvTVlYaDc5SXdOcy1tNlNiY2NEUGwwNVZtZktzbGpGcWZqdngxelBkOHdZMzJOcFZIMXltNm9ZX0g0UTRiNTFhbk94Y2ZiUUtDeHNXSnhqQlhWTkFTRmVkU2RhQk1LajI1S19zVkZLOGN3UUpFSWxJY0hFS3VXYm5jcGZ2UEplZHMwYlR3RXQ4akE1amR4NXQ1X1A?oc=5",
-   "t": "2026-12-07T10:58:18+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUGdGRXdWWENRZTdVR1BTYVBFdmJPaGJLMk9jLVFTbDExYXBTNEJEcl9oQ3JRVE05MXJCbUx4REVUbDF1dWlnVl9fS1JyazhmaFpsYWlRRFB3MjdEXzJHeHNVY0tpMi1kaHV6aG85OHdaZFZlYTlGcWpfbGs0V3FUN1dRWW1mWUNwY0NiRGFSa09hMGQ3eXA5WTc3OFhuZzZxeWtTNHZfd1NVVGxuQnJpOWZtbXZ5aXM5MUhz?oc=5",
+   "t": "2026-12-08T21:38:18+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "Inside the Federal Reserve\u2019s interest rate dilemma",
-   "src": "The Times",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTGpxZnFUNzU1aEtyUXpyRXpKUkViMVR6QkVPNl9nd3AySHZreTBiczIycTdvOGVGNEpwdkt3Mm9GOGRqVFJoWGVJam5pVEp5TS02YXpBMWZGR0h5ekNUSnhmcGF5X1BjTXJoLTRNYTQydk1relZiV2RrZ3dHSi1CdlVPXzhmMjU1T09XOWhhem82M202d3VWODVmdy1VZFpCVXVNRmc5T3FGM2c?oc=5",
-   "t": "2026-12-07T10:42:30+00:00"
+   "d": "2026-12-08",
+   "title": "U.S. Trade Deficit in October Reaches a 19-Month High",
+   "src": "Advanced Manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaG1HcnRwMldfakFJWEU2S3ppamNmcEwzNmlkYWpheFdSaVppLWI1aXJBdmdUN29aRHlQYi0wYXFpMG1EMUhKN2Qtc0JEWnNFa05xSloteTBPT1dCNWdRT0hoU0ZuLVZpSEczZTBYZi1kLWI5QThIMjJUVk9iSGpGX1U2LVViWldDU2x5YWtRV3VuRV9ab05zUnNhczMzYXlhSFZCbFk4RnlleUJDQmsxdTZYUUlaUjRFLXFvc2pzQ3NnMlA4QjVfbnhhV25xZGY3MzhrdFdZNS1NVVpLbzl0QjBsdXk4b2xVQXltcGh4SWgyb2ZMMExOaw?oc=5",
+   "t": "2026-12-08T21:34:00+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "Trump imposes double-digit tariffs on dozens of countries as his 10% levies are set to expire Friday",
-   "src": "KGW",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOYmRIZmtQOS1PNTYySUprb19CUEtRTzhud09Lb0hUbmZSTkFLNzcyZEJSbVhJdV9QNXYtNWx6MlJFSnIteEMxTUlQVmw4LXdLc0FXUDEtTzZSN292SHB5Z0Z1MnRReEd4Q1NTb0c5NDh0X0w2RmJaTlRJMUNOZWVvQlBsNXNlYzNONEFxXzEwS3RKS2ZNcm1vSUFsVWJLTU1pdkZEcmlTM1paU3hHbXlDcl84UVcwMDd3NEQwRnR3WENrSE44cElxNE9mS0RpT2hzTWlUcUNHUFM0cGZaakJoRVk5WVNjZFlzZnctc21QRGlDWm16Ung0UjdhOUhBRjByMkJCV25YTEdyUW9SaS1fRkRxWW1GUExHNXZ6N2pWVU4tdw?oc=5",
-   "t": "2026-12-07T10:31:26+00:00"
+   "d": "2026-12-08",
+   "title": "Fed Faces Trump\u2019s Wrath With Another Interest Rate Hike on Tap",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZFo5UGN1eG1UbXFPb0IxSGpCMXJNLVBDdldyNGNCdTBIT3FIWEFmV2h1NGZmV0pQTXg2N3NiZTNsSTA0dGpVNE5BWEljWGFRZXpoRnk2dE5qaU8xRy1EeXVleDRWb09leC1ObF9KMFp4TFpKU1FqU2JBbFN1bllJM3NTNkJlc2NURVVQVU5VUzlRZUhKM05EcUlaZVVQa2tQbXdIdGlvbGF0X1hUeFRnUlJfLUNqcDQ?oc=5",
+   "t": "2026-12-08T21:04:02+00:00"
   },
   {
-   "d": "2026-12-07",
+   "d": "2026-12-08",
+   "title": "Gold price could struggle for another 3-6 months as Fed tightening weighs on demand \u2013 Metals Focus",
+   "src": "Kitco",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXdnNk5XVk9UNVNkNDlpb281dTZZQTZkMDRMUldXazlVWEQxZC1FdGdFMzYwNWt2U29hVHpYMWp4Mm5ZVDZTTklVd0hVU1NPRFJLUmF3cEJ6Q2RSeWJvY0FfZG5MNEFRNld2S0V4alU4U2hjTHZMMXk4bGRSaEwwbVQ3cEFoamg0ZE94N3BpNHNKY1VkUnRoRU9DSkYtMkQ2Z2hud2U3dDRheWxyUTdSZGc5UzRCNm1UcHln?oc=5",
+   "t": "2026-12-08T21:03:53+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEVkYzdKdE5oVm8xTldsTG04aGFQUGJLY3ZNY2dfaGpsdTloQi1TUzFxeUM0V21WaVNlQ1NQX2RuaEVMZG1DVEh3RHR6V0dUaUtteFJSZ0dNUEpsdHBvd3l6N2h2eWJ4aldSRUFNUllvSG5MLWdMOXdLMFNVSlh4cDI1by1ReTVCVlk2aGpOa1dzZw?oc=5",
+   "t": "2026-12-08T21:00:59+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Trump Towers Popping Up Around the World Amid Tariff Talks\u2014List of Projects",
+   "src": "Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkpyWDNDRjNZeENEMUZuZEx2c2dTN25DT1dBTXQ1VlBEdVNqTE9OTGhydDZBT3BQdmd3RGNVQ3IzMTl3ZHFTZkxLSS1LcVk4US1FaUxQTjFvR0tjTHdrSXM2OGZHMWZRc3FnRkpPbDVyb3Yxd2dIVHJTNVVVb1V4WlA4OXpHUkplRFJsVThkelZZLVJMZW1EdktrZ05yVzdIWFJfbEp6aTBOT1h4WkE?oc=5",
+   "t": "2026-12-08T20:57:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
+   "src": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObWVXc3J1eTZPWFp3NlNBbFRVS1dRZkJOUy1RUkw1dlpMU3paWDNwcW53WGNwX29TN29QR2lFaF9adDUtU3A3bEp3MGl6bTc2LU1YWXR4MmY4U0VJT3RnRlBBOWp3MFNaOWdpU1luTlBHR1lLQ0owcmNIMGFVM0M0THNwbmxUMURfYlpYNDI1SC02Vm1PSVhsRmI4OHNEanFFakNWXy1kNm9nY0MzdGlYTGlIR25mWld4R0h0dEFCOTDSAcYBQVVfeXFMTTREZThJS0JBd3hRVElpOGVoVEctTGc5VFoteGxxdmYzaHVVTzF0WHFxVFEtdGh1eTVYeHZuQkxfaU1wLUJnc1N2Rzk4czJpWlcyemJKTi1qSzY2cnljcjgxdHdwUFJNeTZKNlBpMDBJMFdMV1N2VzYxZmkxNzhJNDBqQUhfZ21rRERjRWtIYVdrcDQ4cEVRdnJ5dTM5aGNHdGtOeXYyQ3ZlZnlDLWZKb3poNnQ3OTNQQUoxZTlTVDVRVFNmNXNn?oc=5",
+   "t": "2026-12-08T20:47:32+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "India touts 'advanced stage' of trade talks with US as new threat of 25% tariff looms",
+   "src": "Fox News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeVVmV2lHX1pyN25yNzR3VnBxWXlMMkdyanFCV3dPUUpxWDBLam1sSkFLSV9TUUkwZUZUcllXMTUyMEtnUG04bVJFNjV2TWg5dm8wYk5fNXl1MW1pZG0tMW13XzE5cUFtMi1ZX2lBRTQ1NGlDNVE0MlVrR0g1UGhfRW1JUkg0NXctWWJXdmI0b1hzcG4tZzV5ak5fQ0kxbG_SAaQBQVVfeXFMT2JqdExPLTNFZGlYb2lOS0pPcDhwSEphWkdIYk9KNmhuN0dMenNWNTN6aE1LeFNWX1Q2ZFpfNG1zOTZlSlpVOTN1WXVqN2RWSmptbHR2bktNVGNZN0VneFZ5Nnhad1RWYkZDZXVXWkY3Y1dZemlOcjJTT3pja3h3MndLd2JULXE4T2QzNE5QbW9vd2lOWVZjLWdoSUtidGVUN3JWVGU?oc=5",
+   "t": "2026-12-08T20:26:16+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "US Trade Deficit Expands to Highest Level in 19 Months",
+   "src": "IndustryWeek",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdHJrZEdKc05GcGVuN3dFOS1NMnAtcmVvaGtLdlpXWVAzNUgtaDNSQVVjazlHRjEwQUw2a09WZllBczJlM1NHSnBmMDd5QWNsNG52b1NLQnVHajNFWEd1SjMtXzg3dVY2cnBlaXM0MUV4aVA3a2lPVVFBaC1CSFR2UGR4Tl95WmFEdkZjdmtNY3Q0djNIcnRoVUMxT3plQUdoU1A3anNKOExsQ0hUeHVUcThucWF1Zw?oc=5",
+   "t": "2026-12-08T20:05:48+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated",
+   "src": "Morningstar",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZlhhTHJLR21NQmI0UHhxV1c5cTJkcGRFWnBLQ0VGNC1HWnpCcGpwOWc1RWNEaUJBTlpFVmdjNDVFeWZ2d2ViOG1KWkh5WDVQcnBJbTY0amR5bEozWTRYRDcwbThXenlMWGpjd3pQc294anR1TUtrYTdiNEg1Nlkzbk5mMnNzT3RlbVhTN1k5WEhfUDBwTFY1UzNQVk5iVWxEMzlZNE9xZ01fUEVIRWpEbWR0TTB1NE0z?oc=5",
+   "t": "2026-12-08T20:05:15+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+   "src": "Charleston Gazette-Mail",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdm1FTVBpZFJUcE1DWDd4MDFCYzRQUTFibE15WklTVzg2LWNQYjBCNGxybERKWHhndlhCZFM0RnlXZVhtdEFwVFRMUXFDajVOc2VUQmZBTzZzNmJiREhsWE5COWppVy1yeGFHQW1ncTNFeXRITm1UcWtETS1kNUphNDdnTXZvZTYwWDRUd0E3eThQaTlOSjVMaHFSSGNjOW5GU0xDa3pER0R2eU9LNzJCbWtlRks4N1ZSMllOX2h3WU5ZVElKLUpfQV9tZ3NQSmR4NDVYb3R5aTQyVlF3Z0VHZzNsR0RCcWR3LWd5eVJpVko2MGh0UVdGWUpmS29YdWxUS1p3?oc=5",
+   "t": "2026-12-08T19:57:32+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Stocks Gain as Tesla Continues Slide",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3M2WkcyaVlCdFFWbi1TUDVyU2phbnlzR3FCSFpSaEhWUk9hNnpzaWZuQVk5Y1NrU1J4bzZaWnhTTU42RTNXUWpLZXBsV1NCUVRWYVdwVzhQdnEwYjRzVlpPdW1VZEhDWkpUMG02SVdPZVllVVpGbnFjOElPUEpqdGJJX0haS2J5Y1Y2ag?oc=5",
+   "t": "2026-12-08T19:43:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "DOJ Continues to Use False Claims Act in Trade Enforcement",
+   "src": "Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMENITjNmSVUzXzNwYXRiV1ZITGVoay15LWJGcUI0LVlzSURIcU4yMHA0WVFva3M4SGpVSjE2RUJ3Yk1uc3h2R1VZbGU3VHBaenJHaU1WVnZWeGRfa2V6UHFUdnJkOVVSWEhrMXlORFNpZ0o4bVNETzEyaXBlb0VLYzZtZkN3UEM0YlhCZm5Zb2hocWtWSUd6bDQxQW02VEpIc2JmZzYyWm95bnlTY21naG1pbkJDdjlwQThfbG9jeC0yUkdHRWtyNUJ3?oc=5",
+   "t": "2026-12-08T19:40:25+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "New Guidance on Automated Export Compliance Systems",
+   "src": "Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORkhCdEt6Y1dNR0p1XzZGWjAxeEQzZ1hfaDNwWnZBbTRDN0RxQlNaNjBoRHExZmJqeHYtelBXRGUyLXJhT19XMW9SRDdOQllqMDRSWWVpZWkxU3JONnV0Sm1tdTBoZnJ1UkVSaVVORmw0dTR5bWQxTm5sQzNWbVltSzJFR3c3eFRta1FiV2lGVU4tR0FLZmNXVXpEX19OQ0xxRE95WlVyRUoyNWtHeGZBZDhaVFEycVI3aTVmbWJ6aFM?oc=5",
+   "t": "2026-12-08T19:39:45+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Import Alerts: Medical Instruments, Pet Chews, Seasonings, Seafood, Product",
+   "src": "Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSFBrNXJQRTJKVFMxYm1jaXdXSDZYeTdkTmkyaWZJS2tEQXFVUGhKQ3A1QUhUQldoelVCZzQ5dVNTSnlPTGJjTFcxZDY2bFY1Y0FrbXd0WHE0Mm52T0Fqbk4ybThxQ0taMm5WX3B0X3hUYVQxQ0hvR3RyRjFxbFhyNXM4aTJuR3hET1FLc0NCZmxjb3hoN3EwblZLWF9yVEMyTDM5eEh2WTJyd3J1a3E5Qm44NmJqbmpHaWpkV1RTWmFPV2tqZTFpcGJMRXdhRXJuNkdtTkNVUTk5dw?oc=5",
+   "t": "2026-12-08T19:38:09+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lcU51MXVXMllKWlYxLWJTWnFoelB5ZU5fZ0lLakVQMWFPRzdaQzAzdWtRZ3BJMTJkX0YzVWpyalBCdnFXYTBidjY2REZELUxUU2p0T3dMamxPVzMxN0h4QUtZVEpTZnk5STR6OUN5MzVtUkRBbXfSAXtBVV95cUxNSHYybnByVlZJeWlEOW1DRW5YQllpNW0yTDRCX2ZkMW4xVzdJc0hZVGdLemo3TEZuY1U2X0tkTWpxb1dld3NVVHEwZnlEUjE4VWhqNGZNZWVJNWNzbE9YaVVvdnh3RTZrbXM3N0std0RqaXRjQzllR21Sam8?oc=5",
+   "t": "2026-12-08T19:31:25+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Gold price slips below $3,800 as Fed's 2027 rate path looms",
+   "src": "www.tmgm.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS1NVSTZQMTAtbjg4UGpqRHNvQWpfWXdIZklfVHh0bkJrZ2NfQmRxcHZwdXZVRkxIU0d5bk9KYzVwRjJKVWtWYW9aM3h2akw0bXcwVk43THpERUxHN044WDNFQ0ppT2VSemF6aHNDUHhCMDFGQUhLdGcwTFJfRHQ3Y3pIb2VkR0V0d3dLeEVjVFJqSVpQR2dUMnd4OW1rZEsxSkdXVGIySC1HOS1hNmg2SVhmTEZENWhmRkZjME9peWdxeUth?oc=5",
+   "t": "2026-12-08T18:38:33+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "The Fed is expected to raise rates this week. Here's why mortgage rates may not budge \u2014 even in 2027",
+   "src": "Inman Real Estate News",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Mb3lXZDZjT0doUTk4bElXSWNuVGFlYzZtZGRMeEFqeFBSbUREbFJpdjJ1TmVCT3FsSFFhdERpR2pwZGlMalIwMEFta1EwRHFkSV9IVHpGOHRwN1cwVzhPckJwVG9kdDJxUWlKd3NrVUF0U1JtM1d3?oc=5",
+   "t": "2026-12-08T18:36:48+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "NYSE and Nasdaq Rivalry Shifts to a New Battleground: Tokenized Stocks",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHM4ZGJ1LUNTYWVmTVBra3pxU2tnYTZUbU9VaHlFV2RPN1Nvc0p5RXF1RnJISEFFS0NoODg3YUFXeUFZb2lEbEZSV3EtbGcwQnE1SlYxVjBmTGRGZVRSZEtRN2pCREZTWXBfdlpTYTd6U2E5VHVaNGdmNHZRQnlpcU91QzAzbHRfalZ0MTY0VFlhUUoyZ2pyOFRBVXZnWlZnZHB3eTJHS05USFdEUEUxdUZ5NA?oc=5",
+   "t": "2026-12-08T18:28:02+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Federal Reserve likely to raise rates to keep up inflation fight",
+   "src": "The Hill",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OVFp6SmdwQXlhSlMxZDZQZzZiVDJHZzluU0lSWDRBSUo2UUpIWFd5TjdxajEzSUJ4QWh1YTlJZXlZRkNXVlVLdkZXcktWSWd5akxGQUNmeHpHNFZkaXpyTWoycks2UGdad3JuSHZ6Q21xZUNWRjZ30gF8QVVfeXFMT2lHZzdfYjlaQ3NmNFV6dkJIbUJrcWZGN00wTm1BVGVxS2tGbkd3YUpNd0pxZVJKdkFfM0taNS1QQ1oxVzZPTkkyUG95bjIwTzI4NS1EQ1ZTSzZEdzMtaDVlQWl6cEtiNXJDM210LWVWamVGelNJOFRZcjdjUg?oc=5",
+   "t": "2026-12-08T18:19:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "EU reaches for economic heavy artillery as China trade fears mount",
+   "src": "South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2N6cy1ZX3pyU015b09IclZXVzBYeE5qMXVPN2tnOE1oS2hXRXowUXlsdm9YSnp1Y016akwzdENNejFEQzFPci1ZaGpVaXFOWjF0cW5lNXBKZ2o3VUJEa0hSSVBpQlRWd2hjcG1kWC1TQXhucFpOTWhPSFlKckxFdXpMZGgwazJCb05hdm9qSHF0Q0wtOVZ4OExheEdYSXhjXzA3MFMzRWN2eGvSAasBQVVfeXFMTl83andLMXF1WFliYkVPRjZDQjNHUHgweUhOVlNwUmJYOG9UVWhxaWMtN01Ib2dzdkJwZWF3V2ZNbXZrVmo5dV9ndGVjS3hyZmg2Tmpmc3ZsUUZkUFF4blhaS0hidXpvSldYN3p2NnVPSFJkZUtzZG5CUFhXQ1l2allpM05JZkk3eGsyRVpHZldEV0Q4WENSRWJjTXhkUFJNa3dpcXIzMS1yeDBV?oc=5",
+   "t": "2026-12-08T18:16:22+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Broadcom, Adobe and Ciena Report Around Fed Hike and CPI This Week",
+   "src": "JournalArta",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOVp2X3k3bUlyLVVobXk3UHJvYXpwcElCUnFiRmVxa1dUMllmQi1wM19UdnhLMVBqaDZCak9JaTVhZW8wby1lRGFwWFlXb3I5M1c3c19reG01VEFGRl9pd3ZqNWYzbnhRakpITFRrUFhmLTNaaVZMRXQwMndvZk5DdlBVQktyVzY5SXE1aDdRSQ?oc=5",
+   "t": "2026-12-08T18:11:25+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "The Fed Meets Dec. 9: Here Are 3 Things Investors Should Watch",
+   "src": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV1pwLUIxY20xdjU3MzM3and3V2RIYlIzYlpYME9JOEhIdkJvaGMzNGhDRFJXTHNXYWIxTmU4enBrQ0RKdTdCLUU2UjFqZFotQWRPT1JTQ3YzQVB0V0h1eDFrM215bjFPTmRuXzhnaDk4ZWNlWnlJb29talQ4dFNyLXRWWFNCT19EOFE2NzNHalp0Zw?oc=5",
+   "t": "2026-12-08T18:01:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Oil prices hold near two-week low as economic worries weigh",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+   "t": "2026-12-08T18:00:38+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Oil Price Forecast \u2014 WTI ($81.88) $84.86 and Brent ($90.07) $93.50 Upside Targets on Hormuz Fire vs Saudi Cuts",
+   "src": "TradingNEWS",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVHBVckZoLURYQ09UVWdKUDFqMXhrY09faFVrTXpuOUxrb2FaMjZhWHdid1doNlM1Wm5KeXd5anBBaDQtTUFRa1FWNGJ5YUhHS3RGcDNLdTg0UDFEbTg5Y3p0WkRmOWhZQTFVVEtoR2tjSm5SdjdOMU1tanlvZDVNWC04b3ZWQXJIQ1drYm1xWHo1LWZFYkRlSXd2dmp1ekFrU0tlYzRSclJ4M2Y1cldRd3Rid0NQMVRrdk50Ni1Ccy02aXVK?oc=5",
+   "t": "2026-12-08T17:54:04+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Wall Street Just Witnessed One of the Rarest Stock Market Phenomena Since 1990. Here's What It Could Mean for Investors.",
+   "src": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZkR3SDZVN1MzUl93OTZOVjNtcnh1SWY4Z3lJb0FQR2lYdDNYSFh1WDVOek5GN2EwX28yUGxCR3FidWprV2hxaUZPR0xZTzl0ck5xbWlrNlFzTGJneDRxSnpkVkhPNm9KTW81amZwMFRXRFcxSG4zNDVXZXVZSG95cXlsSkJjeDdwODFTQnVjRnVGTVdqSTFRc01UcGNqR29zZGpzTl9ua0I4bzcxNWZFWmdrUVJma084cmFUNzFucw?oc=5",
+   "t": "2026-12-08T17:50:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "The Criticality of Tracking Tariff Authorities, Not Just Tariffs",
+   "src": "ismworld",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNaE1EQmVnaXdZeGlkOWZrTG9Ibk5VVHdXdjQySUJDaXM2dU5OODNDaW8yWkZNRGxMV0xZanlrcXFMQk5XQ0xPZ2FkVGVXaGlLVFRTbFpvNjVyRWpzd09icXNXdmFMRENmaHM0UXh4bnpxZnl6NWdPUnUxdVI5QTE5ZVBOaDZfRk5reW56NjJNbGNodnFxTE5YZ2NtY0hEdDlvZ0R1bTY4LVJTT3Rybk5fY0Y3ZWVxR3k3ZVhfbk9xWGJNaXlMVDB0MlFDUkE0ZDRvOUxTQmVRby1lZno3bVZ3bndnaXRtRWs1ME14enNodVRRX0E2ZnFZTVBXaXhHRE5VSU9xbEQ3QmFUeWlKNEdpc0hxMEdJTk9Ba2NfdGFYaw?oc=5",
+   "t": "2026-12-08T17:46:58+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Fed rate hikes may extend to spring",
+   "src": "Mortgage Professional America",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS2ZCMUg0UjRQb2VQOHhtRXNFLTQ1ZzlfSDVaQjBtSFF3U2tZcWRnd2Vld3pwLU4zSDJSaGFFVHFrZGFaWHR0RjB5d0RDS1lSSE1SRE91LTQ2X0ZHcXVaNjA2bGlEdUw5NTNOMl9zbTJIMjVKeDNsMkwtS0lzelpIM0RPYUFzd1d4cE1nMkZuUjhGZ1ptLWJzRUs1amZhOFlnVmdiMA?oc=5",
+   "t": "2026-12-08T17:37:52+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Lockhart: Fed Will Settle for 25bps Hike, \u201cCouple of Rate Hikes\u201d May Be Needed for 2027",
+   "src": "Kathleen Hays Presents: Central Bank Central",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qU2c1VXdLSXc0NVp1S0ZvV3ZaX0g2QUlWR2lJY2w2SEtSTEg1a01waGpuelFmWlhhYmU0bTVFRUZKWGU4bmM3UDZkdXpfRmtQT3lkb09SeVd1b2h3elpGTFlyNGp6ZDFzbkc5R0cyemtrSTZ5VWdaTC1n?oc=5",
+   "t": "2026-12-08T17:22:27+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Gold Steadies as Focus Turns to Federal Reserve\u2019s Rate-Hike Path",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
+   "t": "2026-12-08T17:00:41+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "What to expect from this week's Fed meeting",
+   "src": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SQTdlZmE5c2pCWS13QzdsTjJ0OEtIUjk5c05tWEpZUVlYSlZMQkcxTW5nY09FblBDeGxiMDN0M1NjVklEVkpqOE5fc3Bma3hQZDhGSDAydjRmTTdmVHRVTUNMVDFWX3Fwb2xGNnJ3?oc=5",
+   "t": "2026-12-08T16:59:22+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Why Are Crude Prices Sliding for a Fourth Straight Session With Brent Around 89 Dollars Despite Hormuz Strikes, and How Does It Affect Exxon Mobil (NYSE:XOM)?",
+   "src": "kalkine.ca",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbGRYRFZRbU1UbXJUTGM4MzM3U2NjVGRyYl9jSFltYjJoMzRydU1ITFI4MEVYTEZFT2ZnTjJwT1Q4WV9jMXVaR2JTOHF5Y0g5UUN6cUFwSG9RaThrLVZvM3V6Vlg0VFF5UHNFdXF2dVdzU1lIT3hHc2ZIeGZkaU1vLXJEVFhSQUlJYlcxQllMYU05dGUwSVBudGhuSVhLbVFtY1RSOWJsaUJMOENMeVdGclZ1NjIwYVlPeS1wSDNqcW9wNzVzVWZXRFBYbEgtbEhZRUpoRWFxNU5YTWF6ZHpSSmJzaTU5Sl9xbjR0Nkd5S0h3ajhISVEyV0hZRERaVTFqMzZxeVZ0UE1vVGVqUGgxVWt3?oc=5",
+   "t": "2026-12-08T16:50:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027?",
+   "src": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TMzlhNmo2dGZmWEtkd3RYQjA2aWdSTjVpNi1TN2JjOGNSSFJWWnVNOTVlUDN6MXlROUViV2xpSGo5V3lPZUdWckRMNE1TQVRFVlY2Y3F3OE5wVEpMSnpHMk9SRUpuS0tvTGVaWlgzalBEMTd2TUFvS1J0SjhCdw?oc=5",
+   "t": "2026-12-08T16:47:26+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "2027 Gold Price Outlook: What Wall Street Predicts",
+   "src": "U.S. Gold Bureau",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91TFN4N2JGTmhDV3dETmdiTF82WnlrUV9YeXFKZUUxelVTOXgtNlBLSnM0dFI0NFcyT2dNY3VzcmtuRnRseTdHS1l6cThKV01tZElPaFBjSHhVRjdFRURlZ2RZMWtaZw?oc=5",
+   "t": "2026-12-08T16:31:21+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "\u2018Take your 5%\u2019: Why the market may keep moving into bonds through the Fed's next rate hike",
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX2JmUXA3SHB6YVF4QldGTjBhRkVMeElZZktDWlpEU0gxcERCV0ZLaGFfTFZvR1dSYV9idHdHZEw1UmtTYy1QTDdTeUhmbkgtc183OXBfSHZIeGphRV93VU80LWVEQ19JYkg1ZEpUOVVmZEdMWXBSRWE0dEo0SXBZMmZR0gGHAUFVX3lxTE5CbnI5WjRfeF9BOS1DdDlWa1h2SzF5Y1VOUUEyTHZsSlFwdUtVRWFIOF9FQ0R2WDhDQXNRSzNRNUtCa1d5RWIweGVmQWNkQTVMWmhuZ01uQndHc0lseEdDd0FXNW1sdUJvYm0xMzZsNmV4dE5pdzd4clhoZDJ2YkRXLVIzVWtBVQ?oc=5",
+   "t": "2026-12-08T16:25:57+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Thursday's CPI Report Is Expected to Show a Dip in Overall Prices but Higher Yearly Core Inflation",
+   "src": "Stock Titan",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMVlNMnpRdkdkUlRGRzMyXzVfLUFuNlRrUE50d19SWGhNOVE0alAzdU0tNEU2OEpOS0dkYV9QamhzdU5lVHJBTm9iU1pJVjJpdG1Ya1NuSlNEREpndDgtOHRZblk2U0hFV2VsZjVwcGN1eGEwVkE0TWZjdkJSUEJuMQ?oc=5",
+   "t": "2026-12-08T16:19:34+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Wall Street wobbles under the weight of big technology companies following a two-day sell-off",
+   "src": "WTOP News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3c3d0tQYTB5MEh1OVc0RnZJQk43RlMzYXhnTkwxM2F2MF80N2xLdERWYkVyd1BQYUlRdlJOa2tRSTB0bUtMRlBLY1VaR3NBeEJVVXB3UUkzYnhCOHFxQ1ZSbGVTTU5GMG10OEk1MTFFdi1vS1ZRdzJOSUQ2WEd1eUVnVVRlYTRGYlczRS1lSDRnYWl1aUpiY29vVTBzREg0cXZZUll5X1U1dw?oc=5",
+   "t": "2026-12-08T16:16:41+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Oil Price Swings Around $90 as Hormuz Tanker Fires Test Supply Outlook",
+   "src": "FinanceFeeds",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdnhSbHl4OXRUZlJveFVXbVVSRzYxeHBJdUFUTlRnd19vSWlncEdRMWZaTF9GTTUtRlFSNDc0M3RFRzQzeEUyaHBMMXF2eHhIQ1pnLThZSlhqVWNKTlVKVlBEV2VKLXBCcGxMRjV4ZWJxXzZ2Q3NkM0FEWTR6Rk5ZVUh6UU5QQVRaLVpDSElqUTdYNVVUZ3BCYW15UQ?oc=5",
+   "t": "2026-12-08T16:15:27+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Peterson: Why this could be the last boring Fed meeting",
+   "src": "CNBC economy",
+   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "t": "2026-12-08T16:05:05+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Vietnam unveils plans for $920M Trump Tower amid high-stakes trade negotiations with US",
+   "src": "WMTW",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRlI5VmVVNS1SYWo1MWZZcUFRUWg4eHc2c1RURmRiUk5xZ0hDNXBhRjJ3ZTlLUGxiakdxdmFsejBseTJ3bVRkSVB3Vjd5TTJnRWZ4TUQxaHBlN1RodDRTSkViQlM4S0xjbklYT0o4OXlfMFJyOEY5c1pZMndGVHlfMlNlMFVnLUY1Vk1leVk4Qk0?oc=5",
+   "t": "2026-12-08T15:44:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Fed poised to raise interest rates despite Trump's demands for cuts",
+   "src": "KMVT",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEhXWlN4a0xVWl9ZeTNXblB5RXdrcEVLS2I2ZGdra3dydGxiMHA0V0lvaEw0MmtITE9DZHdEX01QdGZWcm9IeXhjSlB1MldNR3k1UHl5UkRKNUtzQk9vWmRkdWdnY0Z3WE9BSGxPTnMzZHNuRXExMEJBM1pnSmRsNUd2MkdIeFJ1dm1fVmRWNEZISUpmX1dFUEwzQnVTWkE?oc=5",
+   "t": "2026-12-08T15:37:51+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Buying inside the wall: why tariffs are driving global deals",
+   "src": "Financier Worldwide",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLWQxdzktd0VqWTc2SDZxOUZ3bEdJNlBUQVpOdjBxSEV4akV3RUYzcWg4Q3J6eHVVcVBmZzJEc3VXYkgza2tLaFBWeWtzZFlleUF0Mkx0RUw3SmsxbE5IcHhsbHVxa1dwM21qb1VEMkJyUHZHLVBCTTBYTWhrbmJaWHV1UVZ3VkRTZWFNZGg3WEdaMk85VUtqV2J3?oc=5",
+   "t": "2026-12-08T15:30:51+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "November CPI Report: What the Inflation Data Is Expected to Show",
+   "src": "Kiplinger",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYk1UeTBpaVMwd1NMR1lFQWQtTXhwVUVQWjgtNnk3eTRfbkF0RmpueWdKRGFrdzV1M3lJZ0E2TnVJTF9rQXR6bVRpQWVVVlZ0UkhQZVBnYzJ5RXdKQWNacDdqeFlPMk82dU9ZX3M2WFJYVFBxUkhUZF80OTdBY2ZSUmI1cmhQUFZGSkJQQllMYk5tRDAxdnh0cjNQbWk4RUNTVmVrd1h1d0owWE0?oc=5",
+   "t": "2026-12-08T15:30:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "EUR/USD Holds Above 1.0850 as Falling U.S. Treasury Yields Provide Support; Markets Cautious Ahead of FOMC",
+   "src": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PYi0wSWJDY2JtcE96dGtDYlB0RmhJemZCZXVWTkJGcDNkb2NMTjEzeXd2d1lxcUFaWElLUmR3TnFjYWJlb0EzbVhrbTB1aVplR3pFTVJPYV9KS1kwcThUZmV0MHRKSE5vMTFGZDJ6Mkh0QUhQc0E?oc=5",
+   "t": "2026-12-08T15:25:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "India, US Seek to Wrap Up Trade Talks in Days, Diplomat Says",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeHRFYXV1bDFmdnI3d0NwUGFwWE8yUVVsZXZESGdXWWxEMVhUYUZEVWMtWmJjSFk4c1NfVi1PV1AwNU82UmNKYlM5am1Wc3hsRVlPNjkyV2tpZDhLMk5vM0YtQUtMWkZSSk1rV29zOXRNTHJ3RVgycHk3bTRwWWZLMWhtczhoWGRYV2wwMUdOeXdSY094UXh5MjZYZkVJRkpRM1dpWmVzZlJaZThjUGc?oc=5",
+   "t": "2026-12-08T15:21:19+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "USTR Proposes Additional Section 301 Tariffs; Toys & Playing Cards Not Subject to Additional Tariffs",
+   "src": "The Toy Association",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNS0xrRURPSUM2RkFySVhqZjdBcTRUamZHNDlYc3VETi0ta2UzcHhOaDhSRnAxbklKb1BuVl9zWXhUc0RNcURQeGtkRmRrdlJ0dnh5WnhxUWhGVWRqTG5NRzN4WEJSS3JNNmpLLV9Mc21GQklkUl9JeUpOVmZFaTM1c2E3dkxQYWE3eWRwaVlhRVhwb2xxZ2pfdXlzaElBdnoyTllXcUlnb29qZDBrZmJaeC0zSlZHUVc2a2Izbk00ZnFmdVY4bktJNEJVMEE0VThrNXpFclF5OA?oc=5",
+   "t": "2026-12-08T15:19:37+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Crypto SWOT: Higher Treasury yields could keep Bitcoin under pressure",
+   "src": "Kitco",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeVZvRTJ4dTV6SzFTS0J5MVVVZ2JERlNaMDNqNjZCaE5WLURmM29CbG1UT2lvVy0tWlpra3pEVzMxeWFheTRnRGlGMW1OOHh2SFYyYXJ2eEhTNnV6cm5hVUtxcUV0N3VXZWhFaVNKZnJycEVOTExVSV9Pc3dwY2lGUzRrSlpQU0dta2NQcWp6SVRZa3hkNkZyVlRCQzRNVmZWbUtRUjZWY0FSNm9fMmc?oc=5",
+   "t": "2026-12-08T15:13:40+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Gold consolidates below $3,800 amid pre-Fed caution, US Dollar rebound",
+   "src": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVWlSb0lGV3pYeVdfdklDVXpjQ25QczE1VWtCa0lIMFRnYzFfbldBdTJXVHhfLXpDQWJyRVRUejFEYjNxaklEbkk5UWVfdjNRZFRYNllHOVhIVkUxeEx6eE50djBvaXBiSTdaWTNUNTZKTVJEcU9UT1hKYjBkLUtnMnlpcEdFZHY4dXg3cjNRelZPZW9tbFpnOXQ3WnM4ZklobE5rUGJMLTRJWFBRM3J1Zw?oc=5",
+   "t": "2026-12-08T15:06:30+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Oil prices rise amid risks in the Strait of Hormuz",
+   "src": "Inspenet",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03MHZidjNhdkd1UGVsVF80VzRicUV0UzA3QmJ2bURNNlhzbERrMXVmQ2U3T096SVlYWnN0RVJJajlpRkFpYWJPdUo0ZjA1R1dRaUl5SXRVbndBZmFLbU9jc0ZnTDlVRlBYSFpwNXV4YVl2VU1sRTZqN3ZEWQ?oc=5",
+   "t": "2026-12-08T14:46:36+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "src": "CNBC economy",
+   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "t": "2026-12-08T14:32:57+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "A Qatari LNG Carrier Was Hit in Hormuz and Oil Barely Moved. Europe's Gas Gap Is the Bigger Risk",
+   "src": "Energy News Beat",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcVNja2wwYlRuOHhZdXlIaU9JNkk1LWtqZEdacTRCdGtWY21yRFhidklfTnRwS0tHYXl2bnJVcHRsdHh2NnNoMXAzVjViMU05RW1JMFd4bjl0VjdyS3oxWnRlSkJYV2dENncyeHNWTUlaVFVyYnpCbHV4dGo4TWh5TGl1UnZQU3RHOE9hbDlMakNIanNwYVBIZjhRcVVUejRWR0VwamJvUnJHZm9EZHduV3dWZG9fQ2pqdi1iTmQ5RzhaeTBNaHZIMU9FOA?oc=5",
+   "t": "2026-12-08T14:32:36+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz",
+   "src": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5",
+   "t": "2026-12-08T14:21:32+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZkJFMWFPblM5WXM2QXRIenZrRHdqbkxEdkNydUh6RnV5akZOVm9ScEhfalZOS1ZpZlVlRkkxOFR2VV94VTdfc1B1d2c1Z3FiM0N4TkdMVjNYT19fc3dqRmtZNkl0MkJvRjNqV1oxZHhfY21uRGU5UldJXzY0U2dydVFVXzlTcllCek5VTFROc0tKQkNHclE?oc=5",
+   "t": "2026-12-08T14:21:11+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY09tcTh6NW5TMDE3NmRIQlQ0ZGNlT1ZXMEtUS2xmbTdNSjFzM0JVbmtzdzBxbFV3blppaXJJTVJzNnJMYUtjdTBtZVlEc3hNNGd2V0Njb2oxQ2VNcUdSV3lPLTNIcC1QbEgxWjNkSXpkR2RXVjA0OWxRcXUyVzlGb05idXhickk4WnRBamkyN3ZhN28?oc=5",
+   "t": "2026-12-08T14:15:36+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Gold Price Today on December 08, 2026",
+   "src": "USA Today",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT08yRlhISElQQXE5NFJ4ZXBKd3g3ODMyZ1dxM1NjbkMxM2ZWVW5tMzRRMnpfdEpZdzZfTlN2dGRIQU1KbFY5aHVXOWlMc2hVbjBfamlOMDl1Z1NsWVktb1plcDlGeG1NZDdEN2FTd2d4bXp2bmdoREZuNzU4bnVtcE1hVTRlNzVVUnE5UEx1QzY1VERXTWhBSk5NWW1iY3NkUDNJ?oc=5",
+   "t": "2026-12-08T14:14:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Trump administration moves to cut military ties with Canada as 50% auto tariffs loom",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2tOSWdHS3pWa0hBMzVuNEtIUFZreGNqUE40NFpMTHF6VG8yUW4yaUtyaC04RGYwVG5RUDRGbGppdDUtY3VsUzNjZEkxbF9pekJtbkdHeHNNTTdMUm9tbTNvTjFGOFp6c2laMU5SaEtLVnJ0dWN6YzAzQkhHNXM4RXhmaW1BcnpFWFhqWFdHd3N6TGVlbDNFdlVVMnNZRmREU1pOWG1jQ3o2NDZRZi1oN2JhcTBZSURZV3pfc0RGLWhqRFVUT3BEc1lrRzlDMDV1Tmtjb1hMbw?oc=5",
+   "t": "2026-12-08T14:06:58+00:00"
+  },
+  {
+   "d": "2026-12-08",
    "title": "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
    "src": "WSJ",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVlyNzZ1WEJQUDF2WjB1VExLejhpSE12QTNoR2E3bjgyaUJfdFpYLUtkckNFT3ktQUpDYzl2WUNuZlJzMm1XTDNtNkNIWjBJeGZpWmdZamR6aW1fcWpuVkdtelgtUlgxWVhWYk5oakxtQzU1VTZDbkZqYjZpMWhtT2xqa3YzWVY5dVpFMGNDeDY?oc=5",
-   "t": "2026-12-07T10:30:00+00:00"
+   "t": "2026-12-08T13:58:59+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "Gold prices drop 0.7pc amid strong US Dollar",
-   "src": "Daily Observer",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBJV2xWTURMQzZYbnNJWTlQX2NWQnRfdElfYTM0ZDB2VnVDR09xMTBWNUdZenpsbUJGeDkwZzBhMDVsczc1QjQtRmZB?oc=5",
-   "t": "2026-12-07T10:12:39+00:00"
+   "d": "2026-12-08",
+   "title": "Paid to Wait: Bond ETFs in a Range-Bound 2027",
+   "src": "ETF Database",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pQlppOVJhSE5hU0NKdzd5LVhoVDdfdHI0SFFIUFY2ZUVHQU5DcTZVdzNrcTlQYnU3ZDFiRnA5X0pNeFpuZWh6anBpWFIyWGhkUmVEMlQ1SjJHaTBIMzZiN0E4OHRubFdrSE5CVFJoOHRBRkY0d3JjVGhn?oc=5",
+   "t": "2026-12-08T13:56:27+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "Wall Street: U.S. Stocks Enter the Era of 23/24 Trading",
-   "src": "Id\u00e9al Investisseur",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVUNraWo5dW9GWHItbnE4TGxlNXFSaGJnS0pzQ3c1Zy02bmpQZ0ZkNXR2Wk9rQUpyaVF5N0M1WENCOW54M2pwLUdxSGZZQU12SFhaM1NSRFZXcGt3ODlpWnI5OXJlck55REVKUU0yeWdNczZDRlktbkpiNUZDUHNxMkFiYUFDM0Y0a0VuTHVrRU9fbUNOemk2X2pCd3Y2LW9vTGt2X3lYYW5waWNzbWhHczROWXQ0VlVKdHRYR0tURXV0ZzQ?oc=5",
-   "t": "2026-12-07T10:11:00+00:00"
+   "d": "2026-12-08",
+   "title": "TD Securities Recommends Buying 10-Year Treasuries, Sees Yields Falling 20 Basis Points",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRzItaWx0eTMxb2ZicGpUVVcyN19OTUJTRnhscEhnVXZQN1ZQRlRjZ0V2dGpsTWNqNjZhV2FHZEVObmpINDNGM2pqMUZ4Tl9BS3VwZldleGtBUGNDOXJja2F2MUJyVTUzaHl1M01rYl9zQlRMVnY3T3VOV2dmdlUzSWExbFRuNEtHWVBiRmNsUG9LYW1TVmZsSk1PU1lNM2lWV2ZQZUZDX0FSMVhfbXRUR1cyWE9XTHFFTHhLV2dSeENib2lyR0xTUTdpY1FiVXFvZGlJd1pYRldjZ00xVERLd3hGRQ?oc=5",
+   "t": "2026-12-08T13:47:23+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "Treasury yields hold flat as traders price a 94.3% chance of a Fed hike",
-   "src": "PrimeXBT",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdkNFczNhcXJ1TXVrNzRUeXFmZkNzUjc5TVI1TVFuZ29zNmowbENLalYzM01UNFhYWE5HbjJfU3hXaFFRNk5rbTU3Sk12dG9VeE9qUWtaNmJrZXo1elBUYTcxR3htOEhZdjJ1djZvWlJyNllLcVFSZFhObEdhZHg4TVNDdkhQWVA2bTNXRlFEc3phM25nRl9xRHZqNHR0UQ?oc=5",
-   "t": "2026-12-07T10:02:17+00:00"
+   "d": "2026-12-08",
+   "title": "Citi Raises Brent Forecast for 2026; Sees $150 Oil if Hormuz Disruption Persists",
+   "src": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk5UVWpBQWFNVy1reG1ZeFlEdlQxcWlxWkMzTFNfUmFKdVFZaWRqNm4zTFo5V05Pd2o5b3hpOXNLeWJ3Tm9XdzR1aEk1VWd1S29vaW1GUVZ1OTU5c0hsUE5fWnhUV1RoakRubVlGcW14cHBhaER0VzZmeDVFNGZkeEVUb2l6WGhtTVlBUXBMTFFYNkMwalRYZmYzQUItWEhDLUhiVkdaOFBoU0Q4Vnc?oc=5",
+   "t": "2026-12-08T13:41:48+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "Treasury yields hold steady as investors gear up for Fed decision this week",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMRUNILUd0TXpubExuNk1yS01PVTNSczlZWW51dW9NclBzdmV1UEZnTFVfaTFVeTRIZVU1SjBqZEk1NnVqQzMwNGlDR0dRdWh5Q1M2V3lVa2FscXMzdmppamQyckZHVDMzV2RGSzJ6TdIBdEFVX3lxTE9lUDRqZVlzWGVYdUZYc3Y4ell5MXpPVmFkRmJKcG45c2pfMjFINnNzaFBMSi1QN1lYV2R6WEZvT1FHNzg2cnBiWkxxS0ZPbW1GRkJtWEktNVV2dU9FbW1WQjItX1ZMYjBBZWlKczY3enNjMEEy?oc=5",
-   "t": "2026-12-07T09:54:29+00:00"
+   "d": "2026-12-08",
+   "title": "Gold Price on 8 December 2026: XAU/USD Before the Fed",
+   "src": "Admirals",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcngtZXJnMUYxMk51VnRzNlJsbzlPb3JNNGoyVG1IbV9WNWl2UWVxZWFGNDJFdkc5MHdmV1JyZnZCeUJ3czBkVVoyRXBFcUxTQWtWX2NfNDJJZVRMajlQMlZGSGdCZ0FSRkNiaVlUZnVjbFJnWmR2VktoRG1IY1BuSncwbEk3RU5tcHc?oc=5",
+   "t": "2026-12-08T13:41:33+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000?",
-   "src": "Mitrade",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVWhZOGFia3oxaS1ncFNaaTBCR2pBdVYzUmV4YU4tRlpRUkh3a0hzODVKa0N6dzNLczdST2FDcEZQaGl2UF8zcWt0dlZXRmRCZS1QOGZQOUt6S1ZNdlBiOGdEZk1waVRxRFk5cmlNNVJsWEszT1M3cVIxMWFHV3dod2VaX09KNHdDWWxORHk4ejlGMHNwUFE?oc=5",
-   "t": "2026-12-07T09:52:14+00:00"
+   "d": "2026-12-08",
+   "title": "Mark Carney Strengthens Majority as Trump Trade War Continues",
+   "src": "Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEZFdEhsbXBldkhvU1VXRjZjS2hsWDdfWnROVHFlaGQ2X2dpUFEyb2pnUVhfZkppQ0EzR3h0WkdBWGw0U2xJRzNCWW1pVzZJMVJkN1pyZlhrOVRVbUlZQmVRYUFZdF9YOVROSWFLamdFY2hmLWFGejRrRWNoRUhheEpFTjZhNXNS?oc=5",
+   "t": "2026-12-08T13:24:00+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "Fed to return to hiking and signal more for 2027",
-   "src": "ING Think",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTTF2d013d0lLM3U3ZGlEbGlpNE5wcHNqcmNLWUZPMHNiRHlfNHNDT0dmZlQzQ3pJZml6VDF4VWI0YUkwSnpBQ1I2OEgtMDJTUTg5MG02NTQtZ3lzNUluRHNxZ3h3bnB5U0dSeE12dlY3Mm85MG9QbHZxRXFZUWlJdVM0aGlNZVBWYlQ0?oc=5",
-   "t": "2026-12-07T09:51:36+00:00"
+   "d": "2026-12-08",
+   "title": "Oil Prices Fall for Fourth Session as Supply Concerns Ease",
+   "src": "grafa.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSDdnQkhPaHp4SzE3ei1kWjJzVU5kaVYzdE4xc1I5VzUwdk5BQ1RkYkZqTlZmSUhTdDVlUWRXcFNGU1JqR1FEaGNLMXloTThGZG13UTBzNHM5cHRnNGk1WGcyYlNGYk9lRVpXNDZfVXFzTVpxLUsxMmFRb3pFQmVwdUhPYWhmSGpfdm1MZU55TVc?oc=5",
+   "t": "2026-12-08T13:20:00+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "Wall Street\u2019s Biggest Stock Markets Introduce Round-the-Clock Trading",
-   "src": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON1RGWjlYa18zV05Jcllha1VmM2hqYmtqWVZ0TnFWUWVSQXlMb05Fd1lQTWtqQWN1WGZNRkMwV1k5TUdDYW9iVS1uNXlmdXROUTV0SWZqSkFtend4bXQzU0M1UlJjRVJEYk1KWUlYS0RvVGx2dXdpcW1GdjhIekZpWUZpaE9hcmVDaTYtYWM4TQ?oc=5",
-   "t": "2026-12-07T09:19:00+00:00"
+   "d": "2026-12-08",
+   "title": "US Treasury yields hold steady as investors await Fed rate decision and November inflation data | Hindustan Times",
+   "src": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNT3Vqd0dldDd2UDVLVW1mZk0yZ0FacTIzNVJHMG1ONWVxYWxOSkFOWTBOblpzWHNWLVhWd2hwM0dzb2VOT05fak45cDBwdTV3b2dBWENkVzhjMVQxN1c2SURka09rMzhZWlMwN3N4WWx3bWlpMzhlaXYwYW5ITVlJQ2lBdkw4eDN4YVQ3LWFfSDRSNHlZV2xKUVhQNlFudHhUM0w2N09fMmZZbzd4QUxKd3pDNFE3RVFaQ3RjN2R1Um9sM2kwRktGRmEyZ0JQcUc4UVZuaV9ZME1YZXJReTZoV1ZtU05aTFVfenltd3ZMQzFDd0JGOUZuSk1PX2ZkTzjSAf8BQVVfeXFMTU91andHZXQ3dlA1S1VtZmZNMmdBWnEyMzVSRzBtTjVlcWFsTkpBTlkwTm5ac1hzVi1YVndocDNHc29lTk9OX2pOOXAwcHU1d29nQVhDZFc4YzFUMTdXNklEZGtPazM4WVpTMDdzeFlsd21paTM4ZWl2MGFuSE1ZSUNpQXZMOHgzeGFUNy1hX0g0UjR5WVdsSlFYUDZRbnR4VDNMNjdPXzJmWW83eEFMSnd6QzRRN0VRWkN0YzdkdVJvbDNpMEZLRkZhMmdCUHFHOFFWbmlfWTBNWGVyUXk2aFdWbVNOWkxVX3p5bXd2TEMxQ3dCRjlGbkpNT19mZE84?oc=5",
+   "t": "2026-12-08T13:18:56+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "Payrolls stall in November as insurers cut jobs for a 13th straight month",
-   "src": "Insurance Business",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWms1U25sWEZCNmltd0wyTVFBM2EwUlZVdmR2RFo1UHZwWFpaUHRyRTVxMnFZVzA5UDZlSkNERTQxODhibTc5X1p3MkoyR01VSFhkSHlzWmRSWjNiZWlLM3VPRDgwM2lrSHR6VWYtTnk5S2NUNW95Z0RVV0R0ek1wQk15M093NXpNUnZoZEQ3ZFp3MXhhMVp0bGwtNl9OZnB2TlZJb2pBbnFGcU5SLXhjN0E1RUtHd2FzcTAtR2Jpa3hhaUJBUWdsQkRyZ2I4NkpucEJoMHRpMkpyT1JQ?oc=5",
-   "t": "2026-12-07T09:08:04+00:00"
+   "d": "2026-12-08",
+   "title": "How US tariffs could ripple throughout agriculture",
+   "src": "meat+poultry",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkNFWTFHMGpUQlI4SFd3QXFCZGgxMmlFOElRc1dTOFVqd3RXbHRjWDI5dVA5aWNvR1BrQ3VQUXlxRU5GNDlxaFl0dEFDeWpGWlBPcmZUNnVnbWZIMEJXU3FMamQtclhHWUozdGNLRUQ0WnZGbXBjTWYzWmk2WXNWYXRZM3YyWWJ6ckRNMXdwNm9QTjdjMWZqcA?oc=5",
+   "t": "2026-12-08T13:16:07+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027.",
-   "src": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2VyYW56VVZCVmQzNFlsaVF1eW5DX1FWeDRLcWRXRGFuaFp1aXlzc3gzZVdZc1huOGhkMWFrSkgxX2E2ZHNmbWVSM0YweDVzUk40b1NSSXJ2aE14NmM5V1MwcFpraWdQRTVnYXN3UWlVSHl6WnFHZ0VMQWpCUEhtMjhjaGRrdnlHd1Etd29LS0lQOXdKUmdqenV5enZDN0tfcEYxUld3MGV1WWJQVm1rbnZjMGlVMTQ?oc=5",
-   "t": "2026-12-07T09:06:02+00:00"
+   "d": "2026-12-08",
+   "title": "Stock futures rise as Wall Street tries to rebound from two straight losing days",
+   "src": "Quartz",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9STFlvdmtqcDlPdW83YktHSzZOWE1iWGwtMUtqY0pwS19lUHBFVXVqVWtUckMtMWM5WnBSRkJpUG9kOFlLa0xNV0lVVmRRdklwV0k5ZmJVRnp1Z2NOWGZHR2M5T3IxRno1QnFZYjB5SllqbC1hVW05VmFtdEE?oc=5",
+   "t": "2026-12-08T13:00:08+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "EU to Launch Tariff, Export Curb Plan to Break China Dependence",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlJwcnh3VmVxdVNkejhkLTUxc2JOVmtfcDBBQ1lXaEtPTzNTdHh1dG9aaXRZbXZoNkVOOVZ2WkE0dnh1blY5WmI3Q0poWG1zeERnMEZ1RDhDMWNFcE1qWEJsX1Z5c0dHVXN0Q0FydHNsOTBaQVVudHZVSzJqYXVFc19TYXRvU2MxVEZHZXdrTWlIZ255MFRGSHAwOUxDUW93UkFJelB1Z0lIWm5KbVdTSVk1VQ?oc=5",
-   "t": "2026-12-07T08:49:07+00:00"
+   "d": "2026-12-08",
+   "title": "The Federal Reserve could be the stock market's next big problem",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg?oc=5",
+   "t": "2026-12-08T12:56:42+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "Pre-CPI Outlook: Will Oil Rebuild the Inflation Premium?",
+   "d": "2026-12-08",
+   "title": "US Fed rate decision on December 9: Will gold prices fall in India if the central bank raises interest rates?",
+   "src": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRWpwUTNfbUJWWHZYSXJRMHUwU2lsWUhtUE5GaUhTUDk3em5fSnQ0LV82SENpblh1WUpLcVhkeWNuSmppeVpGdVNibFVCVWoySll5aEtuaXhkcmRpVmdVeGFENkFERGhHQzNIcFk0UkVMMGZmaVFMV0U4YWVYakFXTjhyZzV0VmNOdFM3YmZxb2g4dm9xcGdjZkphMUVsOUt6QXYtQU1Fak5sMWpRMDhMQk1mOTFyR1U0MzZXc0tlYzlRWWRocDBjb1pfaFJQbkpySDVqR2I4VHpKQ2cxSlBYSnpNTTZuMG1POHNDeDVLTUtab3l2QjZ1a2g4dGpHR3BZQ0FmT1B30gGLAkFVX3lxTE1HNUd0SUh5Q3pmcG1ycC1TcGFCYU5PajEwSXFFY1cyYk1TSXl3UkNJbmstZXZKUjlEQzEzV0tESXMtRnltc0hyMzJhakFYTDNEcVcwMm5hRFo0Q195OGY4SkF5WkozS1dRNkZNbHJyR01yVHNpUnRESkg3ZE9PeFpWV3lqVTV3YTRSSTdEMUx0V0Q2M25kOXJUWUJWRE5vMDk2anJqQ3pyeDloSmdTbWhscHVrNlo5UzJDSXRwUkhCeDBRZXBjcThaMk03My1kX08xOTBRWmRmbWI2c0poSXJnRnk3TFpoRGFRbElPSkVKTXkyNHh2dkJ6c3c1Z09HNmRBWUZ2eWQ3al9NZw?oc=5",
+   "t": "2026-12-08T12:56:03+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "US CPI Preview: Will Inflation Tip the Scales on a Fed Rate Hike Next Month?",
    "src": "Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZzNLR29VVkNBNWtXU0FfZzRwNHVuNHBsc2xPOVpUcngyTVhNbTF4S3lTLVl0UTNrVHpsOXpjaDJwNExFSWxEN19iT1B3bXFnNGg0NThoVnl1N01WWjBud2VfclpCd1hfZ0EwNTF1TU9BaC1TcU9sQTJqcE1mY1hWRENOaGo0UkJwMk1Oblg4NjdBOGJlVmZmbEJuQzc4aTg?oc=5",
-   "t": "2026-12-07T08:38:35+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZXhCSUF0MjV2NzgxeHpLZ0pDRm51a1VhRWNJN3NGa1ZVdUNrenhxRDFYeFdQaHZqLVlUN3BUQ1VOVThVN19YQTE2VTBoZmRXQ3lVNmZfZHBRNTg1WXQ3YnhqdTRhNERMdHVLb2lodzFTcnd6bEZfSlpBY1V0Z0JXb2NWTG9OWGRrR2k2V25xUjBaR216WlZzZDd0LW0yM04zNm9BSUl5RS1WYWhoZjZTQ1hiZmxZam9kRkYw?oc=5",
+   "t": "2026-12-08T12:49:24+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "Trump set to impose sweeping tariffs on 60 trade partners",
-   "src": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L?oc=5",
-   "t": "2026-12-07T08:29:27+00:00"
+   "d": "2026-12-08",
+   "title": "Semiconductor Stocks Have Bottomed Out, and This Is the 1 to Buy Heading Into 2027, According to Select Wall Street Analysts (Hint: Not Nvidia)",
+   "src": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS2w3V3Vta184X0g4SlVkbGNLdUpCTlNrSjN5eDh3SnlKeS1CUERpdll5bzVNVTdjTUxnZ04wTDhZX3dvRXZGY0dBaHZvLTdvbW5ac0FhTzFPemplOHdmbFo2aUdmV2YweEl1ckY2NEluNjdiMDZKb2NaVlRQSXduYnRxc1dmMUJ6T3RxSzhSQUZpbG1kMUdQaWF0azZVS3dOcF9kNi1YNmdDRVhnWEVjSm5ScmtQaVNrNzlmWVdlSVlaTmZoUURrb05UbmhvT1JZS3c?oc=5",
+   "t": "2026-12-08T12:45:01+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "House Republicans vote to rescind Trump's Canada tariffs in rebuke",
-   "src": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjVmbUJWQzBITTNoSjJxWC1DdENtWV95VzVOQXRJZ0t3TXZzb2poLXhhUEdCM2hoTEZMSWdJS1gza0RrYmpjYWI3NUYxVktxTE00b1ZFX2xXNUlUbS1QMDQ5RnFieUJoNVJPUndmaFVmeVdNdHZubjR1bEtZZ0k3VHI3TDNDdm5hV2RjV3NxUkg4WjNJVlFpOFBpd9IBoAFBVV95cUxQS0lJTHFjWkx3RGhwRFp3MGM5SWpqRzN6YjFvTl9KRWFtREM1S2UxZ0x3djRHbDNOMzItUlBwX3pLS3ZRVnlMMFNZWEhHeXNwYU16OGV3Mkw2MVpsSm9YUHRlUnBDdWdUeElWUmJhbE16b040dmdfOXlSR0s5Y0dmNzUyM3Q1TjduTHFNMzd0dXZCdk96VTZBSDdiQWNucm1Y?oc=5",
-   "t": "2026-12-07T08:20:31+00:00"
+   "d": "2026-12-08",
+   "title": "Federal Reserve is poised to hike rates again as inflation worsens",
+   "src": "Quartz",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JMzhlb19wMHVBUmxFa194MlQtVTRjZzA5RHUzY3JmMXgtMXhaQjlGT1NzV0tYOU05Ui0tYkhCRG91YjA5dGdYUVVVdXVLcS1rREFQLXVlYW54Yi0yelU3a3BPckM4R1JSMlR6UEJrSms?oc=5",
+   "t": "2026-12-08T12:36:15+00:00"
   },
   {
-   "d": "2026-12-07",
-   "title": "US tariffs outlast Presidents",
-   "src": "Seatrade Maritime News",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM0pfLUdNQTZaNjZUa0NORWk4MGEyODJ3MTNKZGRqQmk3ekhzdkY0RFRuZ2NuekgzczF6eFlENjI5RlV3Y2ppYkxhbjlrUHJxdWRRc24tdy05ZzB1b3NFM0FnY054Uk5TSWJsZ1RiQjZBam43aklnS2YxdHN4LUZRLQ?oc=5",
-   "t": "2026-12-07T08:15:46+00:00"
+   "d": "2026-12-08",
+   "title": "Gold outlook: resilient dollar caps XAU/USD upside as Fed hikes loom",
+   "src": "StoneX",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX0lJbDU3aWVKaDByNkFCUEFVUVZ4TldjMGdPMU0zb1ZrLWdWT0NCQzFhLU55R0xZSkd0XzlCVy1DTHFZTThRbllXdExvSHJMUjhwSGNublRiLWtVY1RkOVdjTWlka3JaRHdUUEpsVmlGZGZVbHdVMlBiVXRZY3EwOTc0TDc3VWNhaUhwdGdKaEVDdHJxZGZEUTBKcHIyR1YzNDdxLUNfWTFUZW9SM3AwQzhiMkNRUQ?oc=5",
+   "t": "2026-12-08T12:13:47+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Wednesday\u2019s Fed Rate Hike Could Be Bigger Than Wall Street Expects. Here\u2019s Why",
+   "src": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTTFWLVk2SzZuQ0xXYzlUVnpHOEhsVzBiMEhxVFlvSTdLS0I2NTVwZXhQQlI0ZTh0VzA0T1JWRURXYTRqT0MxX0dMVGFqNVEtWnU4MXliVUU4bDFweWtHVnNpU1g1NkFvOWs1VFRwQWFTaUhucm1qWnluWmJqaWViV2RfSW1EV2F3TTlVTXJfemktZkhBaE05WlpiTG52c2lNT1dqVl9IekRYSGUzRS1lVDZkRkNCa3BreG1N?oc=5",
+   "t": "2026-12-08T12:02:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "EU Trade Arsenal Set to Include a \u2018Kill Switch\u2019 to Protect Industries, Supply",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZWNHSG1FTEJHRGlSM2NpSGJwdTUxU0pfc09PUlBacjBtR1V0LWpFX2dYalU3X1QzVWxuR1pwVlh1dVhUWnVfMUZmODhfb2dwbmZlak1peHM3VHBpdHc2dFNQajdrOEt4dmRYaGV6bXp4ajR0eXFxZEMyR3paME1rNEZGREVmb0JId1owMnNB?oc=5",
+   "t": "2026-12-08T12:00:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Making trade in assistive products visible [ADVANCE COPY] |",
+   "src": "UN Trade and Development (UNCTAD)",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aenhTOHNSZ2pjb2F0VjFQTERfQnBMeXhLRVlKQ1dBMmtfZUpPMTZ3WEZXT2xSRUx2Y1J0UFNrajZuRDZ3QnpURkhseHdiRVIyMy11c0g4ZHhBZ0dSVUxndTIwaUsyVlNNU095M2k5amlVWGNXNkxpd0t3?oc=5",
+   "t": "2026-12-08T11:18:39+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "India to release bulk whisky held in trade tariff row",
+   "src": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83R2tEa0xsR2hzUGpHeXRBQnVBN2FBN2l4OHgwN25DX3ZIZXppaE1lNzYtRWRrVVVNLTRrRTdaRVhxOGlpdXBTT2pwdjFJMURSbWRfOW1OTWtXQUU?oc=5",
+   "t": "2026-12-08T11:13:22+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "The Fed is poised to raise rates again. What comes next could be key.",
+   "src": "Fox Business",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN0E3RFpOSVZrbWNuLWlJYU9Hank0VG1RYlNHWUV2dE0tM3Y1WGNia3hvZFlhR3lsd3BxYVJnLW1FRDlaTUwtdjVndnZLMHpsQ29XMklnc2JxbFBFRGpJZk5fS1ZfLTdtTlMxaXRVNjU1NXdqbDBId0dOUFRsajloT1l6TjRYMTk1Qk1MeU9PYjBWMHBE0gGaAUFVX3lxTE5nY3A3M1B6V2JDckFLY3RqanF3dEhzeG9XbnhCN2FhbVJZT0s1Y0tSWXItTVpkbHkzd0VSVTRlQXBJR3pmdVVwVDY0SU0wYVppNTVka3VINkxXX0RkeG5FWHVMbFlDYUltRVVLSG5LenMxTGdTTWF6ZV85S2JDMmR4WTZSSFFWYjVQZkZOdHBBT3FKOHhqZXprNXc?oc=5",
+   "t": "2026-12-08T11:00:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Tankers burn while oil gets cheaper: Why threats in the Strait of Hormuz are not supporting global prices",
+   "src": "The New Voice of Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0J6Rk44V2ZGTWtoM0wtVktvMDFtMUh1MVM3NnM5eTQ3X2tJRy1wSE14NVBSdHFITGNoNUk3eWlKVURfeWpBMkg0LVhEeTF3VV8ybE53b2R6ZHVpYk1TU1N2OGZKYVF0TDFVN0FPZ3lHd2pOMUtzMlNtSTlhMGhQakxEa0FSZkRYZzg5YlNPZVJmQW5BSkgzWE9rZC1feUhQbmJtcU5teUNPVVJBMWZrZ2dYQlozaE1ZbnF2emZiUdIBuAFBVV95cUxPQ2NIenRmMVBGMlJUT2k4Ul9RakZHYUwyYjg3UzZBN1VJZHgzdmpPWGh5UWV4OWVYanZRMFNNc0lhRVdLWGg0dWltdFJyMWZjeWQ3SElGVHZCNzZqdzlPYjFNaDRlaVNYdFZqN0JxUDNOTlI4Vm92NXZmWVRQVThMRWRKMjlFNURNeXV0eG1COEpzc2ltY2RFbld2eFhYY08zVktZanQwUjBPb3E5Z3lKdno3dDNpS3hY?oc=5",
+   "t": "2026-12-08T10:49:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Move Over COMEX: Here\u2019s How China Will Set the Gold Price:",
+   "src": "SilverTrade",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmwtVi1WeURKVy01bDBxOXRMVGp2bGJEc1diTHRSczVrandsWG5qM2pOcUVTcjVoeGk4N2NFT1cyd1dPZlNoM0JyU3ZqOGZlY0tYcGR5dXhCcDZlbXM0LVpyWEY3RWxMOUVMT3hqczdEVWRvSm1TMkRiWHNhOUNsS19lc2FmdG9HQ2FwYUdzS1NxcUpTYndacDlSRDdWYlc5U3NTVWZWbXcxd1MwM0xvTw?oc=5",
+   "t": "2026-12-08T10:45:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Vietnam unveils plan for 86-story Trump Tower in Hanoi as it negotiates deal to reduce trade tariffs",
+   "src": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16M3FNUXVsVkQ3WlVYWmpKZzVKUU5aQ0t1V2xyNWNldlFHWXhNY1J3MHBfMjVrN1M0aTE0ckU2MXM3di1vdkNJV2o1akg1NmVHblFvOGJNcjFseXluSlhmaDRZdldGZVFHSDZNVkR0eWxXSVUyNnBJ?oc=5",
+   "t": "2026-12-08T10:41:19+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Latest Economic News: How to Read GDP, Inflation and Jobs Reports",
+   "src": "JournalArta",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTWM3M3dVU1N3dmp4clFGYWFqNnJLOVRXanFPQjhxTHRuVWk3OU5Hc3FHV3N5dER2MWVUN1BlRTdBVnExdFR6Q3hFMDZHOW90c0FWajA4NlRxRzlMYzI5cXVmcnc5REFzd21vM1N3bm0yM19QSEpKMGx5U0QtRGVTMDhUbFdOb0ZRT0d2RkpnSVF1bjRnZjFORVFsQ2hsX3c?oc=5",
+   "t": "2026-12-08T10:30:06+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More.",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVXVOQzRFR1N4UDN2QmdLaTJfUEpTaW5iQ09PMlVaMnhWaGpwLWQzMml2TWREQjNsNE9LQ1VENmR4Mlh4ODJvZHBJYm9FMUNmSm92NW1md2tvSjhrQk5aN2VFb3hIckw1TXBOVDRSVTFoaUxBRGY4VzZpNS1zNzhhZldrOVFUd2RLczZB?oc=5",
+   "t": "2026-12-08T10:30:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Buckle Up: Wall Street's Blockbuster Stock Split of 2027 Is Right Around the Corner!",
+   "src": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXhHT21HVE9JaXhEUXY5N0trUjFzNzM2TWNUOUlZT280ajNtTlRyckxtUnZzeDRzSEZqOThYbDFVLU9MU2N5amJJd09UTDN2UkhvOUtHMl9FWDFDR3Zsa0hndVpVRkpZU3VyenZnMDlKRFpORzBRN29RejNENzdyVlZBamFCZ3g2NXQyWGNsdXByY2QyRVhvdGlhV3hrQzRpdFE?oc=5",
+   "t": "2026-12-08T10:26:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Bangladesh played by US trade rules. Now it faces fresh tariffs",
+   "src": "Netra News",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yLWRrNVVpbk9MSFJOaWgxc2xKWWY3a3BEMlFTMzR3WVROd1RqLUlXaDNOQ3FHVUxhOU5YRU5oeGp3QUhub3lOdzZ3cGgzYVN2Q2E5cjVLQXBpVFFnV0E?oc=5",
+   "t": "2026-12-08T10:23:38+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "$3,800 caps XAU/USD while near-term structure remains bullish: Gold Price Forecast",
+   "src": "www.tmgm.com",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRTZOMEFDY3c0Q2V4MURyNGctRGFmTEgwd1VIR0k5ZTBzV2tsUFplbTAwakNWWk5yVFowQVFHSFZtdURYYm5MaFAwWkd6WnpIMWJLdl8yQXhfRXBvZHZLVzlpbjVrWGYzd0tXdTlUZ2dnR0lpUTlvOFBsX1pkVVZsQmtzTGlJcW85ZHJZbktyYXNqYkZWM2lWY3l0VU8yME9CelQwRjNZRkdxLTFScjV0YU1XMlMyeFhsVHRaT3pqRlhGczMxQ1doSnV3TzZhWVp5VENmVS1rTkpsVjIzbTNOalJHVzQ?oc=5",
+   "t": "2026-12-08T10:19:48+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3lZOE1YMW9MeFZPOVp3QTU2YnE4R1JoUHBGRzU2ZnpQSEMzY084Qkw0NWNCak4tVV9ZVUg0RFYyZGQxV1NhV1dMbThFeDc4RkRIcGhpaE1fY1Y1amlTWVVjQ1NYMXQzZld5Mk5QQW9UUzhSUXJnUEFYdDRjOFFUNjZSTUg3UjhKNkhtRzVEZ3ZtVFJhZEt3dGQwOG5HdlNFN280LVhJd2hHNHJHU1VDMHJKOWJnaEpMMlF0MWhOT19ZMHRTY0lXTUdDR3RJQ0FvMWNGdGdxSlU?oc=5",
+   "t": "2026-12-08T10:15:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Bond pros prefer buying Treasury notes with the 10-year yield above 5%",
+   "src": "CoinDesk",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGRUbmctY2NjOUMybXVZM0ktQi1XTVVxNnhLcmw3U2ZCNEdqUDREYi1CVjBrVlNfQS1HZTJCbDZwd04yU1U0cllBQWhrWWx6dVBpaG5RMl80c0kweml2VGFUTnBDazZSUFdmNWtYc1lqUW5FZ1hLTTRmclhGSURUM1NPTlFUb1pLcVZNaFF3OWNrYy1PVlRPWjhxTHlYVDBiRW80TDFXUnVDal9vZ0dpZzhuNA?oc=5",
+   "t": "2026-12-08T10:06:51+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "What to expect from the US CPI report later today?",
+   "src": "investingLive",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVEc3Sm5MLTBiX0lTWUhQZWpkRFlSU3JTLXNlcU1VZ1ZqQklyMTJGQU1MeTFhcGhQZmd2WkRLQ0gtakJ1OVpCMDUwRmNhQXBVWjhfTkt0UW8tY1JuODFaLUNPc1FJSHRTTkgxdzk1c2RDUUNnTFpsdmJwNzZGQ0VGc1RMSjNzRXV0?oc=5",
+   "t": "2026-12-08T10:05:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Fed Expected To Hike Interest Rates Despite Trump\u2019s Latest Call for a \u2018Giant\u2019 Cut",
+   "src": "Realtor.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUVvUTdCc0VpVWxBeUktNG1VSktJNnNwMExWdjlHRTh6S25iSWNBdVdIdHdTUzI4RTdjeXJfVWwxUk9MZlZ3NzVKZldsc2pIajdIWFpRbG1iZlVRdFIwLVNDeUhZZDFPUEFzQ2hna1NEOS1RNkVrU2xCdFM5c0RxRm1sUmo4V2hxeGRHaTE1RERuVTNxS1UwV3pXOU9yUEhBTUE?oc=5",
+   "t": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Fed expected to raise rates while Trump insists on lowering them",
+   "src": "EL PA\u00cdS English",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcVdzVTdJdHZ5V2J1RUNrZHFsRzZIMmdSaDkweEF4N1RUWTBsdjQxVEY3bWxZS21VSkpTTGZsZ3BkTWxnRDFGNjhLclBncDZGQlRuRTR4dUE5Wjgxel9OOVVkZURyMHJHRnJpSTZ5MDhDTzNPeFQzNHJRUkZGUE4wMlpyVnRPR2U5UUcyNHBMQWlhNDNybG1IUzRWa29uVDJqdmQzWVJsc25tMC1qV25GOUg4b1dnUnpna2JvZ1MyTWxsanp3ZHdv0gHbAUFVX3lxTFB1dFZkRGVydUJQSGt4WnItMXg1a1pweGZHaWMtcGdIcDROV2pFN2w0ZzRjeVhDSDFpMGR4WHJESng1SkxfbFh6eUxhVFZVMFF2OEx3QmhmbTY3aFlmNFZIRGp5WUx5MFhsanVHNEV4UjRPQlp0ZTdiNlduZERhcTNEZjlLeWFMaGdnWmFwLVowS283TW1zZjd3M05TLTFQU1Z3czFqdFQxMnpINVN0NEoxZkJ5WTZRZ3pWUDJMc0pyQXlNaGhpTjF2Y3ZZLTRfejRQS2pvYlVxT1pNRQ?oc=5",
+   "t": "2026-12-08T09:46:12+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Gold Price Forecast: XAU/USD stalls below $3,800 within a near-term bullish structure",
+   "src": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUW5TWmZ3eWkwWDNiWV9vZ3Jwd2c0QjB1WE1XOG5jajMzbWJPa01rMG5fTGdkd2RoMDg2WUJFb3ExU2c4d2hiVVRkWGZfOVo5Y0hKcGFLc0hzQ0VkVGZzVU9CbDZTVURpNXdvLV9BVk5YNGJJMGdadzJlQU5pSUxpaktZZk5DWlV3LUdCQ242d1hORnZxOXBSalZ1UVRCVWtkYjFDR1QtV0dKa0FMOXVNdFRMZ0ZncWd0dklzWUNOdmlnZl85?oc=5",
+   "t": "2026-12-08T09:44:45+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Oil Prices Extend Slide As Supply Outlook Overshadows Hormuz Risks",
+   "src": "WE News English",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmExRHVya1E4M1pNUUg1VGRZU0xZUTNubVZzb1I3b00xazlDQkVBYjBlYWRWMjdQVVNBQW15ZWxpX016MjZzbzVpNEg0eGMyMG40ZFA4dE5LdThEU0wtVkVacWIyNkdhTzRkbzl4MkhqQl9nQkJVOENzTFYtWlhPSw?oc=5",
+   "t": "2026-12-08T09:21:36+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Opinion | Congress Can Make a Deal on Tariffs",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4teFBwdjFzQUxCeGRaS1ZBZE1CTWtVNXpleFl5dF9zLWo5cTZzQWZJVG5HNER6NDM3ZjNhTW1jMjhReXRlN3NDelpuX0tvSGRiWHFtYzRiQjQ2UHhydm9OWDJzZ0l2MnUzdDh4OVJrTmxZak1NRU90UHhtMHg?oc=5",
+   "t": "2026-12-08T09:21:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+   "t": "2026-12-08T08:47:51+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+   "src": "Dunya News",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVV5NnlLcEVGSXlwMlJ3ZG9sanVpQUUwNl9ITGhScVVKUWNVRlJndVg4eHJ2VF9sWTMteHVScmdDTThsVkUwNy1SdkJCWU1iZDVOcUVpUHZ4M0w3NmZNaTNNR2ZoZ20zdnN2cDFTSTlSMWVzMFZkanBTOVJUTnFna1VDUkJuODEtbHh0ME1oaHJtZGRPQ1hsYkhfUWlDT3J2MHhaUGc3X3ZKdDBveUHSAVZBVV95cUxOaEpwT1pRN2IyNElkcllMWDVDTmhYOUY1bzE2UkZuMmpzLWhtUXhGZlV4N3V1bm0zNVZyakRxUV9wZ2YxLW9pUjMtTHhLTmFTNVRBc2Fwdw?oc=5",
+   "t": "2026-12-08T08:37:30+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "World is getting used to Trump\u2019s tariffs \u2013 and that\u2019s the problem",
+   "src": "Asia Times",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUXFTdG0zbnA3R2VwY1JoQ1YwN3ExOTN2R0t5TTVLWW5xN0RUMklyX2d5ajRFcE1rZUpBQlBLQWNwa1QxUjVlT0UtbFVPTkVBbHVzcHNuSjRPMi0wT3paazZ0bnhESk9RYjdiRG9UN1lKeWRET0RZdVdrYUhpZDBLczAwZm9QUjBTb3EwR1VEV2hmdVpqZXQ4?oc=5",
+   "t": "2026-12-08T08:33:53+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Tariff Compromise in Congress",
+   "src": "AG INFORMATION NETWORK OF THE WEST",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdS1Yb0RqQ0wzQW4wdnlCTFViSlZpQWdkX2NxRGdnaTN4aFl0Ny1UYXNwNUdtWjFZQkhucjVtb0RQaXotbVNEajBJZHIwb053U19MaHFuT2M3R0daSmZPczJiZmpnQW9iVXo3VFl2RTVaUXlibk91RnlrTkRYeGxBeV9hMmFfSndfZGtEUnJDX0VaQlczSHpTdnR6VlFzYzRDM0o4?oc=5",
+   "t": "2026-12-08T08:03:45+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Oil Prices Fall On Supply Strength, Brent Dips Below $90",
+   "src": "MarketForces Africa",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeTNwSUwzbE9hMGJQaFN0RzNIV283R3hwU0tpS01DMkg3Z2JiaFlyNjh3ZjV0cmRwb3JrZ1VQQ19zUjNiMnNNLWtmUnY1ZzZIZGE1VHNOemhQdXZuYzItNEJ6YnFfOUM4VHV5ZG9KYmRBMkJ0SGk4SU9mMlBFckRva2dwbXN2ajlW?oc=5",
+   "t": "2026-12-08T07:51:45+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "November Payrolls Slip, but Other Indicators Point to a Resilient Economy",
+   "src": "Real Estate Daily News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWEswWXpnVHhXVXBkdkJ4SmRtR1RkZEFJTDRZWl9KZFRVTVBDRVlyUzNlbUZIS1c4QXBGcGhVZ2ZaUHVkM3VvTEQxSEdab09VNXVIZzVCelhkWUFWLTdYZjB5U0l2a1NNNkpFS3BORkE1VWE0UXVnb0xxaHFaQUoxRkc0SHBxWjIycmhXcWlUb3dXOGUxakFWVVdYcmw1VWFteURTOFFUbzhrUQ?oc=5",
+   "t": "2026-12-08T07:45:16+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "After the November AI Sell-Off, Here's What History Says the Nasdaq Will Do in 2027",
+   "src": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaUxEYi1hTlNSOE9TanAyUDR0NE9pOXpnaTJpcmR3WW9ZYkxTQ2JnN0hEbTgyRFQ0YXprVWxBV2JJTjFUb0hnMEFkeWRDdlc5RGhkNkRmRGpqVFdzVWllOXpnbEQ3WjlUMndycGpBY29nNUxrRlRDNnRXVnk5OWFSMTFDcG5MS3Vzam9HemhKcE43LXZLQ2UxdHhKMjlDUFU5bkhrYk5BdHMyZ3Vndk5HWGZFVHhqSG1fVTdQTktxZVNyS2s?oc=5",
+   "t": "2026-12-08T07:45:02+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "New EU \u2018Kill Switch\u2019 Aims to Even Trade Odds With US and China",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUNOVzBOYlBSMHFIUmhIT1Boa1ZVWnhYdVRLeVJlMURfdThMa2stdTdyOUlwZldobzJtWVA5djBMaEhxQmt4TlgyT1IxM0FmNDZmdG5XRGhzMWNkbHBGT3FMWnRpYXAyV05wQnN6UGZycjVETldyRkMwNmhXbUNzMkJ1TzlKWVdlMk9tQU1WenBicldwTGttcWIzUFhEcTBITk1IUm1SX0VpZHBCTkI1ag?oc=5",
+   "t": "2026-12-08T07:25:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Treasury yields are little changed ahead of Fed\u2019s December meeting",
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSlB6UDRYRHZMQS0ySGhNZGFBXzlhcHlIbTR3ZUJTRkw4T1FTOEJyWEo0Z0tac2RhTW42c0drbjJuaHJyMHFFdEQtdU5KQnk3U1U1ZmVISVEwQ0pjZGZSb0xDSlh5eTk5ZV8zeGJuc1FXNU9rbVZqMU9PNFloYkNUQUhoM3NGZ9IBiwFBVV95cUxPaHpiTlhnUlVna1poU2lzeERRcGJ0OTZZeTYzQXgybFd4bWJNWFNrM2FLTk94ZFdRS1gycmxSMlJULWFzTEZQcFlkaGM4Nm8xRGRxWk83b1luWUk4ZzhmU1VaRHp4MElCYnRoSFJJaThVV0hnNXlfQndobW9EYVVFM2h1UnhsNDZudkRJ?oc=5",
+   "t": "2026-12-08T07:17:47+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Fed hikes, signals more to come",
+   "src": "kpmg.com",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wQy15WERCMDhWdklCanZfSzdkaEZMMWNrdEtDU25wX1ZZLXBOQUhBeV9GVHVic19Cdzhxblg3OVJoZ1NIeXg0UnpyS3JZSFdTazBqbGVNcTBBQTdJcVloc2xadUJ2QWppeS1QdU1xVDZQQ0N5?oc=5",
+   "t": "2026-12-08T07:16:15+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "EU plans to curb reliance on China for critical supplies",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdHZ6aVUxWG1MejFKNzQ3NzFJUHM5MnViWHpqUk1xZ0t4djRRVDdsdmxmOGxhRUFhZFZRdEJhWDF6aUlLSW9iWnpzVHo1bzdhdkdXZ3RPM1k5U05TTnUwcXBJTTdqU3lPQXJDX2hhUm92VHFrYWtNNl9oUTBFMFdxdWxDX1JoSEE0NUN1S2o5N0FkRTJXY0RnSTd3?oc=5",
+   "t": "2026-12-08T07:10:26+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Oil prices drop for fourth consecutive day despite attacks in Strait of Hormuz",
+   "src": "UkrMedia News",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQktsRF85VnRxT0xpbUNQbEZIcXY5dUNCSEZvdDFnSTZKZnIwNldPMUgydEp2N2ZwLTdKMG5iWU1vaHQwV3VncVZ4UlAtYThPUWRsd0hodEZ4T2VrR01paFZsY21wVjlSTGxfUzYyVXVDSzZ5YWZ6UEJVdklQTXI2VGlyYnV1eFVvX0ln?oc=5",
+   "t": "2026-12-08T06:38:31+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Fed Week and CPI: How Market News Can Move Your Trades",
+   "src": "Vocal",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTVrbGJual9taEZsUDJkME5kSzItT1ZJQWtjQ2thanZJR3lhR0xOdVROZWpsUkpLTTFDZEZ2V19Gb0dYdElESXFwSGZTeGZWYTVFVUV5VXFNWGxlX0dZb2d1SmN0Zl9VTWZYcm1JeEhSdTYzVWgwLTJBRjNBVnZaOGdzbHlIeEU?oc=5",
+   "t": "2026-12-08T06:31:06+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Schumer: Democrats will launch majority with bills on stock trading, healthcare, tariffs",
+   "src": "TelegraphHerald.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWDExM2tRdWdCLU9qTTFKWGVsUzFKTklEVk5FSXkzNkt3UmZwTDJKYm41RGZlaGhVdHJ0OHNTT1lqeXlPYlRsRk9Pdmg2c1pNR1dyVnJvbTRLVS1hTFI0ZnVpN1N6cHZ3aUNaN2d2UkJfN1ZPTnJ0NmxKLUtmVkhsVkxNbnRMZDhiX2lzV2c4VEtjRVhjdy1lcQ?oc=5",
+   "t": "2026-12-08T06:30:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Oil extends decline as supply outlook overshadows Hormuz risks",
+   "src": "Latest news from Azerbaijan",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc29Hd1NzUy1wWUNBSWZMcUtUODVoMF9Wbks5RVJ6aWNtalZuZUR2N09MVi1jZ19WcXdrRW8xVkM0dGhSTkZ0Mk91bXpJRVBOLWh6NXBINnhFQTVQQVM5TEVyMUFnaHBKVlVOS3I0Qy1wMEFQeW9DVzgxMDhsN1FFYkN4dTQ0WnVYY3JF?oc=5",
+   "t": "2026-12-08T05:47:22+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Gold edges down as traders brace for Fed's final rate decision of the year",
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRVFSUW9kTjBHVEEzV3Vjc0NJX1pzUmhkOVpCdVk3aW1Rblp3ZGZxTTVkUlh5eFZ5T19fS2JEY3Utb0w0M0VocWJ4MU1QSEFkdUMwNDdXUWUzNV85bURFcVdmVnFoRmpfel9waHczbWxKV3A5OHZMU3ZvWmlYd2M3OFQ4UVHSAYoBQVVfeXFMTUN6dVY3TkNLSGRPTTFvMEVtM0Y2ZzlibVlVTHB6TnhrMTNUOTJQc0hfLWVNR3NzNHZqWl93VTJyQ2ltZ1M5T0ozblAxXzhmVkYtcDV5NGkxcmE4UGhwdjlCdU9tWlc3X1RBUy1YV3hnMTdyNFEteFJ6RXFvMzJzR1MxNThJd0x0NjJn?oc=5",
+   "t": "2026-12-08T05:46:53+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Morning Bid: The Fed after 'peak Trump'",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEenpzUGFqdVp0aXExUFpyWU9hcXI3MmJMQ2Q5bWtSbXg2YVdFdjJEVjF3QjZleGkxWlM0aUo2al9feU5tNTRhSlVDQWJZX2RjcTYzRXB2RmZkQ3FKR21iNGEyU1NkNVZYb1owUUdlNUtmNmNIeXlxY3NUS0ZPWVE?oc=5",
+   "t": "2026-12-08T05:39:14+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Gold prices in Dubai recover some of Monday\u2019s losses",
+   "src": "Khaleej Times",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLVl4VVJ0VVl3ZzhjeEtHMWoySzluYUZ1Z2JadHdMel9vZ1UyWU83aFRpS2tyQy13dlJoWUp5QVlOREpjNWhuNVJFc3dNdXdsc2JCc1BpMlRkTlc0TU8wRXItWWNCUjNLa0JINlM0SkRkUzdyNlRJdkFDeEdPMmh6S1oyS2txbk1wS29fZVhvV01JVnPSAZsBQVVfeXFMTzJ3OXhmVXh1dXRlS1R5emx6bXIzU3RITGNvdmRrWmlvZVFuOTNCQ29tS0hZajQ2MHdrNFY0RnJWblE2cnduclZBQTJOalVKRG9QU09DQ3ZCRWdqdHBPR0NmU0ViWnNBNWxzck9CV1pVaW5naWNYa1dNWVB3MXJiT3NzOGluN3NmQjRTcmpsVXE5c0hUd1huSlV1UkU?oc=5",
+   "t": "2026-12-08T05:12:06+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Federal Job Openings Rise as Payrolls Fall",
+   "src": "Briefs Finance",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWno3ZWdUWXdGeVJVU3FWc2NxbFM4VWVfTVgzWWgyM2htVkwtQWNOaG91amItbnYzaV9Vb0JzRkNqZjdQXzdDa3hONUYycXNHN09yZGliM0tzRnRrV2x6cWRnMHg4QVBoRnBvMEI5cm1WTE8yU3dHa2ZUY0RhbHJaYnNBWGFQWGRZMXVKQjktc3M?oc=5",
+   "t": "2026-12-08T04:16:00+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Oil prices steady as surplus concern outweighs Hormuz shipping risk",
+   "src": "WTVB",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNakl3RHktUGNjNjgzMXpGV1VnVzN5dERpYXAydTE3aXcyb1dueFFSYlRqNjNEby0tVDlDSWotNUl0RllQX2UteXdTVm03X2gydWhleFVzX0pmQkc1UzFqRll6QlFSM0ZyZVFyZ0ZEckFwNTJ6amxTaEJMOXJpcHNpMGNJX3ZtY2tMVmlKdDdmNmhzaGVtZmhZM1pyVmtMbXM3b0E?oc=5",
+   "t": "2026-12-08T04:05:08+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Crude Oil Prices Fall Over 8% in a Month: Why are Brent & WTI under pressure despite Strait of Hormuz attacks?",
+   "src": "Zee Business",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYkRQV2FjOFdWcmIwMldVX3ZITW9OZGhzT1lwMWxJWl9RR1g5eWJMX2FLZFN4ODhuZ1hGZTlNTG8zWUQwUzhDdkFnbFFvVlB1MTYxOEtsTWVLbHQxVjlxejhjZkVPSVRVNmVKWHgzQ2ZpNXFPYVVodVJhZ1lYX0Y3d24yYk9OMGZweFJ4eU9zd1ljMTZoTjR2RzN6ZE8wbXl5dlpyU2VlbDZjajl6ZkFSc1FOUnJQcHAyd0kyWGI0cDlodmYzOGtBZHJRMk5iNG9LcTRmUXIwNEtMcndhbXFfWC01RzJEeU9DMzBJX0ZJcTd4UQ?oc=5",
+   "t": "2026-12-08T03:47:46+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "Gold Price Forecast: XAU/USD defends key 21-day SMA as focus shifts to Fed meeting",
+   "src": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWFNrZUFrNklLUDlkTTN5QmF3WExvdUpIZHVuQ0JJbWk4ajI0VHhlTmtwbE9sX2ZBVjJjRTZjZ0kxaVhXUm1OS3RhOS1Xd2FsNzAxLTRjNlZRMHUtQlpScl96NkNjVzUwaGtlT0lCOTQtMW9FT19YTGhaTk9tWEF0T0lTX0pzbjVsVGx0YzdYOXd2UzdTbFhIekNITk42VWU3WnJjNGJTNXpjVjV1R1dvUHpDSzNkS24xSzVrSWlsa0ZmTFJITTFR?oc=5",
+   "t": "2026-12-08T03:01:30+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "India Retail Inflation Seen Rising to 6.33% in November on Food Prices, Above 6% Through Q4: UBI Report",
+   "src": "Mathrubhumi English",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQalU0MXZObUY2ZDAtb2ZfSF9Ga0ViSmVIamhERWtpRlRiM3V0N2ZwMGlCLWlQRzRwM05oTXE1RU9xZjgwaE1LUTFJMXl6LUwtNjhoUGk4WF95SnFWOVZ0RTZ3N3FBUnFKeE1LMkllWTI3LUxHa2djUFpSZWhjRlJzbkhZMTYtSERPSF9YSEd0dnMtSVp2bDlNanRpNWpiUVNvdHNoWjQyZmo1S3NnNUJQRVhHNFFSUEItQzVzenlUTm9ua1RDZk5MVXRzS3N4Vks5VkI4MVdR0gHWAUFVX3lxTFBqVTQxdk5tRjZkMC1vZl9IX0ZrRWJKZUhqaERFa2lGVGIzdXQ3ZnAwaUItaVBHNHAzTmhNcTVFT3FmODBoTUtRMUkxeXotTC02OGhQaThYX3lKcVY5VnRFNnc3cUFScUp4TUsySWVZMjctTEdrZ2NQWlJlaGNGUnNuSFkxNi1IRE9IX1hIR3R2cy1JWnZsOU1qdGk1amJRU290c2haNDJmajVLc2c1QlBFWEc0UVJQQi1DNXN6eVROb25rVENmTkxVdHNLc3hWSzlWQjgxV1E?oc=5",
+   "t": "2026-12-08T02:55:18+00:00"
+  },
+  {
+   "d": "2026-12-08",
+   "title": "China\u2019s November import growth hit five-year high, outpacing exports for second month",
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5",
+   "t": "2026-12-08T02:50:00+00:00"
   }
  ],
  "stats": {
   "feeds_ok": 13,
   "feeds_total": 14,
-  "raw": 832,
+  "raw": 828,
   "kept": 120,
-  "newest_t": "2026-12-08T00:01:29+00:00",
-  "newest_src": "Bloomberg.com"
+  "newest_t": "2026-12-08T22:03:27+00:00",
+  "newest_src": "RFD-TV"
  },
  "report": [
   {
@@ -941,12 +941,12 @@ window.MW_DATA = {
  "read": {
   "asof": "2026-12-08",
   "summary": [
-   "Rates: the 10Y yield is 5.01% (+0bp on the day, +8bp over 5 days); 2Y 4.79%, 10Y\u20132Y +22bp. Over five days the curve showed bear steepening (long yields rising faster).",
+   "Rates: the 10Y yield is 5.01% (+0bp on the day, -5bp over 5 days); 2Y 4.83%, 10Y\u20132Y +18bp. Over five days the curve showed bull flattening (long yields falling faster).",
    "Policy path: the 6-month bill yields 4.54% against an effective funds rate of 3.89%, so bills price about +65bp (+2.6 quarter-point steps) over six months. A rough proxy: bills trade a few bp away from the policy rate even when no change is expected.",
-   "Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.12%, -3bp over 5 days.",
+   "Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.13%, -5bp over 5 days.",
    "Jobs (Nov): payrolls -6K, 3-month average 47K (the three months before: 69K), unemployment 4.0% (-0.1 pt over 3 months).",
-   "Stocks: the S&P 500 is 7,223 (-1.0% on the day, -1.7% over 5 days), 7.6% below its 64-day high; VIX 23.3 is elevated.",
-   "Oil, dollar and gold: Brent $89.37 (-6.6% in 5 days); dollar index 104.68 (+0.3% in 5 days); gold $3,808 (+3.9% in 5 days)."
+   "Stocks: the S&P 500 is 7,257 (+0.5% on the day, -2.0% over 5 days), 7.2% below its 64-day high; VIX 21.8 is elevated.",
+   "Oil, dollar and gold: Brent $90.72 (-4.3% in 5 days); dollar index 104.74 (+0.0% in 5 days); gold $3,783 (+4.3% in 5 days)."
   ],
   "leads": {
    "dec": [
@@ -963,8 +963,8 @@ window.MW_DATA = {
     },
     {
      "key": "y2",
-     "n": "The 2Y yield, the market's read of the Fed, moved +5bp in 5 trading days (now 4.79%)",
-     "v": 0.42,
+     "n": "The 2Y yield, the market's read of the Fed, moved -1bp in 5 trading days (now 4.83%)",
+     "v": -0.08,
      "w": 0.6,
      "d": "2026-12-08",
      "src": [
@@ -974,8 +974,8 @@ window.MW_DATA = {
     },
     {
      "key": "be",
-     "n": "The 10Y inflation breakeven is 2.12%, -3bp over 5 days",
-     "v": -0.38,
+     "n": "The 10Y inflation breakeven is 2.13%, -5bp over 5 days",
+     "v": -0.62,
      "w": 0.4,
      "d": "2026-12-08",
      "src": [
@@ -985,8 +985,8 @@ window.MW_DATA = {
     },
     {
      "key": "oil5",
-     "n": "Brent moved -6.6% over 5 trading days (now $89.37)",
-     "v": -0.82,
+     "n": "Brent moved -4.3% over 5 trading days (now $90.72)",
+     "v": -0.54,
      "w": 0.5,
      "d": "2026-12-08",
      "src": [
@@ -996,8 +996,8 @@ window.MW_DATA = {
     },
     {
      "key": "vix",
-     "n": "VIX at 23.3 (elevated): stress makes the Fed less willing to tighten",
-     "v": -0.44,
+     "n": "VIX at 21.8 (elevated): stress makes the Fed less willing to tighten",
+     "v": -0.32,
      "w": 0.4,
      "d": "2026-12-08",
      "src": [
@@ -1031,7 +1031,7 @@ window.MW_DATA = {
     },
     {
      "key": "be20",
-     "n": "The 10Y breakeven moved -12bp over 20 trading days",
+     "n": "The 10Y breakeven moved -10bp over 20 trading days",
      "v": -1.0,
      "w": 0.5,
      "d": "2026-12-08",
@@ -1067,15 +1067,15 @@ window.MW_DATA = {
    ]
   },
   "curve": {
-   "d": "2026-12-07",
+   "d": "2026-12-08",
    "y10": 5.01,
-   "y2": 4.79,
+   "y2": 4.83,
    "y3m": 4.37,
-   "y30": 5.37,
+   "y30": 5.38,
    "d10_1": 0.0,
-   "d10_5": 8.000000000000007,
-   "d2_5": 4.999999999999982,
-   "move5": "bear steepening (long yields rising faster)"
+   "d10_5": -4.999999999999982,
+   "d2_5": -0.9999999999999787,
+   "move5": "bull flattening (long yields falling faster)"
   },
   "policy": {
    "effr": 3.89,
@@ -1083,14 +1083,14 @@ window.MW_DATA = {
    "hi": 4.0,
    "gap_3m": 48.0,
    "gap_6m": 65.0,
-   "gap_1y": 79.0,
+   "gap_1y": 82.0,
    "steps_6m": 2.6
   },
   "breakeven": {
-   "now": 2.12,
-   "d": "2026-12-07",
-   "d5": -3.0,
-   "d20": -12.0
+   "now": 2.13,
+   "d": "2026-12-08",
+   "d5": -5.0,
+   "d20": -10.0
   },
   "labor": {
    "ref": "2026-11",
@@ -1102,51 +1102,48 @@ window.MW_DATA = {
   },
   "market": {
    "spx": {
-    "last": 7222.5400390625,
-    "d": "2026-12-07",
-    "chg1": -1.02,
-    "chg5": -1.66,
-    "chg20": -2.09,
-    "from_high": -7.63
+    "last": 7257.080078125,
+    "d": "2026-12-08",
+    "chg1": 0.48,
+    "chg5": -1.99,
+    "chg20": -3.88,
+    "from_high": -7.19
    },
    "vix": {
-    "last": 23.260000228881836,
-    "d": "2026-12-07",
-    "chg1": 7.34,
-    "chg5": 5.92,
-    "chg20": 16.77
+    "last": 21.829999923706055,
+    "d": "2026-12-08",
+    "chg1": -6.15,
+    "chg5": 13.34,
+    "chg20": 12.18
    },
    "brent": {
-    "last": 89.37000274658203,
-    "d": "2026-12-07",
-    "chg1": -2.47,
-    "chg5": -6.58,
-    "chg20": -9.1
+    "last": 90.72000122070312,
+    "d": "2026-12-08",
+    "chg1": 0.92,
+    "chg5": -4.29,
+    "chg20": -2.0
    },
    "dxy": {
-    "last": 104.67500305175781,
-    "d": "2026-12-07",
-    "chg1": -0.21,
-    "chg5": 0.27,
-    "chg20": 2.32
+    "last": 104.73600006103516,
+    "d": "2026-12-08",
+    "chg1": 0.09,
+    "chg5": 0.02,
+    "chg20": 3.04
    },
    "gold": {
-    "last": 3807.5,
-    "d": "2026-12-07",
-    "chg1": 0.64,
-    "chg5": 3.87,
-    "chg20": -6.56
+    "last": 3783.10009765625,
+    "d": "2026-12-08",
+    "chg1": -0.04,
+    "chg5": 4.28,
+    "chg20": -8.05
    }
   },
   "auto_lean": {
-   "dec": 0.15,
+   "dec": 0.085,
    "cpi": -1.0,
    "nfp": -0.02
   },
-  "changes": [
-   "The 10Y yield moved from 5.08% to 5.01% since the last run.",
-   "The data-driven lean for the next Fed decision moved from +0.39 to +0.15 (more dovish)."
-  ]
+  "changes": []
  },
  "scorecard": {
   "summary": {
