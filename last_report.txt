@@ -1,4 +1,4 @@
-MACRO WIRE RUN  2026-12-09T07:38:34+00:00
+MACRO WIRE RUN  2026-12-10T01:27:16+00:00
 
 1. COLLECT - sources
    Treasury               ok    2 of 2 requests ok
@@ -11,24 +11,26 @@ MACRO WIRE RUN  2026-12-09T07:38:34+00:00
 2. VALIDATE - 32 checks: 32 ok, 0 warnings, 0 failed
 
 3. UNDERSTAND - what the data says
-   - Rates: the 10Y yield is 5.01% (+0bp on the day, -5bp over 5 days); 2Y 4.83%, 10Y–2Y +18bp. Over five days the curve showed bull flattening (long yields falling faster).
+   - Rates: the 10Y yield is 4.92% (-9bp on the day, -15bp over 5 days); 2Y 4.78%, 10Y–2Y +14bp. Over five days the curve showed bull flattening (long yields falling faster).
    - Policy path: the 6-month bill yields 4.54% against an effective funds rate of 3.89%, so bills price about +65bp (+2.6 quarter-point steps) over six months. A rough proxy: bills trade a few bp away from the policy rate even when no change is expected.
-   - Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.13%, -5bp over 5 days.
+   - Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.11%, -5bp over 5 days.
    - Jobs (Nov): payrolls -6K, 3-month average 47K (the three months before: 69K), unemployment 4.0% (-0.1 pt over 3 months).
-   - Stocks: the S&P 500 is 7,257 (+0.5% on the day, -2.0% over 5 days), 7.2% below its 64-day high; VIX 21.8 is elevated.
-   - Oil, dollar and gold: Brent $88.49 (-7.2% in 5 days); dollar index 104.83 (-0.0% in 5 days); gold $3,783 (+2.8% in 5 days).
+   - Stocks: the S&P 500 is 7,258 (+0.0% on the day, -1.9% over 5 days), 7.2% below its 64-day high; VIX 20.7 is elevated.
+   - Oil, dollar and gold: Brent $87.62 (-8.1% in 5 days); dollar index 104.61 (-0.2% in 5 days); gold $3,814 (+3.6% in 5 days).
+   * changed: The 10Y yield moved from 5.01% to 4.92% since the last run.
+   * changed: The data-driven lean for the next Fed decision moved from +0.03 to -0.09 (more dovish).
 
    Data-driven leans (-1 dovish ... +1 hawkish; the page adds its typed leads to these)
-   next Fed decision  +0.03  from 6 leads
+   next Fed decision  -0.09  from 6 leads
       +1.00 (weight 0.8)  The 6-month bill yields 65bp above the policy rate; after a normal 5bp bill premium that is about +60bp (+2.4 quarter-point steps) priced over six months, a rough read of the market's path
-      -0.90 (weight 0.5)  Brent moved -7.2% over 5 trading days (now $88.49)
-      -0.62 (weight 0.4)  The 10Y inflation breakeven is 2.13%, -5bp over 5 days
+      -1.00 (weight 0.5)  Brent moved -8.1% over 5 trading days (now $87.62)
+      -0.67 (weight 0.6)  The 2Y yield, the market's read of the Fed, moved -8bp in 5 trading days (now 4.78%)
+      -0.63 (weight 0.4)  The 10Y inflation breakeven is 2.11%, -5bp over 5 days
       +0.33 (weight 0.5)  Unemployment is 4.0%, -0.1 pt over 3 months; a rising rate argues for patience
-      -0.32 (weight 0.4)  VIX at 21.8 (elevated): stress makes the Fed less willing to tighten
-      -0.08 (weight 0.6)  The 2Y yield, the market's read of the Fed, moved -1bp in 5 trading days (now 4.83%)
+      -0.23 (weight 0.4)  VIX at 20.7 (elevated): stress makes the Fed less willing to tighten
    CPI                -1.00  from 2 leads
       -1.00 (weight 0.8)  Brent averaged $94.83 in Nov against $108.62 in the month before, -12.7%; oil feeds pump prices within weeks
-      -1.00 (weight 0.5)  The 10Y breakeven moved -10bp over 20 trading days
+      -1.00 (weight 0.5)  The 10Y breakeven moved -11bp over 20 trading days
    jobs report        -0.02  from 2 leads
       -0.37 (weight 0.5)  Payroll growth averaged 47K over the last 3 months against 69K in the 3 before
       +0.33 (weight 0.5)  Unemployment is 4.0%, -0.1 pt over 3 months; a rising rate argues for patience
@@ -42,6 +44,6 @@ MACRO WIRE RUN  2026-12-09T07:38:34+00:00
    tile brent  refreshed
    tile gold   refreshed
    tile spx    refreshed
-   headlines: 120 kept of 820 fetched from 13 of 14 feeds
+   headlines: 120 kept of 804 fetched from 13 of 14 feeds
    scorecard (machine lean vs what the data then did): jobs 0 of 1
    wrote data.js - reload macro-wire.html
