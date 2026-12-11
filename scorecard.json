@@ -7,12 +7,24 @@
    "lean": 0.5,
    "actual": -117.0,
    "hit": false
+  },
+  {
+   "id": "cpi",
+   "ref": "2026-11",
+   "asof": "2026-12-10",
+   "lean": -1.0,
+   "actual": -0.062,
+   "hit": true
   }
  ],
  "summary": {
   "nfp": {
    "n": 1,
    "hits": 0
+  },
+  "cpi": {
+   "n": 1,
+   "hits": 1
   }
  },
  "note": "Machine lean only (no typed leads). 'Hit' means the release came in above (or below) its own 3-month trend in the direction the lean pointed. It is a proxy, not a score against consensus, and a few calls prove little."
