@@ -1,4 +1,4 @@
-MACRO WIRE RUN  2026-12-12T04:08:11+00:00
+MACRO WIRE RUN  2026-12-15T08:34:22+00:00
 
 1. COLLECT - sources
    Treasury               ok    2 of 2 requests ok
@@ -11,29 +11,26 @@ MACRO WIRE RUN  2026-12-12T04:08:11+00:00
 2. VALIDATE - 32 checks: 32 ok, 0 warnings, 0 failed
 
 3. UNDERSTAND - what the data says
-   - Rates: the 10Y yield is 4.88% (-5bp on the day, -13bp over 5 days); 2Y 4.74%, 10Y–2Y +14bp. Over five days the curve showed bull flattening (long yields falling faster).
-   - Policy path: the 6-month bill yields 4.55% against an effective funds rate of 4.14%, so bills price about +41bp (+1.6 quarter-point steps) over six months. A rough proxy: bills trade a few bp away from the policy rate even when no change is expected.
-   - Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.09%, -2bp over 5 days.
+   - Rates: the 10Y yield is 4.86% (-2bp on the day, -15bp over 5 days); 2Y 4.72%, 10Y–2Y +14bp. Over five days the curve showed bull flattening (long yields falling faster).
+   - Policy path: the 6-month bill yields 4.58% against an effective funds rate of 4.14%, so bills price about +44bp (+1.8 quarter-point steps) over six months. A rough proxy: bills trade a few bp away from the policy rate even when no change is expected.
+   - Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.08%, -4bp over 5 days.
    - Inflation (Nov CPI): 3.7% a year, core 2.9%; core rose 0.24% on the month, slower than the 0.31% average of the three months before.
    - Jobs (Nov): payrolls -6K, 3-month average 47K (the three months before: 69K), unemployment 4.0% (-0.1 pt over 3 months).
-   - Stocks: the S&P 500 is 7,066 (+0.3% on the day, -3.2% over 5 days), 9.6% below its 64-day high; VIX 23.2 is elevated.
-   - Oil, dollar and gold: Brent $82.74 (-9.7% in 5 days); dollar index 105.49 (+0.6% in 5 days); gold $3,753 (-0.8% in 5 days).
-   * changed: Brent moved from $88.23 to $82.74.
-   * changed: VIX moved from 26.2 to 23.2.
-   * changed: The data-driven lean for the CPI moved from -0.36 to -0.48 (more dovish).
+   - Stocks: the S&P 500 is 6,985 (-1.1% on the day, -3.3% over 5 days), 10.7% below its 64-day high; VIX 23.7 is elevated.
+   - Oil, dollar and gold: Brent $84.56 (-6.8% in 5 days); dollar index 105.93 (+1.1% in 5 days); gold $3,724 (-1.9% in 5 days).
 
    Data-driven leans (-1 dovish ... +1 hawkish; the page adds its typed leads to these)
-   next Fed decision  -0.02  from 7 leads
-      +1.00 (weight 0.8)  The 6-month bill yields 41bp above the policy rate; after a normal 5bp bill premium that is about +36bp (+1.4 quarter-point steps) priced over six months, a rough read of the market's path
-      -1.00 (weight 0.5)  Brent moved -9.7% over 5 trading days (now $82.74)
-      -0.42 (weight 0.6)  The 2Y yield, the market's read of the Fed, moved -5bp in 5 trading days (now 4.74%)
-      -0.44 (weight 0.4)  VIX at 23.2 (elevated): stress makes the Fed less willing to tighten
+   next Fed decision  -0.06  from 7 leads
+      +1.00 (weight 0.8)  The 6-month bill yields 44bp above the policy rate; after a normal 5bp bill premium that is about +39bp (+1.6 quarter-point steps) priced over six months, a rough read of the market's path
+      -0.85 (weight 0.5)  Brent moved -6.8% over 5 trading days (now $84.56)
+      -0.58 (weight 0.6)  The 2Y yield, the market's read of the Fed, moved -7bp in 5 trading days (now 4.72%)
+      -0.50 (weight 0.4)  The 10Y inflation breakeven is 2.08%, -4bp over 5 days
+      -0.47 (weight 0.4)  VIX at 23.7 (elevated): stress makes the Fed less willing to tighten
       +0.33 (weight 0.5)  Unemployment is 4.0%, -0.1 pt over 3 months; a rising rate argues for patience
-      -0.25 (weight 0.4)  The 10Y inflation breakeven is 2.09%, -2bp over 5 days
       -0.04 (weight 0.7)  Latest core CPI (Nov) rose 0.24% on the month; 0.25% a month is about 3% a year
-   CPI                -0.48  from 3 leads
-      -1.00 (weight 0.5)  The 10Y breakeven moved -15bp over 20 trading days
-      -0.42 (weight 0.8)  Brent averaged $90.88 in Dec against $94.83 in the month before, -4.2%; oil feeds pump prices within weeks
+   CPI                -0.52  from 3 leads
+      -1.00 (weight 0.5)  The 10Y breakeven moved -16bp over 20 trading days
+      -0.52 (weight 0.8)  Brent averaged $89.94 in Dec against $94.83 in the month before, -5.2%; oil feeds pump prices within weeks
       -0.04 (weight 0.5)  Latest core CPI (Nov) rose 0.24% on the month; 0.25% a month is about 3% a year
    jobs report        -0.02  from 2 leads
       -0.37 (weight 0.5)  Payroll growth averaged 47K over the last 3 months against 69K in the 3 before
