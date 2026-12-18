@@ -1,4 +1,4 @@
-MACRO WIRE RUN  2026-12-17T23:35:30+00:00
+MACRO WIRE RUN  2026-12-18T16:44:57+00:00
 
 1. COLLECT - sources
    Treasury               ok    2 of 2 requests ok
@@ -16,23 +16,22 @@ MACRO WIRE RUN  2026-12-17T23:35:30+00:00
    - Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.13%, +0bp over 5 days.
    - Inflation (Nov CPI): 3.7% a year, core 2.9%; core rose 0.24% on the month, slower than the 0.31% average of the three months before.
    - Jobs (Nov): payrolls -6K, 3-month average 47K (the three months before: 69K), unemployment 4.0% (-0.1 pt over 3 months).
-   - Stocks: the S&P 500 is 7,197 (+3.2% on the day, +2.1% over 5 days), 8.0% below its 64-day high; VIX 20.4 is elevated.
-   - Oil, dollar and gold: Brent $87.19 (-3.3% in 5 days); dollar index 106.03 (+0.3% in 5 days); gold $3,710 (-1.0% in 5 days).
-   * changed: The 10Y yield moved from 4.90% to 4.99% since the last run.
-   * changed: The data-driven lean for the next Fed decision moved from +0.05 to +0.21 (more hawkish).
-   * changed: The data-driven lean for the CPI moved from -0.55 to -0.44 (more hawkish).
+   - Stocks: the S&P 500 is 7,306 (+1.5% on the day, +3.4% over 5 days), 6.6% below its 65-day high; VIX 18.1 is normal.
+   - Oil, dollar and gold: Brent $87.76 (+3.5% in 5 days); dollar index 106.30 (+0.8% in 5 days); gold $3,665 (-2.1% in 5 days).
+   * changed: VIX moved from 20.4 to 18.1.
+   * changed: The data-driven lean for the next Fed decision moved from +0.21 to +0.33 (more hawkish).
 
    Data-driven leans (-1 dovish ... +1 hawkish; the page adds its typed leads to these)
-   next Fed decision  +0.21  from 7 leads
+   next Fed decision  +0.33  from 7 leads
       +1.00 (weight 0.8)  The 6-month bill yields 46bp above the policy rate; after a normal 5bp bill premium that is about +41bp (+1.6 quarter-point steps) priced over six months, a rough read of the market's path
-      -0.41 (weight 0.5)  Brent moved -3.3% over 5 trading days (now $87.19)
+      +0.44 (weight 0.5)  Brent moved +3.5% over 5 trading days (now $87.76)
       +0.33 (weight 0.5)  Unemployment is 4.0%, -0.1 pt over 3 months; a rising rate argues for patience
       +0.25 (weight 0.6)  The 2Y yield, the market's read of the Fed, moved +3bp in 5 trading days (now 4.81%)
-      -0.20 (weight 0.4)  VIX at 20.4 (elevated): stress makes the Fed less willing to tighten
       -0.04 (weight 0.7)  Latest core CPI (Nov) rose 0.24% on the month; 0.25% a month is about 3% a year
+      -0.01 (weight 0.4)  VIX at 18.1 (normal): stress makes the Fed less willing to tighten
       +0.00 (weight 0.4)  The 10Y inflation breakeven is 2.13%, +0bp over 5 days
-   CPI                -0.44  from 3 leads
-      -0.58 (weight 0.8)  Brent averaged $89.33 in Dec against $94.83 in the month before, -5.8%; oil feeds pump prices within weeks
+   CPI                -0.43  from 3 leads
+      -0.57 (weight 0.8)  Brent averaged $89.39 in Dec against $94.83 in the month before, -5.7%; oil feeds pump prices within weeks
       -0.60 (weight 0.5)  The 10Y breakeven moved -6bp over 20 trading days
       -0.04 (weight 0.5)  Latest core CPI (Nov) rose 0.24% on the month; 0.25% a month is about 3% a year
    jobs report        -0.02  from 2 leads
@@ -48,6 +47,6 @@ MACRO WIRE RUN  2026-12-17T23:35:30+00:00
    tile brent  refreshed
    tile gold   refreshed
    tile spx    refreshed
-   headlines: 120 kept of 753 fetched from 14 of 14 feeds
+   headlines: 120 kept of 752 fetched from 14 of 14 feeds
    scorecard (machine lean vs what the data then did): jobs 0 of 1; CPI 1 of 1
    wrote data.js - reload macro-wire.html
