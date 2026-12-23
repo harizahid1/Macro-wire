@@ -1,4 +1,4 @@
-MACRO WIRE RUN  2026-12-22T17:56:38+00:00
+MACRO WIRE RUN  2026-12-23T00:25:32+00:00
 
 1. COLLECT - sources
    Treasury               ok    2 of 2 requests ok
@@ -11,28 +11,27 @@ MACRO WIRE RUN  2026-12-22T17:56:38+00:00
 2. VALIDATE - 32 checks: 32 ok, 0 warnings, 0 failed
 
 3. UNDERSTAND - what the data says
-   - Rates: the 10Y yield is 5.02% (+4bp on the day, +16bp over 5 days); 2Y 4.86%, 10Y–2Y +16bp. Over five days the curve showed a parallel rise.
+   - Rates: the 10Y yield is 5.02% (+0bp on the day, +18bp over 5 days); 2Y 4.85%, 10Y–2Y +17bp. Over five days the curve showed a parallel rise.
    - Policy path: the 6-month bill yields 4.65% against an effective funds rate of 4.14%, so bills price about +51bp (+2.0 quarter-point steps) over six months. A rough proxy: bills trade a few bp away from the policy rate even when no change is expected.
-   - Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.15%, +7bp over 5 days.
+   - Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.16%, +9bp over 5 days.
    - Inflation (Nov CPI): 3.7% a year, core 2.9%; core rose 0.24% on the month, slower than the 0.31% average of the three months before.
    - Jobs (Nov): payrolls -6K, 3-month average 47K (the three months before: 69K), unemployment 4.0% (-0.1 pt over 3 months).
-   - Stocks: the S&P 500 is 7,292 (-0.8% on the day, +5.8% over 5 days), 6.7% below its 65-day high; VIX 17.9 is normal.
-   - Oil, dollar and gold: Brent $91.14 (+9.6% in 5 days); dollar index 106.16 (+0.4% in 5 days); gold $3,606 (-3.5% in 5 days).
-   * changed: Brent moved from $88.23 to $91.14.
+   - Stocks: the S&P 500 is 7,349 (+0.7% on the day, +5.2% over 5 days), 6.0% below its 63-day high; VIX 17.4 is normal.
+   - Oil, dollar and gold: Brent $91.31 (+9.8% in 5 days); dollar index 106.16 (+0.2% in 5 days); gold $3,618 (-3.2% in 5 days).
 
    Data-driven leans (-1 dovish ... +1 hawkish; the page adds its typed leads to these)
-   next Fed decision  +0.61  from 7 leads
+   next Fed decision  +0.63  from 7 leads
       +1.00 (weight 0.8)  The 6-month bill yields 51bp above the policy rate; after a normal 5bp bill premium that is about +46bp (+1.8 quarter-point steps) priced over six months, a rough read of the market's path
-      +1.00 (weight 0.6)  The 2Y yield, the market's read of the Fed, moved +14bp in 5 trading days (now 4.86%)
-      +1.00 (weight 0.5)  Brent moved +9.6% over 5 trading days (now $91.14)
-      +0.87 (weight 0.4)  The 10Y inflation breakeven is 2.15%, +7bp over 5 days
+      +1.00 (weight 0.6)  The 2Y yield, the market's read of the Fed, moved +18bp in 5 trading days (now 4.85%)
+      +1.00 (weight 0.5)  Brent moved +9.8% over 5 trading days (now $91.31)
+      +1.00 (weight 0.4)  The 10Y inflation breakeven is 2.16%, +9bp over 5 days
       +0.33 (weight 0.5)  Unemployment is 4.0%, -0.1 pt over 3 months; a rising rate argues for patience
       -0.04 (weight 0.7)  Latest core CPI (Nov) rose 0.24% on the month; 0.25% a month is about 3% a year
-      +0.01 (weight 0.4)  VIX at 17.9 (normal): stress makes the Fed less willing to tighten
-   CPI                -0.25  from 3 leads
-      -0.54 (weight 0.8)  Brent averaged $89.72 in Dec against $94.83 in the month before, -5.4%; oil feeds pump prices within weeks
+      +0.05 (weight 0.4)  VIX at 17.4 (normal): stress makes the Fed less willing to tighten
+   CPI                -0.17  from 3 leads
+      -0.54 (weight 0.8)  Brent averaged $89.73 in Dec against $94.83 in the month before, -5.4%; oil feeds pump prices within weeks
+      +0.30 (weight 0.5)  The 10Y breakeven moved +3bp over 20 trading days
       -0.04 (weight 0.5)  Latest core CPI (Nov) rose 0.24% on the month; 0.25% a month is about 3% a year
-      -0.00 (weight 0.5)  The 10Y breakeven moved -0bp over 20 trading days
    jobs report        -0.02  from 2 leads
       -0.37 (weight 0.5)  Payroll growth averaged 47K over the last 3 months against 69K in the 3 before
       +0.33 (weight 0.5)  Unemployment is 4.0%, -0.1 pt over 3 months; a rising rate argues for patience
