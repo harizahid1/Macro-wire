@@ -1,7 +1,7 @@
 /* Written by update.py (collect, validate, understand, project). Safe to delete; the page then shows its built-in snapshot. */
 window.MW_DATA = {
  "pipeline": 2,
- "generated": "2026-12-24T17:41:00+00:00",
+ "generated": "2026-12-25T00:07:28+00:00",
  "levels": {
   "ffr": {
    "k": "Fed funds target",
@@ -23,9 +23,9 @@ window.MW_DATA = {
   },
   "y10": {
    "k": "US 10Y yield",
-   "v": "5.03%",
-   "s": "2Y 4.86% \u00b7 10Y\u20132Y +17bp \u00b7 +1bp on the day \u00b7 +13bp in 5 days",
-   "d": "Dec 23 close"
+   "v": "5.04%",
+   "s": "2Y 4.85% \u00b7 10Y\u20132Y +19bp \u00b7 +1bp on the day \u00b7 +5bp in 5 days",
+   "d": "Dec 24 close"
   },
   "dxy": {
    "k": "Dollar index",
@@ -35,24 +35,164 @@ window.MW_DATA = {
   },
   "brent": {
    "k": "Brent crude",
-   "v": "$88.32",
-   "s": "-2.6% on the day \u00b7 -1.5% in 5 days \u00b7 WTI $81.16",
+   "v": "$88.22",
+   "s": "-2.7% on the day \u00b7 -1.6% in 5 days \u00b7 WTI $80.93",
    "d": "Dec 24"
   },
   "gold": {
    "k": "Gold, front future",
-   "v": "$3,646",
+   "v": "$3,647",
    "s": "+0.8% on the day",
    "d": "Dec 24"
   },
   "spx": {
    "k": "S&P 500",
-   "v": "7,427",
-   "s": "+0.66% on the day \u00b7 Nasdaq 25,175 (+0.6%) \u00b7 VIX 14.9",
+   "v": "7,431",
+   "s": "+0.71% on the day \u00b7 Nasdaq 25,187 (+0.6%) \u00b7 VIX 14.8",
    "d": "Dec 24 close"
   }
  },
  "headlines": [
+  {
+   "d": "2026-12-24",
+   "title": "When will mortgage rates go down? Why 7% could be the new normal.",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX2I3ZXZjZGZCN1lmZXhCSW8tdFBoUlFDWEFHakJzQjlCM2Ixc0JjblNraVNSM2pYb01ZRVN0T2VwcVRQNm9DU3JkRnVEaTV5RjNpY2x5eDlLOVlETXFaajlhZGJ3LWxJaWV0cFJ5UGhzLUFZdzZSSGN6YkM5X084blBsbjdqdkJNMFZvMmEzZzU4N3o5Ym81bzlNUnhrejVDSk5STFpCYmotV0E1bzl2YUhzRDVzT0FiU21makhySXYwV3FMQVRKMmFpcWR0c2xHczdFVw?oc=5",
+   "t": "2026-12-24T23:50:57+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "US-Iran War Live Updates: Trump says cost of Tehran war being offset by gains from Venezuela oil",
+   "src": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbmdFT2k4UldvTUFoeFN5UkVVcXRMMWhGbk5pcVVtMi1QX2RXZnVvS2xRNHNxWUxYeEs3ZDdYTlM2STU5Y183cFRjWE5TVHI3M3VBaGpCbTJIenliUXBQdm9mbk01c2YzbDh3UUY2SkRsdHV6aGFEWlVfWnFTSl93NTJZRHdURUxzektNREpPMENBNW4wYkJ5Yi03REY4N09zcFhKQzJzcUJLVkthbWhfQlNDcWR0UHJBcXJmTnBaYVBoYkh3bFU0c2FvaHZsb3B2RmpYWjFVVEgxbzJGcEs4blZuYi1tckdCWFR3NHUxYXN2MWfSAfoBQVVfeXFMT1pBZ2ZlS3I4WVBKS1NaSm1jY3J0b1NjMjhPdTRTcUpwSkQxSUNjYjc0ekVLSGZLTEcxWUh3TzV2QmltSjBISGR3akladHVKMGhBNEJtdnR2NENKUnVYMXNKR2tMS1dkTGRfeGtYU2xaT2lsSWd4cWlJUmkxVHM2TG90blZpbFVjSG9IMGg2TzRzREp5Y0hDSG5lQm93RkN5NUJlNkdHdHl4U3BYNzdfb0VkeXozTUg1MzlWWDk1cGlUM1VOUlNXYXpqQTBCNXBVNzdWcTlidmlBZTlsM0ZUUnIwaVkzNzVBOTk4UjNzMDloYjM0YXNDRjVYZw?oc=5",
+   "t": "2026-12-24T23:29:59+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Pizza Fan Seeks Creditors\u2019 Cooperation to Secure Payroll, Jobs",
+   "src": "tovima.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUp3MjNiejgyVUlKa1p1ZXhLZjNSS0ptMTVIdTQ5Q2JtTGwwbVNCdHMwSGVMU211VkQyWExiNGxPLWhXbkY1QXRRaGwzTUpXVFAzelhPS1oyNGZ5OERzaVZQWVV5WG5IbFZ5WlByY1NXMTRmaG1jaHF6ZGh1VUdQd20wUW5qRVpqV01Mc3liVXRlbHBDSWQw?oc=5",
+   "t": "2026-12-24T22:39:46+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Treasury Yields and Equity Valuations: Three Signals Investors Should Track Into 2027 (TLT)",
+   "src": "AlphaStreet",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON2Q0NTVQeUpsU1kwYVpUUVNsZmZsZm5UOTVVRHhjMk5XZjV3b210aHAyN2EzSloyUkdHYUpVU0MtWG84Q3dCQThxVDZ3VGtRYUh4aXpzOUNFdGMzT3ZnQTRNUHc1bmpITVNjY1J2RnJqVmQwYnhFM09KdkpkRG9TMHdOUjVsbE9YeUtoMU9fbEgwWURvSWdSQVdNUlpnYzhuODhyWERTaDFmaTRNU0dJWG4zM1NmZlBQQ2fSAb8BQVVfeXFMUDZ6ZTBST04wT3VVbUxOVm85T01ET0lzdUo4WTd6d0pUS19VZFp0aUFmdkViNXNmTmFqUC1Xc0gySkdkd2tsUHpLbUlrRGhNTThpSGpzcWRDdDFFSnVvX1Zlekw5U3czQkRzRFltTWlCQzB0Rk1yT0lpdkU5RE5xRnEyTFVnMkZiOUNVUWMzUTJVZzBaU3cxeGVZQ1NWMkdXUDh0OHNIbTFGTGJMRVdVaFhfZUk0dnotanZwQV9lOHM?oc=5",
+   "t": "2026-12-24T22:17:09+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Trump Blasts Fed as 'Biggest Problem,' Not China, Over Hikes",
+   "src": "Cryptonews.net",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HaTBCcjM3QTlQZ2FjWU1veFl5dlN5MGExdjQ2azdJU0I4di1sOTNJTG1JcF9aVDl6VUVXaER2cjVDRndMSTJ6UnRCdFVQOW01TTN2WVBYcno?oc=5",
+   "t": "2026-12-24T22:15:02+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
+   "t": "2026-12-24T21:58:46+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+   "t": "2026-12-24T21:39:47+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Fed gets another warning as inflation reaches a 3-year high",
+   "src": "TheStreet",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZU1ERGdjWk91SWRTOVE2RVJwLTVvek91ZmN3VS1ZMUN4OEhEaHpPcjdtbElMNktYak1JRUVPbm5ncTRhR0VtWm82RHo3UGZ4NkpVYm5aWUhfSVhZSm81U2xqRUxneVBLSHdjdE51R3RGaGZZb2ZJYVNFbzYtcnRoaA?oc=5",
+   "t": "2026-12-24T21:37:00+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Economists say Fed on track to raise rates in January and March",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObE1kWjY5MzEzVV9HNkRCbS15cXJYa0FpNUdqQ1FoSElGMzZpWlJERHFlYmVXSVNpUkh5eVpqMVJlRVQtOE1KN2VLX0hqdkRCTEJPRGdna1lNTEZneHpFdURvNzZ2Nk9PTkVZT1Y5YUZ1U3N4aDhXQzM0VFpjNFlZY1RFVnlkek8tLTNSbWlYTHYwek5zV0RkX1lheXR1UQ?oc=5",
+   "t": "2026-12-24T21:33:18+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Gold Price Today on December 24, 2026",
+   "src": "USA Today",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGVqM0pPWF83X1JpSG1JR25zYWpmLVBvR3lUVzdDQlFUQk9wUWlyM1EyeS0yOWVtMzNNWDRxbjh0NFZWc1Bya3hONkhJbEF4Wm83MkdENEhTOHdXVDN5V2RxNUtmellaMWVkbHZxbDV1Q3hJNUpJRUxmY1NaYnllbkFSV1R6QUhmQU9rU3BEZ3M2amUtcDJTQmZnbk54THktcFlj?oc=5",
+   "t": "2026-12-24T21:05:00+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading \u2013 Kitco PM Report",
+   "src": "Kitco",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSE9KWURWTWhld3ZueDVKdkVvTU1nRmJxYnE0U21kcjJNdVpyR1NWVHhreFl4bWlCYjlDQzNpMk9SLW1HTEhGZ0thMmlWbEZ4OFQ3ZExnWXZqcTFPQUQ5SUtvYVB3WHo0UmxxV2pQdW9nOVJHSXBQTHQtOGJjN1pWX0RXVWRnTEIzc0hOdFVUM0lrUDhsQjZ1T1NqX0xibV9jZ0RySFYyYVFIUy1OTnZaMUloeThPWkE1Vll3?oc=5",
+   "t": "2026-12-24T20:37:01+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "No precious metals market report on Friday, Dec 25",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+   "t": "2026-12-24T20:36:58+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "A Retired Couple, Both 66, Can Turn $1 Million Into About $50,000 a Year for 30 Years, With a Raise Every Time Prices Rise, From Treasury Bonds Now Paying Close to 3% Above Inflation. The 4% Rule Starts Them at $40,000",
+   "src": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOemQ3aXdPNlBkV21WNy1CdVotQWlkd2RfTmxuSVVES2x5UVloNktacGdSY3BMNnZ0cEdvTEdBX1NXSUhRTFozcWhyOExVOWU4Z0xyUVVXM3ZsbFcxQmdDb3NBbW9SYVczd0VIVlh6cHZUMVg3T3BTNk1GRmoybkpNT2QtVzhMZ1E2X28yOXdJcllUX2RUaUtuMzhJTEprYWh0NFE1bE1ZWHRXc2ExY0Jzb01FUjVDZXF4LVRxQW1od09RdHpNNElabVRpYVc5RnFmNTZ5WDU5aDQxbmRuS3A0SGVFT2lySV9BOHptRldCYzBRYUpjNjFHR2N4NFhsRldNZ2drNUMzNFoyamZJaWdKR0x4SVhETDVGQlBqNkNudXRKMTQycFJtZ05IZWRrenJhVW1Qa3hqVVJ4UURqVXZQZVROZmJ0andzMjBjWGNPanBmczZWTEJMc1JZTFp0YWFtZzRKaVE4eVpaYjZGSUxOZGRCbnMyMTMtelZqTjBLa2NiV1B1b2c?oc=5",
+   "t": "2026-12-24T20:17:00+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "US Stock Market today: Christmas cheers Wall Street as S&P 500, Nasdaq, Dow Jones jump ahead of holiday pe",
+   "src": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPakFtdjNvRVJvQnhvWE8zSlpsSW1IdkRXTWxnZE5Vd3BXd0h6bWE5Z0dPaXBlck1DNGJxZzZnUC13NG5RV0VfQVM5SDE5QjIxcnJpcFdLRnZES2NmVlBrUkhpZHB4VWIxT2VSbjMycll4anJhNFo4YkZYWFFGRjhqZXBEdUNnNHM3TlJNcU9LbVVDWU82UHR4TDJDTkhNYXFyeFo5LW5tZ25HZERHMkRWTFh4U09FbGJobW05UDBuOW1WWmtwU0JSc2NSODRVRTFjSTBLUFlmYmlnN1dQVEJ4YlZxbm1DdkpkbjgzR0syRC1rTW1EMXA3VnNwSEV3TDJreEVJYzBR0gGLAkFVX3lxTE5YeldWX0pBSFlhVmFBcC1fU1VySllpYzlRcThkYUdmc0hqMVZxTUt1c1JZVTg3aDZ2WHhvemFrTEdWQ0pMRDdYZU9XZ2lWQi0zajktWDdvRDlUbVp0blJsVjhGOEsxd0FqaXNjb1Z4VEZ1WWV1R1MxTmh5TUFVRlpSY2MwUTFlTG5DN0s5YmN6SUtMdXlmTWliTFlyck1pbDVydFB1TDY4SjlIOEpVNFdYU2lGYmo4cXdGY0hTV3NiR1NGdFgtbDFoYmowOVlpazRiWldiaTBidjZrNHJxZklmRlR0RzFReXRsMjVvWUpUdnlyX1FCT0ZUYnFzaFRvOW5wUWhYem1yTHZraw?oc=5",
+   "t": "2026-12-24T19:15:39+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Inside the Treasury yield shock that rocked non-QM lending",
+   "src": "Scotsman Guide",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVh4dmYxLWw3MEhscldLSThjRFlaNHYwWFJoMkRITFNyaTdENE1MOUVBaDYxMkY1UWlxelVadFZEaVFWNWpLaUh2czZpeEl4QU56aTNEU01jOXgxT0NBekR0cXF6dW1kdFZPb1JUdlZXOWoxYWRwcGp2SlYyaFQ3dXYyRUx3NGJuaTZabzFBYVJQZjA0X3FSY0Fn?oc=5",
+   "t": "2026-12-24T19:14:17+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+   "t": "2026-12-24T18:56:41+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "US, China agree to extend trade truce for six months despite chip tensions",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "t": "2026-12-24T18:42:23+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "US-China Trade Truce Extended: What It Means for Tariffs, Farmers and Chips",
+   "src": "Around Prague",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORnFHWGF0WDRiNEM4eFgyaVRuUVRvVGxVdlF6U2ViajVTQnhHaks2alpHYUpKYWRnTDh1ZDFpR3ktd1kteXkwVGZCdlZXb0lTVDJmX25FRzBVeDk5aTlBX182eTdIZUhsemFRdS1YZHQzUkpidlBmTjN3Y0xBSWhsUDFXNk5UUkxNdFlLelhRNnEyZ0w0QWFUWkVOc25XZWNsOXBWNnJXZEQ2TjYz?oc=5",
+   "t": "2026-12-24T18:38:47+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "US, China extend trade truce",
+   "src": "The Iola Register",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MSHlSNUZfbWNpZk5ucWxOMUhmXzBsRGIzN2lQd2lBRjZaZVlrWHZXSU5XdkxMdEFxZGhsOGI5V1o2eHVWSm9sdjk5YzJOdE56cFU3ZEJYQl9WZ08tS05hUUdSdDgtX1hLQzVwY19SMlRUQmROQlhBNFI5NHc?oc=5",
+   "t": "2026-12-24T18:31:31+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Oil Price Forecast: WTI Slips to $80.63, Brent $90.14 as Hormuz Traffic Falls 41%; $85.16, $94.90 Targets",
+   "src": "TradingNEWS",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSzNxYVlXVWxVNzR4dU5IV1JYUHRuSzV1TGlmZ2JYTnFFdnFLamJDa3hCbnRvMmt6cHNKNzFrdkYxaUF6a2xwbGRLaFhyekhWbm42ckd3bWMzSzk3ZzhpaDU3eUdOa0h2bFp1VEFhZ2xqeGVBZTk4RFQ2eGRqLVVwOFJrNUpOV2xJOFlxMnNLOXNhalVXVHdoSzFYd2lLbGhKNFN5TnJMclEtck1wUF9wRWZjbmpBckJwcGVLU2d5azZQWDdNRU5WUEhPWGx1QmJqZEVfLThjYjl6RVg2R1E?oc=5",
+   "t": "2026-12-24T17:48:36+00:00"
+  },
   {
    "d": "2026-12-24",
    "title": "Gold Price Forecast \u2014 XAU/USD ($3,635) $3,854 Upside Target on Triple $3,567 Hold and 106.17 Dollar Dip",
@@ -62,24 +202,17 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-24",
-   "title": "Gold Price Today on December 24, 2026",
-   "src": "USA Today",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGVqM0pPWF83X1JpSG1JR25zYWpmLVBvR3lUVzdDQlFUQk9wUWlyM1EyeS0yOWVtMzNNWDRxbjh0NFZWc1Bya3hONkhJbEF4Wm83MkdENEhTOHdXVDN5V2RxNUtmellaMWVkbHZxbDV1Q3hJNUpJRUxmY1NaYnllbkFSV1R6QUhmQU9rU3BEZ3M2amUtcDJTQmZnbk54THktcFlj?oc=5",
-   "t": "2026-12-24T17:08:00+00:00"
+   "title": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today",
+   "src": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTmxtV0dXOFA5UWwxN05PaWNBczk2VmNJN3ZiSEhHbkUyUHZkeGlGVThVWFo0cldEVWhrSmFsaXZPNlVDY0RQZHM4NHJHUzJVM3RoVHRTRWhpbDVpaEhzQmZVZ2puU3QyNW1Ud1pranVoZEkxdVVCdXA2TzJNQnZlTV9uR3doV3l6RVo1eVZVeWFNTU9HbzIwSFU3YjlwME5FUGpSMU5sc2huY3JXbTVBMl85VzIyTGljdWZCN0NuU2FLLWN5V2V3RGFQY2F1Z2tNMGF3?oc=5",
+   "t": "2026-12-24T17:08:33+00:00"
   },
   {
    "d": "2026-12-24",
-   "title": "US, China agree to extend trade truce for six months despite chip tensions",
+   "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
    "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-   "t": "2026-12-24T17:06:59+00:00"
-  },
-  {
-   "d": "2026-12-24",
-   "title": "Pizza Fan Seeks Creditors\u2019 Cooperation to Secure Payroll, Jobs",
-   "src": "tovima.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUp3MjNiejgyVUlKa1p1ZXhLZjNSS0ptMTVIdTQ5Q2JtTGwwbVNCdHMwSGVMU211VkQyWExiNGxPLWhXbkY1QXRRaGwzTUpXVFAzelhPS1oyNGZ5OERzaVZQWVV5WG5IbFZ5WlByY1NXMTRmaG1jaHF6ZGh1VUdQd20wUW5qRVpqV01Mc3liVXRlbHBDSWQw?oc=5",
-   "t": "2026-12-24T16:44:26+00:00"
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+   "t": "2026-12-24T16:33:27+00:00"
   },
   {
    "d": "2026-12-24",
@@ -90,10 +223,17 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-24",
-   "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
-   "t": "2026-12-24T15:55:51+00:00"
+   "title": "UTHY: Is It Just Me, Or Is It Getting Hot In Here? (UTHY)",
+   "src": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGk0VnNob3VvQ1VlUmpZVlAzcTdjRmNFUXNiRExCRXp0NGxiTWNOUDg3U1I0TWU1QmczeTNha0dsaXBLbFZLT0s1ZnBQT1pVazVMeE5GNXd1OFdJV1JjSDFkWjJTZnNYU2N4N1Q5R3E0STM3NmFqREF4YWpvOVh0MzdJWWIzYk4yQUhUaTk4QXJCcHcxbnZyaXlhY0ROWXJWbE1iOXFFVXQ3bnM?oc=5",
+   "t": "2026-12-24T16:08:00+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Trump calls Fed \"biggest problem,\" blasts rate hikes as January odds hit 86%",
+   "src": "CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjREN19nVGZfRHVkVWo5VUYxeVhROWdMT3ExZklFNlhUWkMzcUJnZnJaNmpmOE8xWFhmbnc2UmVWY0FuaGJjUmcxVGNsc2VlUklqalpaM211RURHNExJaDNEMHR0OXBkMm9xNVVOSXdybGNRUWl5MnZ5azVCUUdkODllQ1ptdHlCT0FfV3VIdjFaTDZic05HeTlOMnJrRHVLLUE?oc=5",
+   "t": "2026-12-24T16:01:51+00:00"
   },
   {
    "d": "2026-12-24",
@@ -104,10 +244,31 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-24",
+   "title": "Gold Rises as Dollar Eases",
+   "src": "Baystreet.ca",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVQ0NBT1NXZmVnZmdtREw0QlJrN2tDRk9vd28zdmstVjZSenZQQnNLZzc5NjVybGZFeHF1SktSMkgzQUFRUFhFN09ianE0WU5KdnRMOEpGWU5KekllZlBkVEVXRkhrZjNqNkJlZ0NBc0E5Z9IBdkFVX3lxTE9iUi16Tk1yLUVNR202aVR0cHpyd0VXWGo1VDNkaUFZbFBLYkN2eXNJLUlkdmV1MzRCTlp3cWk1Ylh6R281WmIzQjlzLVlGT3NuUEhUZ09IcWtEaG82Z2RzT3BlQ251YXpCZFF1WXBxWWZ0NnZwT3c?oc=5",
+   "t": "2026-12-24T15:37:00+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Mortgage Rates Take Little Cue From Near-Steady 10-Year Treasury Yield | Today, December 24, 2026",
+   "src": "The Mortgage Reports",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTZDTFZmU2VkZ2xneTNkTi01WUpiLVdsb2FKQ085bjI5TTJIOWlvR25ZXzFBcGxCMzdsRFU1QUxCZU41X2tMX0tpel9ldHlhT1ZSblFnOGpUcmxnbHp6T1QzQ2VDb012RUxiR2NuTFFLeUphbzk5SGZ5RWtaNHlZTnNicVpyWE9RQjJtNUVLN1M?oc=5",
+   "t": "2026-12-24T15:20:44+00:00"
+  },
+  {
+   "d": "2026-12-24",
    "title": "Trump and Xi extend U.S.-China trade truce, with farmers and chips both held hostage",
    "src": "Fortune",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNemp6VGNfVFAxZFR4cWJxcjNhMUQxdDVNQXMzbHhfd0l6RzZKTUw0OFN1TFpFMl84eGMzV0N6a2VfX3F1dGN5T1c2ZVVqTmFPSzRnb1NTRWJqR2pSa0pUR011cFh5ZC1UbUpqcHktQTB3TzB1dktCRkQ0QnZ2RGx2YlJfME1LU1l0QklSSlA3SXJwVkRXR1E?oc=5",
    "t": "2026-12-24T15:15:00+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Gold Rebounds as Dollar Weakens, but Fed Rate Hike Expectations Put Bullion on Track for Third Weekly Loss",
+   "src": "Tekedia",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOFhiR0diaVBtdlZpTlFKblBnWHE2WUZaeEdnUG93bmZVbUtxOFF1WHpZWldIUjNVMV9sUXN6Z1JrWkxMeGFMeHI5ZHBCQnc5NVFscUQ5UDdib2M1VWxiR3RDQVNEN2otWldTS19XakNYdFdqWlQwRUNkcGJQVmQ4SHRVRGxLRTl2N2JfcmhQampqXzlvcjJJYW5MT0h2OTc3el9SMENRVjBlclFDNHNxU2NyWE9lSjBjU21PX2szcHJaal8tMTBITll3?oc=5",
+   "t": "2026-12-24T15:08:39+00:00"
   },
   {
    "d": "2026-12-24",
@@ -146,6 +307,13 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-24",
+   "title": "R-CALF USA Urges Stronger Lamb Tariffs to Give U.S. Sheep Producers Confidence to Rebuild the Flock",
+   "src": "American Ag Network",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQnJtZkFyUDRFUHQ1QUYxdVFJTXNHUklzeWxjbWhaZ01XNjUwZUFEbjRTZ3JMcE9pRnRJc0REcEdCWG5DT3pEWWV3NkxnY2xPQ1QtdFhVaUt3enVEaHRPLVFRTHBRa0dHZy03Wi1uQkhFUkVJbWg1NXJaYmxNN2FRQXBPWjJTSnc2Q3dzNmdSUTJ6QzBFWmlsSDdfd3hSQnoteEVmSkt1aDBpaXl5V2tHOVFnXzF6OVZmZVl5ckVaejJDWEpFS0p5WTd2NXBteElfc09CRkZid3VLWnlK?oc=5",
+   "t": "2026-12-24T14:47:13+00:00"
+  },
+  {
+   "d": "2026-12-24",
    "title": "Prediction: The Biggest Stock Market Surprise of 2027 Could Be AMD",
    "src": "24/7 Wall St.",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQVcwSjNWS3VSVkJSSUh6X2tsVlpacGZoZEVfb01hczR5aXlsLVpuczFlT2RieWhQWGd4TXctNXFtVXlYbVJqdDF2d2pRZFlobmxoZ3Nsd2s4bmpSNURacEl3d0hJaXR4SHE2TWJtTS1vOWcxM09kZGEzYWJpLUNGMFhFalFaSVdZRXJhaWVzcWtkcjlsazBfRjJsU3E2MlpKQmk2d2s0SU5JTDBMU2c?oc=5",
@@ -161,9 +329,9 @@ window.MW_DATA = {
   {
    "d": "2026-12-24",
    "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
-   "src": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVdtUDFLZEJ1ZTdfeHZEcEItNVZfaGhLcy1aRzN5S3REZ2RMcVV3X3lESUNUZk1XN3NyNFpFcFJnUVd5aDVyYjhLcVozazVMdlJRdldJRDBtaDhWRjNQd1RPLWQxMEdvVk96OWR1NE5mYkVkUnlPM2xWdFhIZ21sRk44SUVaSEdBNjhqWGJiTVRlelJWSGhRWnBZT3dJVU51OUZoZkgyWHptbllnb2djVHd6RQ?oc=5",
-   "t": "2026-12-24T14:18:00+00:00"
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOUNZRmZpa3ZVeGdWZlp1M21Ua2t6MWh3Zk1XU3BXMWJyQ1Z0cndkQWJTc1hLX1dKMHNrd1o5eDdOVzVxaVpxaXRvQ244R1lGNXpSSnZMbHNKUkRFTmdqVURhX1JVX2hZR0pXQl9Ea0xYYkY0TGxvWWhNNVhjbEpSekNjcXEyOGNnUkRmYmFWN1ZOaXVHcWctQ20yeFZURzFi?oc=5",
+   "t": "2026-12-24T14:18:06+00:00"
   },
   {
    "d": "2026-12-24",
@@ -171,6 +339,13 @@ window.MW_DATA = {
    "src": "24/7 Wall St.",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzVaVUQydTIxN3VqTmlfNHB3eXpCNnFMZzRqRHVNRWFSaGhJeXJtdk80eVZIMFlNdWdoRjFkOGxhalpDYkx6UUVpTHZ3eklIcTJpQllKTUlmZzkyYU9VQzRUOGRJZGg0NVI0SlM0MWFuRkdyMDdRbTZ3V0lvWk1XWENvaDNFMVItVkF6SnZRTW80SWd1Vms0SUF5RHcxNU9meU9nal9WXzJ1X0g2cTRjT0F6TDFXS0JKbWVIaExETQ?oc=5",
    "t": "2026-12-24T14:15:00+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "China and US agree to extend trade truce by six months",
+   "src": "Africanews",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaEZlWV9OOFZ1YzVjb29IUk0tUnpuR1ljZDd3SHhURzJidm5OajdlSUlOeEc4TkV2NzQwTGxJcUhUTlhmVklEcGdYOVMwSWlrNHRFZUNyMjNka3NGUFhWb3JjWWQ3ckFvNUxUc1cxdXNueVNRXzNueHdyMDAwd25SaU1OVlVIT3daSDF5RDN2U2VNMy1BM0Q3WtIBngFBVV95cUxNQXp5SDRJM2RlcG9ndm8tOHZleFFmLWpMcFFrbVNqQ09zSmJyeU5CQVNuMDI4N1hfQV9hNnd1eUhXdEc4Tm5sWWdnLVBUelc2eGxyYWx1Ry01cXB3OU95M1gyeGZVc3UtaDQ5T0ZIcW5VanVjMmdKcno0Nl95SkUzaE9WQVlwZVVHRGNhcGRSSjFCUUlzR2diOFhSaTI0Zw?oc=5",
+   "t": "2026-12-24T14:05:29+00:00"
   },
   {
    "d": "2026-12-24",
@@ -202,24 +377,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-24",
-   "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-   "t": "2026-12-24T13:48:32+00:00"
-  },
-  {
-   "d": "2026-12-24",
    "title": "Treasury Yields Steady in Pre-Christmas Trade - Update",
-   "src": "www.marketscreener.com",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQMEs5X1IzQ0hiYXExekM0R2VFbmp1OTlCZng5MkhaTEV1cXVTQlViSFVpd3psY0tnSnlRWWg4NWE2VHpCdDRGVEZXUTlYNmsxcXpOUUEzNzh1QTJ6YjMyOWNCRXlWeS0zNXJuYnlWazRZcWxyYUs4cXA0QzdydmhwR0syeWZsZk55eE5qMXh3eTZEZmtNY2JPcEJKVDhaS210Wnp2X3lIR2oyREYtSGlEUjhsNVJIS01KREVsN0xQRjFvQjc2RFBZUV9oNG9tVllYR3dwbjh5Y0xDN1FrQzM1LTNhdTI4UFpwOG4zQUxBZC1JOUxJSHRJZmlZbnJvaDQxX2lfNlZrTExQZXVPS1Z6YkYyRVE2UTlZc2Z6TXln?oc=5",
+   "src": "marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUJxd3dyeUhOb1VvWjBPdVBaQTEyUXdrSkNKS3ZQX2tRMGZKcmhhcTRpemZaQVE2WHFOa0ZJNFF0eklpMVRaZWlyV0lsQ1lMdC1KZVNyUmR3ek93YWQ3cjlPSHIzdW5rQlVvcU94R3BzR1ZUdWRnWDJMaG5kdUdQdWFZdkFPSld4ckpQc2tON1A3ODN2LU55YmtMT2xBZ3RHRjloeWNEM0k?oc=5",
    "t": "2026-12-24T13:38:11+00:00"
-  },
-  {
-   "d": "2026-12-24",
-   "title": "R-CALF USA Urges Stronger Lamb Tariffs to Give U.S. Sheep Producers Confidence to Rebuild the Flock",
-   "src": "American Ag Network",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQnJtZkFyUDRFUHQ1QUYxdVFJTXNHUklzeWxjbWhaZ01XNjUwZUFEbjRTZ3JMcE9pRnRJc0REcEdCWG5DT3pEWWV3NkxnY2xPQ1QtdFhVaUt3enVEaHRPLVFRTHBRa0dHZy03Wi1uQkhFUkVJbWg1NXJaYmxNN2FRQXBPWjJTSnc2Q3dzNmdSUTJ6QzBFWmlsSDdfd3hSQnoteEVmSkt1aDBpaXl5V2tHOVFnXzF6OVZmZVl5ckVaejJDWEpFS0p5WTd2NXBteElfc09CRkZid3VLWnlK?oc=5",
-   "t": "2026-12-24T13:13:32+00:00"
   },
   {
    "d": "2026-12-24",
@@ -251,13 +412,6 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-24",
-   "title": "Repeat & Correct : Treasury Yields Fall After U.S.-China Trade Truce",
-   "src": "marketscreener.com",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzkxLVdNeXVYR0tSN2Q1bERjNUgyaDUwQ1h5NUhHWHJMNk5TVUZHQUhYclZoMmc0M3hRUGFVZ3ZIenRHTjQ0dVhLV3o0WEhzUFZKZTMwUUttZk00aWkxTXE4M3ZyYXlZdGdCM0wxM0k4NElsTHU2aE5tTUVPWjlYbWNQZ2JfZVB4NjJxTENfZ0lxbXVSQ2JXMG9lZlNOVUJ2QUV5Y3JldGFLbk9nZjBCVzc2LW84Y28?oc=5",
-   "t": "2026-12-24T12:01:12+00:00"
-  },
-  {
-   "d": "2026-12-24",
    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 24, 2026",
    "src": "Mitrade",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNk4wZjlpRTFtTXRpYmE4d25icm13SzIybS15MjE2STQ5cUJDTGFRcWs3akpZeHVlWVBaRVdhbUJfeDc0djhlblk1LThlRjdWekxnSS05UXlrZmhXcTZiU25DWTlIREI5SHcxWUlRV2ZOclRvdTJ1aXFGYkhVQU5CdVd5OG5xdEk5eTl3VldwcWxPa19nTl9zcWdB?oc=5",
@@ -272,6 +426,13 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-24",
+   "title": "Trump set to impose sweeping tariffs on 60 trade partners",
+   "src": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc?oc=5",
+   "t": "2026-12-24T11:21:01+00:00"
+  },
+  {
+   "d": "2026-12-24",
    "title": "US inflation data raises prospect of January interest rate hike",
    "src": "Scottish Financial News",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMV93SlBhVFBETDREU0FLbDJCcUp6UTNGaHBldEpsWG94akFLNllxNTM3R2NobFZYZUZFOEJVZWxRdVhqblN3eFl2S2w4cWRuaHlMZ2VRZWZSWmNDLWxrV1VleGJWanJBOGhBWEFiVW1NazA5Z3otNjcyejh5OS1KNDlNM1gzcm1HeWtiQWczb09BcWhURkNFVnlZLUJJT1VoaW9FSHNLQ2pRNy15SF9N?oc=5",
@@ -283,6 +444,13 @@ window.MW_DATA = {
    "src": "NDTV Profit",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUUd1alN5Q3dTVFB3eC1WcjFRX290S1RWeDFXSGdBQ1N5OVVNOUlYeVZYM1VIanJWU1BoYndHS01nTVVsMzAwOWNHTFJtT1dPdmtqb3huTFdvYURSWV9LRi11TmI1cWZ5b1FTRnhUV0J0ZlAyMGt2VW5hNlpfdVJkMUNTaTVVS3VsUFRBMURfY9IBlwFBVV95cUxNQ3lQLUJRY1E3RkszUXZkRmpFRFRNNXlwa3JDQ2hnTG42TnpnNW9qczRsaDNKS3VTendxRmpwS3laMHlFQlVmUU51Z3FnaklVSFZkZi14Tk1RU2xLYlJpZ3pqTVNLZEJnVTNVZndJV0hrbW54WDlva1Fha3VZc2VBNFc4UTZhaTBZVjJQOEtKaml3QVFpdURZ?oc=5",
    "t": "2026-12-24T11:14:38+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+   "src": "bfsi.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaXhMX3VTbXhIYTllTllfYmZscjJqY0JLT29YUnZfUWtZcmtWZGxxQXNsZ20wRy0yYi1DWW5nYkp6Ml9wdkxpZTY0MF9OaGpTSEhJa2JqbXB0Q2RvUFd0R1NWSGhTTlVSWmVjaHRxWlcybVFBeHQ2ZFA0RGNmRDFGeXN3T2tQZjItWDg4UUdUX2s0RmdtSEp4WG1XY3p0ZFV6Y2ZnQTQxbjdxWWw2Q2pMdVBlcXp0MnloYkJ1cUpB0gG-AUFVX3lxTE9peExfdVNteEhhOWVOWV9iZmxyMmpjQktPb1hSdl9Ra1lya1ZkbHFBc2xnbTBHLTJiLUNZbmdiSnoyX3B2TGllNjQwX05oalNISElrYmptcHRDZG9QV3RHU1ZIaFNOVVJaZWNodHFaVzJtUUF4dDZkUDREY2ZEMUZ5c3dPa1BmMi1YODhRR1RfazRGZ21ISnhYbVdjenRkVXpjZmdBNDFuN3FZbDZDakx1UGVxenQyeWhiQnVxSkE?oc=5",
+   "t": "2026-12-24T10:48:57+00:00"
   },
   {
    "d": "2026-12-24",
@@ -303,14 +471,7 @@ window.MW_DATA = {
    "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market\u2019s New Winning Trade",
    "src": "WSJ",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5",
-   "t": "2026-12-24T10:30:00+00:00"
-  },
-  {
-   "d": "2026-12-24",
-   "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
-   "t": "2026-12-24T10:18:52+00:00"
+   "t": "2026-12-24T10:31:43+00:00"
   },
   {
    "d": "2026-12-24",
@@ -322,9 +483,16 @@ window.MW_DATA = {
   {
    "d": "2026-12-24",
    "title": "Coinbase Cuts Stablecoin Forecast By 60% \u2014 Now Higher Treasury Yields Are Vying For Investors\u2019 Dollars",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQVFwdUxhUVp1SVRZWS14elMxZGpPZG1GYjBNSHhkNFlDTUk1Q3RRbDdrbVVKQXdLNnlqVmlJYzFDZTdUSjFiTmJIaU03dGtXQ3A5akdoeXdJSlhBcTg4VTloMWFVY0w5NDNSaXJDcXhfb2U3U3A4WS1BaVpjSURzYU4tMGhya0VMTFJEVlBqOGY3bGp2RVdOSkdDcGNubnkzLVVN?oc=5",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLVN2aDN3bHNVVGRvWlRrTkpmbldzR2MwX29Mb3R0cjNSa3l4YXV1YlVLMHhyRy1rZk1Gd212eUR2WHltaG5OM2psVFNEaWF5TnVlRDktOUR1TWVkbXNhTjRBZVZiNk1GbEdwOUJnS1pnaWZmU2thY2lfbmdjb19MUEZKeWwwWjR4U0Vld01kQ1JrLWNaWlhjMFhnZWhxS25UN3NfWGc0cVNadjJuNmxILWNnS1g4LXR4U1h1QkZsTnp5NFBMcUZDUVM2R3Z4MWR2MmJSLTYzaF9fUUJKR21ienpnTVpoRWhZRVAwQkw4VzE?oc=5",
    "t": "2026-12-24T09:34:08+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "Oil Prices Today: Brent Slides to $90 After Trump Rules Out Iran Strike",
+   "src": "The Eastern Herald",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR21vTVVPRWR4QnFMa0JaeVpNelBaU2VVTVBScHBxWjJXb2M1bjNzVUtVb3VUT0JzTGpTazdMdnVfSWZTMXlCbjk1WUFiaHM4cGgzdW0yZWp1aUVBb3RoTDIxakZvWVFhVzQ3SGVNVW1hcUdCakhkV3MyVmhWZHlTUU5xYnZfVnNTLXhaUDNsdHE?oc=5",
+   "t": "2026-12-24T09:29:18+00:00"
   },
   {
    "d": "2026-12-24",
@@ -344,7 +512,7 @@ window.MW_DATA = {
    "d": "2026-12-24",
    "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
    "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vV2szSFF6UGU5SkdzWldrOG9sQlU5bnRoMkRteEZmVXVTWkM1d0QyQWtFamlvSW42OFE1V3BaRU95WV9ucGVBNjBZYW5xd0xjcEdSU2lfb1l6VTNtY2luSzRWTUtmQjVNOXVrOWZTcUl2QXRGVXpn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vV2szSFF6UGU5SkdzWldrOG9sQlU5bnRoMkRteEZmVXVTWkM1d0QyQWtFamlvSW42OFE1V3BaRU95WV9ucGVBNjBZYW5xd0xjcEdSU2lfb1l6VTNtY2luSzRWTUtmQjVNOXVrOWZTcUl2QXRGVXpn0gF8QVVfeXFMTWRVSkhlaGlhTWs3bl9TTmdoVV8wN1N6TF9XMzNkSnY3UGFPYnRmVWdBTWVyNHdLMGlGRzRiMU1DeGpKdjlGTjhMNE90VjRnMTFFMUxQeWhJUkhwbmdRbG02N2xsd01YNExvMmJSODB4NGNqSkJXQU90a3VjWQ?oc=5",
    "t": "2026-12-24T08:28:23+00:00"
   },
   {
@@ -356,10 +524,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-24",
-   "title": "US stocks rise in last full day of trading for week",
-   "src": "The Arkansas Democrat-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTG9BMXI0X09LcDF4SDVBZEhkb3RxNmcySVpPVDlwamJYMEFGZzluUVdKb1h6em9wU2pFT0o0YU5WRU1WYmRCQkpWbUJ0Q3BXTV9QdE9USWJIMGl3UHYwTGNxNW5HSHZoNmdQRUZGNE1mUzlxTi04SEFDWktFbksydzJNYWZyZV9JS1RPaEcxSTVRNTF6ajY5UGx1MA?oc=5",
-   "t": "2026-12-24T07:46:00+00:00"
+   "title": "Trump's 50% tariffs on Canada take effect as Carney vows to retaliate",
+   "src": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDdPQV9hVEo4eEFTSlhrVkowRE9mVVlJQzJkZTJnOG1TTUl1ZWYtNG1CcWk2MWlmZG51eVd2S0NJT0pWeHphblVQWThQMTc2OVhDd3VQQXZRU0gteVYtQlkxa29fcVpVV3VKSkl6NVdRTWhvT0E5X3VfVVI0UlVVdnhoUERGMFpxWVR1YXFiSENWQ2lTUTFNLTBEcU1ObHlfTW9OZ01VcmLSAa4BQVVfeXFMT0NxQThhZzl5Q29YNEt0Nl9FV3NrYzRMa1JXX0Vmd2pROGhvVHM3TFJ5NGRrOWVnY0FCOS1LM25MdVdINW8tNjZSS2NDSmhZbUZ4cFdOMWU4N1RObVVpNG43YTJRelY2R21VRDVjcm51cVk0b0ZISVdmNWFFcTdVOFJRdEZLamtrZXg0eER4cW9RbEt2R0lONGxjSXpYZ3RZbXRxbk9iaWdmREw0YVZB?oc=5",
+   "t": "2026-12-24T07:44:54+00:00"
   },
   {
    "d": "2026-12-24",
@@ -391,13 +559,6 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-24",
-   "title": "Gold rises but heads for weekly loss as Fed rate hike odds grow",
-   "src": "\u0633\u0627\u0646\u0627",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zQ050ZWpIQTRyYWtfLW1idklhcTYtWlI5TDhfdlBIRjRQYjRMS2lVVnRqQjh3c3dRaXFqZWNFZVNQN2kzaUdnU0hISHo?oc=5",
-   "t": "2026-12-24T06:31:44+00:00"
-  },
-  {
-   "d": "2026-12-24",
    "title": "Dow Jones Today: Core PCE Rises to 3.4% Before Christmas",
    "src": "FinanceFeeds",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtUGFKY21xY2JCZTd6WHAtc1lJUmxhYnpJOTRRYjRNTnVpRTFoZnpya05UTXZiN0FJLWFKRnBxc0YzQVJMV1BLMGRlUXJFLTk4ZVlweVNVM2RfVEZuYmNDVVZxdmNCanMwa2pTY3VfOTd1R01x?oc=5",
@@ -405,10 +566,31 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-24",
+   "title": "The stock markets are still enjoying a Christmas rally. Wall Street closes higher: DJ +0.86 per cent, Nasdaq +0.63 per cent",
+   "src": "Il Sole 24 ORE",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVV3bVJSOUdQb1p6OWVzQXBxNEJPTVJoVGk2M3RKeWlmWGJJbzRsaE1HbWlFSU5FcGR4UW5BWnlLU09KQWJOUkJSQXRmNEpDbXQyRVItb1VlTUlNOFhTWVJ5VkxkMS1OZ2VrTXFadkYzc2tQXzZtZnZLSWZWbS1fLXZPNDlYZTQ2MFR2UldhY0pTM3VueVdmczd3ZndxQU1HUGJWSw?oc=5",
+   "t": "2026-12-24T06:30:59+00:00"
+  },
+  {
+   "d": "2026-12-24",
    "title": "Gold rate prediction on Christmas Eve: Yellow metal recovers; will prices rise further as year-end holidays approach?",
    "src": "Livemint",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTVpCQkRvQ2RHdmtKVmFTNjBoX1pXUUY3YWU5bkpZamtPamJBZ00yNE9DZDczRWkzZUU1MlV3bnVSMFRyUWNYMlZfaS1Nd2Q4bDhsc0tCdHRqdnZpM3BXMzFjUTQ1RmtHdG81QXdYbUtVX194aV8wZ3poMkNRMEJ1Vmt5SjFsLXREMEdOSVEzbzN5d1JqRGxENGxLLVJqWllQZlo0SHg0X1V4eTA2U19SZy13TTJOLTk0c1N3ZkNlb1FvNXc2SW9JTlAxb21FNDJ4Nk9tamo2TjY5Q3pwUWI0bFZxQ3lRSlYyWnBoOFdhUE5Obk0zdC1IZtIB_gFBVV95cUxQWkJoNFc0WG52T3JkYzFKYTFmaTFYSXdDYmYxSGlUUERFbmYtZ19JSWJMblJEeHpGQnduY1B2WElpMU9VdXl6ZkZpeTJrbUtPZTN2U05vb0JjNHU4NFVxR1JXal82eFhMbVhnTUU4UmFvTXplMThHbFoyYkZ2RGQxVmVBRjJ0YW5GYndZYnR0QjlYRHVtQU0yVXJZeHUzbl8tSHdDYWxsX25kZUdkRWFFQVM2YkRnazR5cXlEYzBnYjJKLXZIaG9MVXd3eE54SmVwcjVkM1RKZlBzZl9ldjZqbk1pYlhOQVJHQnJzX042VTE2aDN0dW1udUZlbXNuQQ?oc=5",
    "t": "2026-12-24T05:40:18+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "China\u2019s Commerce Ministry confirms China-US trade truce will extend for 6 months until July",
+   "src": "KCRA",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTjVyOHhlbkVSWUFSZUt1SFB3dzlmMFZGaEVHaXNmTWRyVzg5YVlyM0VlWlU0TE1DVWdoQnRSX3NKeUFMQ1VESnZBSDF2UnVnVkVoWHFhV29pYmJ6WGNQQVB3Z01VT2FKQUxCVjNXQm11R2l4SjN0eGdLby11OGFRUlFSb3lJQQ?oc=5",
+   "t": "2026-12-24T05:36:00+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "The Pacific Money Blog: 2026 Year in Review",
+   "src": "The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUTlpMzZIeU9XSE92em9HNThpSXpZSEozY2JHSWV5T3M5bFNOS1pfZ25EUjJFNzJMRUhnMmNyUXN2NGVxTjlVMnA1c2tyb3ZIQmtLWkk1VHB0RmY5QklSLW1lUEtoWjZDNGV4MlpUTjFlaWhQZ2lrNnhvNk1teGM1aw?oc=5",
+   "t": "2026-12-24T05:32:31+00:00"
   },
   {
    "d": "2026-12-24",
@@ -447,9 +629,9 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-24",
-   "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+   "title": "Dollar eyes best year since 2022, yuan rises on trade truce",
    "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOelJ0Q092QW0wY25ka3pma0Z3eUJIWGNzOTU2YmZNcGRxdFFMY2M1Y2FmNG0teEc2REFLc0pjOGRwWkE2TE1PejVrTXNlYTZsNDkyckdIaFJzai1PQVlobEpJOEJYcjNjX1F2Tkd1WDZ3RTlVTzh5dXMzazRFNW1VdjZjeG8wUi1PTG5BYWgyTi1rd9IBlwFBVV95cUxQbHVDNkNVWDFBNU82SFpPOXBvdnB1Z1VFS2p2eTdOVG9tTUp2Sy16Y1ZwemRXSjNXSnhjMUtkV2daMEtPVzJ0WGkzWEZKcEdGdlVkZFkyYW40N3pWTnFSeHlYakhoZXZOd3ZubFZya1RDQTBRQm9LWklVTGZVODVjbFlBWWN2cnhpd3A1M0liWnVWTEtaMFFV?oc=5",
    "t": "2026-12-24T04:29:00+00:00"
   },
   {
@@ -465,6 +647,13 @@ window.MW_DATA = {
    "src": "FXStreet",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcEk0WHdLczI4UGN6anRkUkRxRHF1MFRQenc1Q1RuVEJXYWxDeTk3U2J5STBUM0dSNEE2VEdOS0VGcHd3d0RZdVk5R2p6V21WV1lDV1JXQ1B1M2pERi1WRURhWldqRzBSX0tBZFFKRDlXX2ZXeU11cTF4R3pnLXlpRXowVWd6ZHdqV19JNy1lOVVhaEZfTEZpVzRDZEZyYkcxREdmY0xVTF91Y3ltMERvUEs2RENqd3JIZHdqamhn?oc=5",
    "t": "2026-12-24T03:22:16+00:00"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "3 Shipping Stocks Investors Are Watching After The US China Tariff Pause",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdGRDR043cURNNTBOM2xHOVM2QmFYLXRyMUpHcWxQeEhtSnF2aGI3STh1TlZoT0tpdmRZUS0yRzJMTExHZWNRYk5ISS1iVlg5Rm1aU2xqOXpsSGpTSFhKenNxb01qRk9RZUJxS2N6V1JBUWhlZzZDdkRrMzBHVVc3YzJZbk9tVmE0bEtrbi1Oa3FGMm8tS2dpS1JYZWZUU3dGVUdJ?oc=5",
+   "t": "2026-12-24T03:14:00+00:00"
   },
   {
    "d": "2026-12-24",
@@ -485,14 +674,14 @@ window.MW_DATA = {
    "title": "Donald Trump to decide if Australian lamb should have higher tariffs",
    "src": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1ZENk9fby1YaDhnNlhvZGZMclhCU3JKaW94VVhnUTI5SW1saUsxSlNjZW12Rm9kaEFqc1Y3UWNid0ZMMjd2NG9HUVV1ZWY0TDQ2S2VvWFhZMk9nZzBKQ3RhVmZxVVZhdDVEQm5RYjVnTXNoX1JVS3hOX1Y1SGZzdFVFNVc3V1JaY0MxNUtIdW5wbmRuQkRWQm5qMWh1MUNYRVJBb1BnYzdSRER1LWo1eFZ3?oc=5",
-   "t": "2026-12-24T02:13:29+00:00"
+   "t": "2026-12-24T02:12:45+00:00"
   },
   {
    "d": "2026-12-24",
-   "title": "Biggest problem isn't China, it's the Fed, says Trump over rate hikes",
-   "src": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObzRQX2NzV1JCUkpSbk5ocFFNS1FQMllGd1hSWFIxTmx5eXZkSEdSM0dNRFBCbXRFY3pwdVZoam5XakFpZUV1cWxWazY5TTJIMDNQR1RIeFlqcUc3OHBvM2hkTzhDTVNSUzdIb1g3VG8yQW9VMUNTQlVTWndRYUhsY1hYMm5FbUNMMm4xMlVZOHg2N0J1aUJheU5mOUJJZXJpMV9GaU9fRll6V3dBTlQwWUdEZFZ4TFQ5dlJqVU42SGw3SE0ySl9Odll6b3bSAdIBQVVfeXFMUEFkNVJhQUhGSkF5dU0zd3R3NFk1SE9rM19TbjlGcWE4aGRKMHdmOTBLQXcxS0tRbC1memxWVTRqLTBiSWgtSWNneVJQYU9vNVZxeENNOVAxNzI5QnhjRUhjc25XZ3lvOWlJRV9NRTVKNFA5TlJPSE0yYWpkUEhOXzhVZm9sREkwaHpqSWpldG0xUWpHUms4Vk9sLWVaT3lwRXoxUFlYanFRbWtVNkdrS1JBcHRXOTJxX1NGajc1dTBwdS1IVmI2ckE1SWNoT3ZPa0h3?oc=5",
-   "t": "2026-12-24T02:03:29+00:00"
+   "title": "China slams US for tariff weaponisation and unilateral trade measures in WTO report",
+   "src": "China Labour Bulletin",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTdQZnlCNkViVnYtNHNWSGtjSU5TU3dOWWZicnNjNUc1cmdVaVpycklZWEhxVmpIdXBtZDlVdldheVhRU0pmTkJyNUltWnFuWi1ZUlNWa2R4UlFGaWFiTE43VUJRTkQwQ1JxemwyRzlrTks3VHhYMS1yMEZqM3U5dHNJeUxaTm5fZC01V2xneWR6eUhseE5ZeFpOUQ?oc=5",
+   "t": "2026-12-24T02:02:09+00:00"
   },
   {
    "d": "2026-12-24",
@@ -504,8 +693,8 @@ window.MW_DATA = {
   {
    "d": "2026-12-24",
    "title": "Trump Says Fed Is America\u2019s \u2018Biggest Problem\u2019 As Traders Bet On A January Rate Hike",
-   "src": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSXRUaWd4a1FBRnRqdFVwcTBTdy04UHJ2MVlSTjBmZ3JjTEIzQmhqb0gzOVRHVTJwOFFiMnpSUDJsUDNoWjRTRDVOMmlvUG05ZS0ydi1nWXFRSHBqc0JkQzhoN001ZEZJWFhZdzRvMlNMRnZHd3hJb3ZnZ21hZW5JYUZyMEo0c1NheC1tNzhrSFl2eU5zQXpweGhuWGhDaFF2NTdoUURKaGVkaFV1Z0M1RUVsQmtZWGkwYm9wTU1obWVhNUJ1SFI2aGxtc3FBaW95Sl9TMXIyaEpxZw?oc=5",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFZ4MlcySnpyMG53LUVDSzhmU3hxSzMyOEEwN1hTNV94QmNXQkluUlE0b1U1bmI2M3JqdkpUTnFwSHpocms4SUhoeHRvRXlNeHZGWUFkVWV5LVA4QXVFMDJXUVFlV3MxSEFXSzJHNHJmdV8yRG5NcmF3MFFxa0NfemZDV1BzbTNKOVVKM0I2MGlISFpIU2ZRNnNXVQ?oc=5",
    "t": "2026-12-24T01:31:00+00:00"
   },
   {
@@ -514,13 +703,6 @@ window.MW_DATA = {
    "src": "Global Times",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HY3JUYnU5VTZfRFZmWXRodUQ5SzAyZDduQ0JqQmZTbG4xYzZoSjNfOWlPZk1HRGlLMWFUZDZXemZhdmVIZVhBWG5CNURuZElZTFhYYmRJdmxHWnFpR25vOUpn?oc=5",
    "t": "2026-12-24T01:22:00+00:00"
-  },
-  {
-   "d": "2026-12-24",
-   "title": "Trump says Fed, not China, is US' 'biggest problem', calls for lowest interest rates",
-   "src": "Firstpost",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUlQ2STF6QmhuT2k4YlEzM1Vrd242aEJ2X01PWThUSDBxaGpCV0JLSWlCWFFiLW0xeTdwMHNoTXdxOTB0cWsyaXpGemVCRVRxR1llOG5hTkJqSWZUalpQLWIzeGlaTl9NSGxrZFlOMmNuVVBrNFE2cm9hTUFtTm41ZHV2X3RjckF5V0VPRTh0bjBIZ0w4MzNBUHptT2ZOTWgzWk8xU9IBqgFBVV95cUxPUk9FVm1XcGoxRGF4YTBvTC1ySzJwOEt3al92Zkg5Wm1Ha3hHd2lVYlUxbzBLZENFZWhWRUlWVWMtU1otQ3hDdXlHR0x6UmEzSGc3Z2U4c1E1YXNUVEV2ekpDYWhYSDBvTmhFb2ltNWZueEJ3YjdRU00zb3phREliQmN3cF93WGxkcEpSRWt3M25xM2gyNHNWejYydExQOTJCWDlQdWdzd3M3QQ?oc=5",
-   "t": "2026-12-24T01:21:20+00:00"
   },
   {
    "d": "2026-12-24",
@@ -552,17 +734,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-24",
-   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes By Reuters",
-   "src": "Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeDYwSElScUNFVktBOF9hMTUwaTMxNTRXaWxINVJ6eDRJU2R5TGFGUlBhMExhdHFSWDBRMndLZE9rTmFJN0Z0UUgzSUIyVmg5MlRESVJ5emdxOHA0TDB4TzR3VlVEQjdPc3N5dzV2dlQwM2hnY1YzT0Ruc09IV0V5QmpMUmdaclpvQzhFcDNPRHJlVjkwYlJSbnlhVl8wdw?oc=5",
-   "t": "2026-12-24T00:28:56+00:00"
-  },
-  {
-   "d": "2026-12-24",
-   "title": "Australian Dollar Outlook: RBA, Fed and US CPI Raise the Stakes for AUD/USD",
-   "src": "Forex.com",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlpjNE5WWV90QzNHTHI2dlMyejhoUmV0d1JQd1Rld1VoLWxuY1N6ZGpMa2VMbkZWQXNMajJnNXIyZ0lLTVBseWtMbER3eWRyM0NJX1RiQWdBc2JVMlJIWVpBSm5zR3ZfVUp1S0Z3X3FhdldvYi1XdXIyQVJMaEF1Z1prZk8xeE1yczVydTV0VjZVNmZEREREZXBvQklDNmZVV1BkbS00SDJMdFBSTVB3bW1sQW5yZ05Yamxqcg?oc=5",
-   "t": "2026-12-24T00:04:50+00:00"
+   "title": "Trump says U.S. & China extend trade truce for 6 months",
+   "src": "WEAR-TV",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPakJ1OTRGNGd0RnA0N3l5WHFpSWZsSS1YVVB1NFcwQmo0S0h0Q2FBamZiYmdJQ2FaMWdCNzlLSjlaeW5heTZLdmpReE4wbjNpS3U5bU82bVV5b1ZwM19MTDNCNjhfMDV6b09hVTZHbHVIRXBSSkdTX2xMU0V2VnlQekMtMVF3Vm9memdZV3NzaDMtekdMM3FORF9iWWZSUlRRbm1mY21hcXhFbUZNYW9VZVRmM1kxek5CUThwTFQ3TGFLQl80SjkzRGladml3bGFyMjlDeS1BeERBNXNfaHhKTE9rVFlZRkg2X3BJbUtLd1YtSmhXMGItVVVmeThQOFAzNG43Sy1VWmdYdw?oc=5",
+   "t": "2026-12-24T00:06:05+00:00"
   },
   {
    "d": "2026-12-23",
@@ -573,7 +748,7 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-23",
-   "title": "Stock Market Today, December 23, 2026: Wall Street Edges Higher as Trump Casts Doubt on Chip Bill",
+   "title": "Wall Street Rises as Trump Weighs China Chip Export Bill",
    "src": "Eurasia Business News",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMFpLOV8zbllZS0FGVUNfOTJrZUJpeUhiRElRTXlTUTJUSXlFeTVMekxaYjZkSi1ueWNaR09PQ0dNdmwxcEVTRS1iX3lnc0FmaU8zYnpZOUNVZVdJbXNHRk5GckItVnhpWllIUWQxblVjOWszUkNpMkRlTDV2MzFEVlZYQnFxOWlWSkJLRkZnYjRhS29vNldKUUM5clhtSXNKLWJIYml4aXB1eXdPTE1BUXBmdGpHYUN0RW4xS0ZwclF5dFBJNUE0NDZtUWlMTEJfb3Y2VA?oc=5",
    "t": "2026-12-23T23:39:48+00:00"
@@ -587,10 +762,31 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-23",
+   "title": "Trump administration says US, China agree to extend their trade truce for 6 months",
+   "src": "WFSB",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUUUwZTBfS2hPTlY1NkVvX1lFbGhaUHlUc1pLNkJCc1VPbkoyTmNXTkI4ZWRhaWJlV1hDME4yaGdMbUN0SWd1c1dJeXFzWmJSN3VoNkFmYkFyZVY5NFB2dmFVelVwYUZKX3hVUmJ5ejdFRkZMUWotWjd3VUVCVDg3dtIBlAFBVV95cUxPSnE5NnAtcGxtbGxOTXE5dzZ3SExzU0hrNHZweXNBM3JKa1JDdS15d2h5MFJ1WTVBczE2Q2k3SnZOTUZEZWtxdXZLbzZZZFJRVHEzT1JmYllTTzdWdDNLd3hIQkVYblZmQTd2ejAycnlVTE1FQmhnaXRLZnlUY010VEJNMUtjZDVObEp0anlrVXFSUWFL?oc=5",
+   "t": "2026-12-23T23:08:00+00:00"
+  },
+  {
+   "d": "2026-12-23",
+   "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
+   "src": "The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUXVZLXIybjNiRVJRZlJWbTdOMjM1QzJGOUdpVkhJMmtiQWRTYndyNzFCRjJCLUxVUHZXZncxS0dScDRVNWZ4YkoyRUlxeWNkcGRYX0NEbzAxcXdvRVVOR1ViODdRREk5Z05yZFNEVFdPbUJvNlpEdmlJM19OSVU1UWRCQ3hOZmVpTXAtQW1Rc2QxdThCM3lPTjBhVkhaTlh5MTVQX1Fqbm9pYUc4RGVZOFVwMVNwcVRYYkVKV001dTBORnRucEl2cElxLUp3QTZwOWdmc1NkUVZadmpTOC1QVVcyNUhOanB2TC1sNXBDLTF6SDJXNW55aVZyV2hOM1plVWc?oc=5",
+   "t": "2026-12-23T22:49:33+00:00"
+  },
+  {
+   "d": "2026-12-23",
    "title": "US and China agree to extend trade truce for another six months",
    "src": "The Guardian",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUROLVp6OUFwU2pSenAtVkRvUG1DcXkwZ1JQdlpnZjFDWFZTSHNfWkt3VC1zVWhRUXg0Q19HRnNlT1IyZEpMMW82UWxnRG9WVndVLVBaU0FCUWRLX2lXT0h0LTBkVEhqSWItOHpPNWRpU1dLbUQ1SnR1SXVrRF9FZw?oc=5",
    "t": "2026-12-23T22:48:00+00:00"
+  },
+  {
+   "d": "2026-12-23",
+   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+   "src": "Idaho Statesman",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb3pfbW5BWXlZZEZRNFRIWTNnRHBKOTZSTDktWUJ6RVdNRUdzdWN0ZjRjY1pFOWNRY2J3WWZLUjdxNnJ0LTcxQkhkc05qaWhwWUE4eDFpWUFJUUxuNnpHWVp5anRIamlxYS1USjRwTDJWVDlYc3pOTUQ2bmswT3JXSlQ3LUNkQQ?oc=5",
+   "t": "2026-12-23T22:40:08+00:00"
   },
   {
    "d": "2026-12-23",
@@ -601,17 +797,17 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-23",
+   "title": "Fed rate-hike odds for January surge to 85%-88% after hot inflation, strong GDP data",
+   "src": "CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRWlKNWJHOW43WmJMNl81TlZSbmY0c0JDbnFnblBHQnZvdzQ2OXRrd0hoTmN2Ym1vSVZRTGVBU0FvbkNSVEx0T3pseTVEREJqS09BNVpxbEtES25JZUhrcXBTNHBhM3hoTXh2bFVNSzljMHpiSmt0Wk5GU2tBdUhmM1FKeGVNOXp6SHB5M2VVc3pBSjVCY2otQmtERGkzSzVrb2tN?oc=5",
+   "t": "2026-12-23T22:14:01+00:00"
+  },
+  {
+   "d": "2026-12-23",
    "title": "Tariffs, AI, Humanoid Robots: 8 Questions for Manufacturing in 2027",
    "src": "IndustryWeek",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQk9WWUY5SU1Dd211RkFzZmo5QmY5YlNZRXpqYXNwQUU2aVF2Rk1sX1IwTFZqbTVpQmxyblFUem9SZ1UybGRLMHo2MG1xWUtlMGtJdGJ2RWllbGpoWGFjdFNiMFNpblQ1QlAwRGV2SGFUUUcyZzZsY21QcVpqbFhvR1Yxal9tdUhfVUN5cS1YNFR0dDVLYkJkZGdONDVZbUFTZDNOSDBZVDYwbkdxZ28wMFdwTnc5b3R4SDhCX3NnYjZoaG1tUkZkWFpWbFdwb0lZU2VhZFg0ejVRbExwMzlqcFhTWlM?oc=5",
    "t": "2026-12-23T22:08:06+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
-   "src": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPT3gycVJiUndNNGpzM1AtZGxoenpfd0ozQmxlRi1tdVUyMHFoTXExREJhVU96aEZWY0lVM29ieGlwemVYS01TSWJtNHNxOVpVZnBMYVR3eXBzMml3bHk2bzlhMFFxS0RCbHNqRms2OE5saUlxYjJFUC0yOGRYdm1YUUJpRE9YNDdlZ1ItamQwSkhobjNxdVNza2lMeEphYVU5WTZJOXBKcWVEY0Z4ZEp0elkxbl9keTNTQ0hOSUhuei1YZGFEOU1zNEQyU3NhYVhuWjBSd0dlTWFhRW4zeE5XRW51OA?oc=5",
-   "t": "2026-12-23T22:06:40+00:00"
   },
   {
    "d": "2026-12-23",
@@ -622,10 +818,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-23",
-   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
-   "t": "2026-12-23T22:00:38+00:00"
+   "title": "US: Wall Street ends higher on Nvidia but trade choppy as inflation data spurs caution",
+   "src": "The Business Times",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPblowaTl6a2txN2FjX1YzTlgyNGUtQmRtX2R3VEJDZTI2cVZ2dVNqaXBvdnRHajZ6SnZ5MF9OcEtxV0lZY0ctODNKRnBOMEd0Y25XcmZvYUdNSGFrOTEzaWRWMkJMOWZ0d3g3YWVmeERPczcyZVRJSmtEMVZkZzNGRkVmaWxiLWZvc2h3LXBENE0wZVA5QkRuVllBTzdsWnhpMUtSQlNNY0VuU0R3eDhzVEdfUUprTlhSUEFhX1NYNWhMZjlL?oc=5",
+   "t": "2026-12-23T21:59:00+00:00"
   },
   {
    "d": "2026-12-23",
@@ -650,13 +846,6 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-23",
-   "title": "Trump says U.S. & China extend trade truce for 6 months",
-   "src": "WPEC",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZmVya1JiSnVjQmZ0YlBoMTFtdVRsbEkwOWdFMHh2bFlGSFhXVUtjaGhmWFdtRFZjd050V1ZaT2Raa2RsZmJVUk1Odm5BNm1tWWxpMWZ4U01obndPdHg4ek1rZXNtSWxSb2FXZGVkNFBXRkhWTF8zNkd2TUI1QVJFTVo3Mld3bm00VWFycDRRcWJQWVNBUU5RbVMtT3IzdGtGdmlkZmNCUEg2ZDV2STNHdmNNOFo5M2lKMVBkMGlSTE1WSVV1Nm02VU8tLUZ4MG5KWE81ZzIxTVdEUGcwVFl6Xy1ZS2pmbWhpU1dFMjd3ZkdIcFNOTXdJVUlRQzd1WmM5WGlxaV9PaWE?oc=5",
-   "t": "2026-12-23T21:54:17+00:00"
-  },
-  {
-   "d": "2026-12-23",
    "title": "USITC recommends tariffs, financial measures in lamb injury case",
    "src": "Agri-Pulse Communications, Inc.",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQW0tdDMxZC1oaU01R0xCLTBjTU9kNmwxMWw5N0tzMzVNNmo0MHY5Z0NZT3djWEhFcWhScV9nMEpjSFk3ME9IVjQ0ZzB1TzUzT2ZOMHhjM1hreFd3cGJtVVNmN25uOGE3NVUwMUhPTmJpQVVPYWJnWkc2UnhHYWpHUmgzN2ptSUVjNGE1Wi14MnhvMTFwUHZIYXQxQTliWFlpaGpJRERiWkM?oc=5",
@@ -678,6 +867,13 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-23",
+   "title": "Trump Warns Iran on Hormuz Tolls as Energy Crunch Prompts Japan to Release More Oil",
+   "src": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRjVXTTBQYkI3cU9lcjZDSW9mWFBNZDRfSy0ySzNHdlhQa0JjaGRGOU9iekhlYmNHaVVLMXI3SDhlVkU4WXdraDg1cGwzY2NiaHB1UXRZbGFHa3NiTWRjOWIxc3ZkZ1hMMV9ZY2MxTEpKTEZaM1NRRGwxRFdZZm05dFZPSWp1TWMzUjFhbWhxYUZxbmlfajdZclloVFgwZTM5TlBWM1ZRUmRKZUhTNXNSNEh0OGk?oc=5",
+   "t": "2026-12-23T21:27:13+00:00"
+  },
+  {
+   "d": "2026-12-23",
    "title": "Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz",
    "src": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5",
@@ -696,211 +892,15 @@ window.MW_DATA = {
    "src": "MarketPulse",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFZhU09pRjRXOVBCU2Z2ZEtVV1RYZHdTVGpSX2hhMl9qMlJMNmYwVnhwVUxvTVhna1Vac1IyQjd3N3dCeGtzdFkxcXFJYms3d05adzdnaTYzUkpwaXlvTTdqbFd1VUJxSy1qamwtM1labTRsaFV2RFh0b3M3QjFGQ3VsVFJYUTkzRTBaY05CZXhFNFVy?oc=5",
    "t": "2026-12-23T21:12:00+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
-   "t": "2026-12-23T21:08:22+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "U.S. employers shed 6,000 jobs in November; unemployment holds near 4%",
-   "src": "Mahomet Daily",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWVvQXQ4WGEtMXhCbVdoOWV2cy1kN0JGYlVKOW4ydU1xY2dVbTZjTVhjLWRWZElPRkJ0TVZ0R2hUejNyc0xPblhwQ1RmNnV4U0ZhQVFEMlRjNkF5SXA4MGlQVDBuSENNN0Y3WUUyZHlVUWJDUXNmTkxzUzE0ZzM3VkdUbmcwNVM5VjJvM2hPNTJHMlFQTkZF?oc=5",
-   "t": "2026-12-23T21:05:50+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUtIBkgFBVV95cUxQaHRPandkRTQyeGZGZ3lELXJuOC1YLTNuNkVMVnYxVWhWY1pTMF9JSmI4OVlHSnVPOURKQkplbDhfQmh3dFo5dnRTNGVFZWdxcUFWaHFmTWE5MTFzd25Vcld0SXBmMHRwbDZzQXRYc1g1dEp6bENaRWU1SlJ5RmJER1lpZkFpV2JDMVlVSmwyVWI2QQ?oc=5",
-   "t": "2026-12-23T21:05:15+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Gold Price Today on December 23, 2026",
-   "src": "USA Today",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZEJWOXNTbGg1dmcyR094cEpHMU9saUhpN05BYlB5SElzai0yQ2ZZSldvQy04MkxENkQ1dzVyd1FXUWg2aWV1REdiQ3BQLWNTSFd0RjdyRUxkZ0NkMEhFZDYwTUNGdUFaM2g5WFFtZ18yb3o5TGFXRElCcTBYbnVCSWtjMDVmOUtnMGhVUW5lZXdqa2t2cnQwT2xRb3AtM00xQlJJ?oc=5",
-   "t": "2026-12-23T21:04:00+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Interest rate odds: traders see 88% chance of Fed rate hike in January",
-   "src": "Kalshi News",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zOWs2RWJEQk5na3h5TzhDdU83WXc5OFN3djFxUUljdlJPTWNvSldCUFpka3NRZ3lpd1FMcDIxdUxBblJXYnV1Y3ZRNktBUVFXMGhGLVdjVTFGZ3FFN3hXd3RHUDhTYWFKcFg1ZjV3?oc=5",
-   "t": "2026-12-23T20:53:17+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5",
-   "t": "2026-12-23T20:42:28+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSm91V3VPMkF4a3d4UGFadnlyaF81dFdpbHlCNVJXMVE3LVV0al9xT2t0MGRtRG9XWnBvZmZSMzVpdGZ5cTJRaXBiLVptQTkxdHNOYWhWcG1NWmg1MnBZUEZYSjBEQWlDVjhOMEdLUnR2aTRDTU12Mm9NWHI3OGR2c25CRThYWk82Q3gyVWU1RHE4c3ZnSVZyRnd1eldGUGtSbVc1aHlrNDMzMGtXMXRPYw?oc=5",
-   "t": "2026-12-23T20:19:34+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Wall Street drifts higher in its last full day of trading this week",
-   "src": "WHEC.com",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT290UjlWR1haUlMyS0ZPSDZMbUpvTjBPSDBZblc2V1N4bHRXellqcTR5UEFQd2c1U19lRHc4ejFGcmFwcTVuUGF0MU91a21kVzlKc3ZSUTFWZ1JoRDVlUVN0bl9wWU9oMU5xVHFXYlRpZHNuQlJOS3lidjlzSUtzc3Fna3ZUVUFacktjSVVfUUk1b0FJVkNNX0pvTGxmZlpRS2hJ?oc=5",
-   "t": "2026-12-23T20:14:18+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-   "t": "2026-12-23T20:05:22+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Inflation outlook 2027: What treasury yields and financial conditions are signaling",
-   "src": "Silicon Valley Bank",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY3A2RXlBQlZJUG9xajB0SXNqYzZ3Y2JOTmJwbnM0VGZPeWNoeGNqcElpa1Bia2xhY2ZkTi0wdktNdFRlWmxvRGt5VUZ3dHlSZ0R3dGRCNGVmM0RTTVlRdUN1R1laTWROUFFmRjNCYWJFVC10UTBJTV9DMWhVRWNPekprdkpaSTNjRkU2NzZRcE8zMHFYaXUzZ2N0bnNvU0Y5Mm9zUFVuQ1RlTkx4?oc=5",
-   "t": "2026-12-23T19:44:43+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Dollar gains as inflation, growth data back Fed hike bets",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
-   "t": "2026-12-23T19:43:36+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "US Treasury yields advance as inflation data keeps hike bets intact",
-   "src": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDVEZ2FZeVZyZWMtUjJtdzFBOTBTR0Y1RHhnMGRJOHdoUThJMlgtVEc2MUlORDJudkVEbE8wRVlXNEpWRjZ3a1F5emFRWnRQRF9OVlBhbkg3Z0tsazNSc2hFMWQzWFBhaHNLSVBGYlozNkI0LWVnUTZCT29PTnZqZDNtLVhxZW9TRXEtWWZEcXlWT3l3RHBZdXdyZmxBb0FNTkJSUmpOTks5Z0RCMEJfaVY2UFl1N2hFdkJR0gHAAUFVX3lxTFBoR2cybXM1dFNtYXFEZi1WbWxSeEpMUmRjOUVlT0Nib3RPSi1RekMwT2FjTjR0UHFVLS1NME1TX1hJWFEwQnpoS09pUW53b3UxVzFJQW1PdHUxMElabVU3QzFSeVREblBwWXpkTEpYbEJoa2IxVkF3SXpNQzNnWWtCRFlfSVBCUHJvcVFOeTRvaUxiMjZNaDI0a1NzZEloQlo2TVE3UGdYZktydkRPSGpDYk9qRjNaRVNSRkh1M3pRUw?oc=5",
-   "t": "2026-12-23T19:36:38+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "TREASURIES-US Treasury yields advance as inflation data keeps hike bets intact",
-   "src": "www.marketscreener.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNcm5SM0xneHlCSWN0ZFRjYy1UYjdkdFFVbi1BR0kzWEFTc1lHbGNuUVBBU2tZbmxzLUJyQXNmLUZ1bzhaZzZXNENzRk92SEJpMmhZUjFnY080aTJ5cEhzVkV4U1hReHlHeGFKLWNWR25jSDVRcTlDV0Y0LXJWQnBKeWhvX2pqQjBtQ3VqR2ZHRXBiMm1ub0E3aWY4M092VTVYeDhXU0p0ckg0YXZRQ29sQTU5Mm9iS09MYlJSTEVmT3NQYWRTcVJpUG5DTDZ3VFFJd0lJUWFOM01TNk8yc05PWUtIYzF3SzNYVlptWTdDSzhONjA2QUVaa0FvOWZMWjhQckdFaWJUZGhYbFJXOEpHVlNGOVRib1pRUFlGQzNuOEU4RkdXdV9Ra2JVTS11MkhyUU12cExsWFlpWWxBZjdmeA?oc=5",
-   "t": "2026-12-23T19:36:13+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "The Weeks Ahead: Tariffs, IORs, AGOA, COAC, Cotton Fee",
-   "src": "Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWlhyWkpzSk12cm41Y1JYdkhkUE81aHhOZ3UwcU4tSkNKVkN2czlGSERYQXBGai1vWVZndTdaX1ItQnpqWVA5d3Q2aXBSTmlwREVBdkdGYWJod2NOQlh5UHNFNW1ITWJ2NVdZZ3FTR2I0elV0X19vSnZBcXNaOVptZUQwclV5SVBNXzFhN2h6TUVxRk9MUTRwNmJ6b1RUX0YyMElhV0xpVzZqYi13MlVKLUtJelk5WGNKUVlaLUJn?oc=5",
-   "t": "2026-12-23T19:01:58+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Agricultural Trade News: Sugar, Cattle, Poultry, Fruit",
-   "src": "Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHNKaEhGVjZOejk0bkpzM2tkZk5wTmhMYTYyWEJHZE0tSjdpZHJkMjF6TnZoUXBYOE1PVTNnd1dZRUJGbU40UUJhTzFiU282ZjEzV1pybGY0eXpNY2diNHA4anlyOXVST3BtV0YxajRZUzBmdWMzTlYxT2ZnVG5WaVNFeW1PM0dSdkFXQWZaZUwzcVBpam1UR2dESHF5Qm1CWGs1UzlkU1BxSUZGMFVZMUhnUFpHQ1hzOGNmNk1XMA?oc=5",
-   "t": "2026-12-23T19:00:45+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
-   "src": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaXBibGxJYTFIY1ZVeE1NQTNMM0tlX0hzcFdUYmZpVVFGLUlYNGJScVlOcWx3bFZpbWlJcS11bUtjbE1MNkxZUWszR1BoNEVFUkhERFZNbGNmYXFMREtTYUNmZzJ2TXpoOThZbFVwc3JkckpFVXlwWnoyUUg3c2tJUjN6Wnl2eXdvbnkxMzZRRkJSX0gxeWxSLVRBaFc3Qmd2M1Q2VG1qdmQ0bG9Xci0yUHZyZGNlR0syZG9Zc1NPODVzT1huQnR2MDhOanpOVGdHeVRoREpyM1c5OUMwN1U0bzBUNTI2aVZ0M0Z6MllB?oc=5",
-   "t": "2026-12-23T19:00:15+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Import and Export Restrictions Imposed on Two Substances",
-   "src": "Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbXREbzZMMzhURktkem1mVHJ0UW5Ec05yM0FvTDVZUFNIX3BtTllxRU5yN2R4NWtzQThvQmwzRl8taXduTkJNMS1uN2RlZ19peGp0UmFEMW9LRnk2RWxkLThNUVZoR0I0QXJJSExHRXljMEtGWGlNc3FyRzNkV2Q5OGxZWmxadGlQWUtzYTQwcERuQmRndEJUQzB4UUJ4TWVmYlkwZ0d3YThzbnUxUmtxeWRjVnhLV0JDdjhZMy05R1NjZlpONjU4?oc=5",
-   "t": "2026-12-23T18:59:25+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Mortgage Rates Get Little Lift as 10-Year Treasury Yield Inches Up | Today, December 23, 2026",
-   "src": "The Mortgage Reports",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGtiSEdTcjYweWdxbTJzSWhmVmJlQURmTFdwMlFWaURBNFgzSDA3QjZjZGxQeHhxcWRpc0YwUnhaQTJneXgxR3FfeXZkUTlwNVVnV2dNTkNZeDFtN1lzN3lCTjBLYXlHYTQ3YzExNjg3VENCUG5EZlFCODNsNnRXVmJjN3QxQzBRZjJyUEt1WE8?oc=5",
-   "t": "2026-12-23T18:58:04+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Financial Stocks Rise As Rate Hike Expectations Grow",
-   "src": "Finimize",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZnlGY2d6SGR4anZXY2FMQWdBSXlBRFh5UHhiM2REdWxDOWFBMkEzN3ZYZjczbzlsR183dUltNEhrcm1DNUhLak5XV2Q5MUJnUHpoMjd3ZDJGWFd3a1pIa2dJQi1vMFhqb3RpWS0tbWlLakdIRnhxNmdVbFpiYzlUNHlSU2dPSjZ2?oc=5",
-   "t": "2026-12-23T18:57:18+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Fed\u2019s Preferred Inflation Gauge Runs Hotter Than Expected, Lifting Rate-Hike Bets",
-   "src": "International Business Times",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XZnFFX1N2bmMzdWZHTnhOSG1SZnJ4LXZxaWdWRi1wclpMS0Jnemt6S0o2R2pLaHBMdXFwdDd0enFIb29iMlQzMVp1Y19SQVFtV3dDNlhTMFBDZDFSbzRobVZzTVY2djQ?oc=5",
-   "t": "2026-12-23T18:38:26+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027",
-   "src": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmNFblhHdWVELXppWkZiZXhENlNkMjM5eW0yOXYyWVpjMThFcjVxSEZwREVLbzduYjZTSlhseDJnbVZmX1ZOeVd5MGFScC0zVXZHRVduWlBxaEF4czI2ZWxqdjhoQmY2UUpKcDRRdXFMM0pnYmYwSDc3YjkzUHhPMWljMGNOZjktUFdZenEwSlZNUkRvWTN1TUhYWGN6anA4cEg3NFpnMU1Ca1VEbmJiaUtn?oc=5",
-   "t": "2026-12-23T18:33:00+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Fed\u2019s inflation gauge rises to three-year high, odds of rate hike grow",
-   "src": "CFO Dive",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRklEVXFsVTY3YTlNMUltYjhNcEQyXzdsVXpiUnRrQWw0MWVrTkdiZFd0SERpWmkzbGt3cTlrZGN2MmoyelZHOHE4bjVfNjVOOXNaU0hWWFNLQTJyVkowX3RDN3EtN3NJQlV2OWFSUHJUdXNRbWVjRE5uM25uNU1SaEtzTG5CQVNQRmR4UW9pdzVrNnhOUUJfeWZSOFVfaWtVZXFaMTY5UzZidWN2dzFacDhqd0tYNzBHUVE?oc=5",
-   "t": "2026-12-23T18:21:08+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "US Inflation Stayed Hot, And Rate Hikes Are Looming",
-   "src": "Finimize",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcnFqbGpsWVM4VDROMi1YVmlXQW9lQ2xMQUQ2cmVUMW5BQkc4dE9CVGJSZlI5S0lrWHhTMi1xMlZoeTJ3RkxtNHdmYUdSVHhJTERWVEN5dENFMDNqdUxVMXByWFpmZkZ0OTBydWRjU1RjN0sxMGRKdFBGcUdLUUxndTdLLUQ1SWFqQm9KSWtvMDE?oc=5",
-   "t": "2026-12-23T18:09:20+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Extending China trade truce crucial for U.S. red meat exports",
-   "src": "Feedstuffs",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN0FoUE9wb211RHg1cVdWMWtMbC1mLURiR1FJWkZRRDRaQktkUFRObDRzSHE1bnNhZ0R1aWJJeGpVWjc1MjdUbkpPcHpkdk1UUS1FOEo1c2R3TjNhcXRyVFBiSW1PcFFVM1ZINEpzd1ZaQzhMV3pZNGEyRGlTdzNQTU1IVzZ3OUpEXzFCSXk5MHBfblZ0UzJQd00wTFp5NU9uMkc0TEhMS01OSVNqYXgxdGpwNlZvMi1MTUd3eDN3?oc=5",
-   "t": "2026-12-23T17:58:20+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market",
-   "src": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV3NGS2ZReDZ0WElpZlhfUl9aNDFFQWs0Q21TYzdwMi1TZ1R2ejhfY3NOSXhPc0k0YVJsQkJQNU91RFpjWkFscTJoNmdGZkpvSFRVclRMZ1lmWW5xWGk0ZElhUFpMRGVQQm9ZZW5memZmYklIaHRZLTJPNHdKM1NKU04tN29GUjU1MUpCLXpycjNTbkVhdkxra21xUWxETXE0WWZYa09Ia3d1VWVaSnZGOHloWVZwdUZPa1NEZEZMRjhUZUtDd0RxNmtLVFd5Wkl4b0RYOHNDVWZJQWNr?oc=5",
-   "t": "2026-12-23T17:45:01+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Why a Rare January Fed Rate Hike Seems Likely",
-   "src": "Barron's",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTXNsZTF5ZEZ2QVZrb05ZaGhLY2dFdVZTdVg3OUtzNXpsMUVyeXJacGxZdVJmZ1NRX3B2ZXVoYnVRdUduazlkN1paU3doNzdBVkZ5NmJCRk1mZ3RYQkMyd1NObjB2eS1mSmJPOHp5NGdmS2E3WXdPdWlnUmhNUHpoUGhMcjVkalVwSlRTZg?oc=5",
-   "t": "2026-12-23T17:41:00+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn",
-   "src": "Forex.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJJTEJIMEpwdXRDQzBoSFdUNFVJTXJzbndpeEQ5ZDZsYjZ3YldCdnVxWUFMYVpEVlZqakxKcFdkSzdzVm9EclVVbzRKdlkyOGY5UjhMclBsMk5INVJwZ2MyQ3poRUw2Nk5zS2RvaTYwcnVCZE15N2Nxb3hWUlB0UzRKNlNCN0NIRkNqN3c3QVRFRUdSVDVQUU9IZTd6ZXZqSXZuSWF3OEFiUjQ1THdMaTBSb2VlNWhJNVE?oc=5",
-   "t": "2026-12-23T17:38:15+00:00"
-  },
-  {
-   "d": "2026-12-23",
-   "title": "Coinbase Warns Fed Rate Hikes, Quantum Fears Could Weigh on Crypto in 2027",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUGRCYjcwZGFfZEFZNVUtaEN2Yk9mM09oWm55dWJSQS1KQWQ4VG4wbk5ZX3htT1JHVm4yRUJxNnRlWEFaV19DWWRMZC10SGpYMEF4TXNxdXlTaVlLSmhuSFk1UGdrLTVhenUwankxQjNoVEprUENHRE5rSWMxaFFfWkljck51amQ4ak5pckRjWmNOc1V4M1l1NUxn?oc=5",
-   "t": "2026-12-23T17:19:00+00:00"
   }
  ],
  "stats": {
   "feeds_ok": 14,
   "feeds_total": 14,
-  "raw": 751,
+  "raw": 749,
   "kept": 120,
-  "newest_t": "2026-12-24T17:18:34+00:00",
-  "newest_src": "TradingNEWS"
+  "newest_t": "2026-12-24T23:50:57+00:00",
+  "newest_src": "Yahoo Finance"
  },
  "report": [
   {
@@ -945,15 +945,15 @@ window.MW_DATA = {
   "quarantined": []
  },
  "read": {
-  "asof": "2026-12-24",
+  "asof": "2026-12-25",
   "summary": [
-   "Rates: the 10Y yield is 5.03% (+1bp on the day, +13bp over 5 days); 2Y 4.86%, 10Y\u20132Y +17bp. Over five days the curve showed a parallel rise.",
+   "Rates: the 10Y yield is 5.04% (+1bp on the day, +5bp over 5 days); 2Y 4.85%, 10Y\u20132Y +19bp. Over five days the curve showed a parallel rise.",
    "Policy path: the 6-month bill yields 4.66% against an effective funds rate of 4.14%, so bills price about +52bp (+2.1 quarter-point steps) over six months. A rough proxy: bills trade a few bp away from the policy rate even when no change is expected.",
-   "Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.17%, +8bp over 5 days.",
+   "Inflation expectations: the 10Y breakeven (nominal minus real yield) is 2.17%, +4bp over 5 days.",
    "Inflation (Nov CPI): 3.7% a year, core 2.9%; core rose 0.24% on the month, slower than the 0.31% average of the three months before.",
    "Jobs (Nov): payrolls -6K, 3-month average 47K (the three months before: 69K), unemployment 4.0% (-0.1 pt over 3 months).",
-   "Stocks: the S&P 500 is 7,427 (+0.7% on the day, +3.2% over 5 days), 5.0% below its 65-day high; VIX 14.9 is calm.",
-   "Oil, dollar and gold: Brent $88.32 (-1.5% in 5 days); dollar index 106.06 (+0.0% in 5 days); gold $3,646 (-2.4% in 5 days)."
+   "Stocks: the S&P 500 is 7,431 (+0.7% on the day, +3.3% over 5 days), 5.0% below its 64-day high; VIX 14.8 is calm.",
+   "Oil, dollar and gold: Brent $88.22 (-1.6% in 5 days); dollar index 106.06 (+0.0% in 5 days); gold $3,647 (-2.4% in 5 days)."
   ],
   "leads": {
    "dec": [
@@ -962,7 +962,7 @@ window.MW_DATA = {
      "n": "The 6-month bill yields 52bp above the policy rate; after a normal 5bp bill premium that is about +47bp (+1.9 quarter-point steps) priced over six months, a rough read of the market's path",
      "v": 1.0,
      "w": 0.8,
-     "d": "2026-12-24",
+     "d": "2026-12-25",
      "src": [
       "live"
      ],
@@ -970,10 +970,10 @@ window.MW_DATA = {
     },
     {
      "key": "y2",
-     "n": "The 2Y yield, the market's read of the Fed, moved +15bp in 5 trading days (now 4.86%)",
-     "v": 1.0,
+     "n": "The 2Y yield, the market's read of the Fed, moved +4bp in 5 trading days (now 4.85%)",
+     "v": 0.33,
      "w": 0.6,
-     "d": "2026-12-24",
+     "d": "2026-12-25",
      "src": [
       "live"
      ],
@@ -981,10 +981,10 @@ window.MW_DATA = {
     },
     {
      "key": "be",
-     "n": "The 10Y inflation breakeven is 2.17%, +8bp over 5 days",
-     "v": 1.0,
+     "n": "The 10Y inflation breakeven is 2.17%, +4bp over 5 days",
+     "v": 0.5,
      "w": 0.4,
-     "d": "2026-12-24",
+     "d": "2026-12-25",
      "src": [
       "live"
      ],
@@ -992,10 +992,10 @@ window.MW_DATA = {
     },
     {
      "key": "oil5",
-     "n": "Brent moved -1.5% over 5 trading days (now $88.32)",
-     "v": -0.19,
+     "n": "Brent moved -1.6% over 5 trading days (now $88.22)",
+     "v": -0.2,
      "w": 0.5,
-     "d": "2026-12-24",
+     "d": "2026-12-25",
      "src": [
       "live"
      ],
@@ -1003,10 +1003,10 @@ window.MW_DATA = {
     },
     {
      "key": "vix",
-     "n": "VIX at 14.9 (calm): stress makes the Fed less willing to tighten",
-     "v": 0.25,
+     "n": "VIX at 14.8 (calm): stress makes the Fed less willing to tighten",
+     "v": 0.27,
      "w": 0.4,
-     "d": "2026-12-24",
+     "d": "2026-12-25",
      "src": [
       "live"
      ],
@@ -1017,7 +1017,7 @@ window.MW_DATA = {
      "n": "Latest core CPI (Nov) rose 0.24% on the month; 0.25% a month is about 3% a year",
      "v": -0.04,
      "w": 0.7,
-     "d": "2026-12-24",
+     "d": "2026-12-25",
      "src": [
       "live"
      ],
@@ -1028,7 +1028,7 @@ window.MW_DATA = {
      "n": "Unemployment is 4.0%, -0.1 pt over 3 months; a rising rate argues for patience",
      "v": 0.33,
      "w": 0.5,
-     "d": "2026-12-24",
+     "d": "2026-12-25",
      "src": [
       "live"
      ],
@@ -1041,7 +1041,7 @@ window.MW_DATA = {
      "n": "Latest core CPI (Nov) rose 0.24% on the month; 0.25% a month is about 3% a year",
      "v": -0.04,
      "w": 0.5,
-     "d": "2026-12-24",
+     "d": "2026-12-25",
      "src": [
       "live"
      ],
@@ -1049,10 +1049,10 @@ window.MW_DATA = {
     },
     {
      "key": "oilm",
-     "n": "Brent averaged $89.85 in Dec against $94.83 in the month before, -5.3%; oil feeds pump prices within weeks",
+     "n": "Brent averaged $89.84 in Dec against $94.83 in the month before, -5.3%; oil feeds pump prices within weeks",
      "v": -0.53,
      "w": 0.8,
-     "d": "2026-12-24",
+     "d": "2026-12-25",
      "src": [
       "live"
      ],
@@ -1063,7 +1063,7 @@ window.MW_DATA = {
      "n": "The 10Y breakeven moved +5bp over 20 trading days",
      "v": 0.5,
      "w": 0.5,
-     "d": "2026-12-24",
+     "d": "2026-12-25",
      "src": [
       "live"
      ],
@@ -1076,7 +1076,7 @@ window.MW_DATA = {
      "n": "Unemployment is 4.0%, -0.1 pt over 3 months; a rising rate argues for patience",
      "v": 0.33,
      "w": 0.5,
-     "d": "2026-12-24",
+     "d": "2026-12-25",
      "src": [
       "live"
      ],
@@ -1087,7 +1087,7 @@ window.MW_DATA = {
      "n": "Payroll growth averaged 47K over the last 3 months against 69K in the 3 before",
      "v": -0.37,
      "w": 0.5,
-     "d": "2026-12-24",
+     "d": "2026-12-25",
      "src": [
       "live"
      ],
@@ -1096,14 +1096,14 @@ window.MW_DATA = {
    ]
   },
   "curve": {
-   "d": "2026-12-23",
-   "y10": 5.03,
-   "y2": 4.86,
+   "d": "2026-12-24",
+   "y10": 5.04,
+   "y2": 4.85,
    "y3m": 4.46,
-   "y30": 5.42,
-   "d10_1": 1.0000000000000675,
-   "d10_5": 12.99999999999999,
-   "d2_5": 15.000000000000036,
+   "y30": 5.43,
+   "d10_1": 0.9999999999999787,
+   "d10_5": 4.999999999999982,
+   "d2_5": 4.0000000000000036,
    "move5": "a parallel rise"
   },
   "policy": {
@@ -1112,13 +1112,13 @@ window.MW_DATA = {
    "hi": 4.25,
    "gap_3m": 32.0,
    "gap_6m": 52.0,
-   "gap_1y": 61.0,
+   "gap_1y": 63.0,
    "steps_6m": 2.1
   },
   "breakeven": {
    "now": 2.17,
-   "d": "2026-12-23",
-   "d5": 8.0,
+   "d": "2026-12-24",
+   "d5": 4.0,
    "d20": 5.0
   },
   "inflation": {
@@ -1139,48 +1139,50 @@ window.MW_DATA = {
   },
   "market": {
    "spx": {
-    "last": 7427.02978515625,
+    "last": 7430.93017578125,
     "d": "2026-12-24",
-    "chg1": 0.66,
-    "chg5": 3.2,
-    "chg20": 3.4,
-    "from_high": -5.01
+    "chg1": 0.71,
+    "chg5": 3.26,
+    "chg20": 3.45,
+    "from_high": -4.96
    },
    "vix": {
-    "last": 14.949999809265137,
+    "last": 14.819999694824219,
     "d": "2026-12-24",
-    "chg1": -4.66,
-    "chg5": -26.64,
-    "chg20": -44.22
+    "chg1": -5.48,
+    "chg5": -27.28,
+    "chg20": -44.7
    },
    "brent": {
-    "last": 88.31999969482422,
+    "last": 88.22000122070312,
     "d": "2026-12-24",
-    "chg1": -2.57,
-    "chg5": -1.49,
-    "chg20": -6.65
+    "chg1": -2.68,
+    "chg5": -1.61,
+    "chg20": -6.75
    },
    "dxy": {
-    "last": 106.05899810791016,
+    "last": 106.06400299072266,
     "d": "2026-12-24",
     "chg1": -0.29,
     "chg5": 0.01,
-    "chg20": 2.3
+    "chg20": 2.31
    },
    "gold": {
-    "last": 3646.0,
+    "last": 3646.699951171875,
     "d": "2026-12-24",
-    "chg1": 0.76,
-    "chg5": -2.37,
-    "chg20": 3.12
+    "chg1": 0.78,
+    "chg5": -2.35,
+    "chg20": 3.14
    }
   },
   "auto_lean": {
-   "dec": 0.498,
+   "dec": 0.344,
    "cpi": -0.108,
    "nfp": -0.02
   },
-  "changes": []
+  "changes": [
+   "The data-driven lean for the next Fed decision moved from +0.50 to +0.34 (more dovish)."
+  ]
  },
  "scorecard": {
   "summary": {
