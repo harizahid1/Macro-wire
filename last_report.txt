@@ -1,4 +1,4 @@
-MACRO WIRE RUN  2026-12-25T17:40:29+00:00
+MACRO WIRE RUN  2026-12-25T23:54:18+00:00
 
 1. COLLECT - sources
    Treasury               ok    2 of 2 requests ok
@@ -45,6 +45,6 @@ MACRO WIRE RUN  2026-12-25T17:40:29+00:00
    tile brent  refreshed
    tile gold   refreshed
    tile spx    refreshed
-   headlines: 120 kept of 748 fetched from 14 of 14 feeds
+   headlines: 120 kept of 739 fetched from 14 of 14 feeds
    scorecard (machine lean vs what the data then did): jobs 0 of 1; CPI 1 of 1
    wrote data.js - reload macro-wire.html
