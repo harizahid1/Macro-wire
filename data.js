@@ -1,7 +1,7 @@
 /* Written by update.py (collect, validate, understand, project). Safe to delete; the page then shows its built-in snapshot. */
 window.MW_DATA = {
  "pipeline": 2,
- "generated": "2027-01-01T01:21:17+00:00",
+ "generated": "2027-01-01T18:49:49+00:00",
  "levels": {
   "ffr": {
    "k": "Fed funds target",
@@ -30,20 +30,20 @@ window.MW_DATA = {
   },
   "dxy": {
    "k": "Dollar index",
-   "v": "107.45",
-   "s": "+0.42% on the day",
+   "v": "107.44",
+   "s": "+0.41% on the day",
    "d": "Dec 31"
   },
   "brent": {
    "k": "Brent crude",
-   "v": "$90.26",
-   "s": "+3.7% on the day \u00b7 -0.4% in 5 days \u00b7 WTI $80.64",
+   "v": "$90.33",
+   "s": "+3.8% on the day \u00b7 -0.4% in 5 days \u00b7 WTI $80.87",
    "d": "Dec 31"
   },
   "gold": {
    "k": "Gold, front future",
-   "v": "$3,589",
-   "s": "+1.6% on the day",
+   "v": "$3,597",
+   "s": "+1.8% on the day",
    "d": "Dec 31"
   },
   "spx": {
@@ -56,6 +56,447 @@ window.MW_DATA = {
  "headlines": [
   {
    "d": "2027-01-01",
+   "title": "New 35 Percent Canada Tariff Could Hit US-Built Cars, Too",
+   "src": "Autoweek",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaExGamdSdGNfMmlCaEhOeGxSTTg5akNNalVvN3R1V3JZczNTUVhYZEZpM3RvWDlIV2hHamNoUm5CMHFaYU10N05MeUM4SW94aFJaR2JhTnlBOGNqMjZXREUyX1hvU1RBOFl3dFJIeVRtYUlCZGRtWU5JRFlOXy00Um1Od3RTSWlUb1hkbVlXTEhVLTA?oc=5",
+   "t": "2027-01-01T18:36:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Scott Bessent has a 6,000-job problem",
+   "src": "TheStreet",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xZUNRMEdVcDlvdVprZkxVMHc1ODJYaTE0aW9yajRHOWw1VGFEWlQybzZ3d2Q3ZVFOcFU3UWY0elh6Tzlzb2JUTTZvMmNaV3lrSlhsM0ZQTW1lcnkzcGNGbURrLTNXNThQWFJxY3lHd2JFYlVYOGFiX1Jn?oc=5",
+   "t": "2027-01-01T17:47:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Bitcoin options show little relief in sight after US jobs and inflation reports",
+   "src": "CryptoSlate",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNi1EdGJXSHNrOTMzb2lvWU5UU3F6RDltcC10Q2VKYkZxX2gzQjg3ZjFjU19nNG91OVlsTnNITFQwNk04aFNJbE9PM0tRVGhKWXZ6UlM0NGN2azdWNjd4S194bVlPYUF3cy1fblZIZlVXVTlIcnVicjUwdW83ZUI2eDNaQV9FTmtzT3MyX1BzSlkwVGZpYkw2ZGJkVkJRVW5rU2pDczRmaw?oc=5",
+   "t": "2027-01-01T17:30:03+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Gold Price Forecast \u2014 XAU/USD Rebounds to $3,578, $3,779 Target Opens Above $3,663",
+   "src": "TradingNEWS",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOElZUHE3V0t6WkZNOWxsNGUxMlNtQ2JGbU9hS2VSb1dhWTExZkpnNVRldzRycGx4Z1FNOVJFQW9sMVZYelY3RXp1RXViLVEwMGNGSENNcVhXN2lrZ0E2cHFwSUpXaHoyZXVIR21yYlI2YVQ1UlhtQ2xFSmtqVWs3YTdYSEV3R3VJNnRLQWI1OEVxcXVVQVk4SzhJcG54OFdXeTA5NjNjYVBRMWl4ZWc?oc=5",
+   "t": "2027-01-01T17:18:58+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump to increase tariffs on Canadian auto imports to 35% from 25%",
+   "src": "Gephardt Daily",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaFJOUjNscHRKNW5NanpKOF9SZEthaFZJcGdReGtwYTRNd2pVQ3J4eXVScU9fUnFkV1hzb09lTFJSOHo1akJ5RWRBTVhaa2ZldVBzbXc5Wkd1d3VpZGttZVV6RVIwbGMwZ2tPY1BJTDMzd3lNU2QtSEg4S2swRUNqZ3pwbkNsM3paelZBUkVRXzR3WnFFbHpTY1FHS2ZXR3FXSDc1b0ZR?oc=5",
+   "t": "2027-01-01T17:12:43+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump greets 2027 with new tariffs on Canadian cars and auto parts",
+   "src": "WBUR",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZEJVUXFlSnpDU2lwNUZjZjYwUU9kcDdwLW40ZEVDeERUeWcwemZ5azBWbUdUSXh3RUtWb1kwOENmNHZjdGlvZDNBMXJneEF1T3hBcXotcWFHa3IxLVphVlJ5SDBKSGh5U2JtYUJGbWc?oc=5",
+   "t": "2027-01-01T16:59:47+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump reignites U.S.-Canada trade war with 35% tariffs on cars and auto parts",
+   "src": "Modern Ghana",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16bDJ3RmxOdXF2Z2FXaDkxckZpVVlBQzR3azgzcDBnTmVMQVJqMVJyNjNkQmhhaXVhTDdGdDYtbkNTckxsSjFxYnpNVkYtWWpYUVFYR3JxcEllazh5bkVN0gFcQVVfeXFMT21nbE1Dd2liWXFpM0JLSGdYdnFNdm9LaXNEWjFUbUNaeVBrZU9iejRYRHRKeEJ1MFA0ckQyN1hXY1A2XzFlMTdvSjliWHBkNmJQdEY5emt5TElWc0I?oc=5",
+   "t": "2027-01-01T16:40:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+   "src": "Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWh3d1RuWW9YZ1FPNGVCMjBTaHkzcUpWclJoWktNcVpFbWNUSEUxRVBJelg2U1RnYUlBUzNJaVZEbmRxaWdCTHVMQ05Xc2hiaEsxdXdKdHFCT3EzdHgzRE9UaXNvUEZSUkpCWUppVE01dzJwN2dvcTJ4aU8yblFFRWw1dUpVT0ZUb3VSdEdZUFBTaXRPZkJHS0RxWE5CMXlVckJWaU9jUS0wdlhZRkEtVWk2NWg0bTFlbXd2UW82dW1LelJZajVEOU5OdldiSzRueFlN?oc=5",
+   "t": "2027-01-01T16:30:58+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump\u2019s Higher Auto Tariffs Create New Trade Dilemma for Carney",
+   "src": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
+   "t": "2027-01-01T16:30:07+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
+   "src": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDlrQjNzTmZHSTYyS3pBSWY3dWUxY2Ywc0luNEp6T3NLWFU0Rm45a0lHenBqWlotbmFFNE9UOHZibERrTGFpZ2hhQlZkd0NSWVVhNFplQ245WUk3ZENtMkF4MHk0UlFuM0VoSXZJTk9zaTZVVE1yYzlmRWsyZlRJNlVJcGJWRHZtUDVabFR6S0pwUjFWLU05dTlrZklacHZqWGFfQzg3bUlxUVQzcTJoSmNxVQ?oc=5",
+   "t": "2027-01-01T16:26:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Examining tariffs & trade wars in 2027",
+   "src": "KTVU",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uRU95WjhrbEJScGQyeXdvRFc0R0NCS2d0SmJhaVZXd3RsVGstMEs5MXVZWVNIOHVTQ0JNZ0xzZVFUV3pFTVBhOWF0UHpacXZQX2Q5NDNLS2tpVTDSAWBBVV95cUxQNG10VXdVS1hHbHgwOFltcVloZ1U3R3BPb2VVVmNNMmdRYVBqLXc1blpRY3k1RktFU0tzVFVFNTJqNDZrdElDUkdkSV9MNWU2T2JtODNTd05CTko4TEczLVk?oc=5",
+   "t": "2027-01-01T16:13:36+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong. See link below \u2b07\ufe0f \ud83d\udcf8 GEOFF ROBINS, AFP via Getty Images",
+   "src": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY2tHV2hvMGN1RDNidV9TOVF1bGVxS1J6aUZmODJ1TWdVWmstbTlnRkpSX1hESTUzbjNYV244blMxcHpQbEZZSTFEcXN6WFRPRGJFdWdjcDY3UmJLRFJWeVZzWVQzcUsyRE9ZZkN1cXRKOGFZT1ZnMDJSTUpZTUdnalRkUklyS2h2elJVbllrRm1rcF9KcG1sZVBURnI5dTRFTTRuV1hyaTQtYkFQS3pWbGtnQ251aWE3Uk40aVliTlJ0MkRuOTNzX0hlQTdqUnpYQnR3cUx6eDJKMFlBTkhB?oc=5",
+   "t": "2027-01-01T16:04:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Inflation fears push up Treasury yields",
+   "src": "Taipei Times",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdmJJbmFFb2FUeUtWZHN6V2lqSW1oYTM3RENidk0ybjd5SHpadG9ib01aWXNlcVQ4MGVFa1JFaWVYam1xV0NxV1MtcWdlZ3h2REhyZzRidFRZX21ZZTRIMWxQb3JKY3NsUGlNdkRWY2FsNl9ZM3c?oc=5",
+   "t": "2027-01-01T16:00:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump raises tariff on Canadian autos",
+   "src": "Taipei Times",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCN09MUUdERE43VWlaQnVlMDlhU240SzN2NjJkaHpwYUF2T0hMSVZ6YnV3LWQyX0ZuLVJsbi01OE1hSlVkVW9rYnZub1d5dktGSmQ3RzJIMjBLTlZaOElPUWducl9qSWljQ2ZMakdKUXRCeDhVR2c?oc=5",
+   "t": "2027-01-01T16:00:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "2027 could see tariff rates rise to pre-Supreme Court levels \u2014 unless Democrats intervene first",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORXpfT3VmZTkzOGhtUXZaeW9CNGVNSUQ0WmgwV1dEYmhweko2TEJWR3pSREpNVW9jLVlUR3RvdmIzOVN3dVlQTkotWnNYX3NGV0FycFBIUzh2MWxIVG9QZzhQaTVXYkFDaDNnemhDcEswbTB0R3N0MUh1RktSd2xuczROYWotRTFGSTVNSFhqelpEdXl4YlVvR1B4dFNGQzMtakZubHRyTjlPX0NNWE9UZ1pPR0NsRXlTMnh6WUR5c2xOYkg3RVFYcnlQTi1rSnp6SHBDU2M5Q0paWEJNZnlyekZUb3J4UQ?oc=5",
+   "t": "2027-01-01T15:52:15+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Interest Rates, the Dollar, and Fear Drive Gold Prices \u2013 Even Pros Can\u2019t Forecast Them",
+   "src": "Money Crashers",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55OUd3N3dYUUxESjZTRmZZTDBzc3FTaEJUT0QyNzBKdG5GNmZ0bXNVY1NHSDlyNXp1X3N0Wmh1amtJbUZyV1BVOVBGZG9oZjBjQTUzRTFySWZMTDhFS3c?oc=5",
+   "t": "2027-01-01T15:50:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump raises Canada tariffs to 35% on cars, escalating trade tensions in 2027",
+   "src": "AgroLatam",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfclQwb21weW9CbGY5bVZTWjZ2Q0VmZ2NuejhkM1V5aHRZYmRDMF9sUDlsOEdOWFB3U1dqaXh5N2hsaFY1c1daUE9ZajhBMmhIRWJZbXFtWmNKaU1Pd0JGMzNoZXZoZjBmZlAtTlFEZmJzSFkydndHWGYyR2U?oc=5",
+   "t": "2027-01-01T15:28:54+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market",
+   "src": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRzZ4TEktTHgxUEV4c2lzaldRSnJWN21zd1ZKdVR4bklJdGtYQWZuNTF4SmhRcVlZcGJVR3pFWEdzdjZJcV9MdC10eHB3Y2FncXhISmZoZW93X2lISzU5SmZyaXNvZ1VFVk1TWWM2YURqdW10S3dkSHBaSC1uWVNJR0xiZHhlMk1qelhyY1dYcFdzVmpFa1dSdElVYmlNTUJkN0swYzF2WjNsUjcyS3BZaTdMMTBTVnJQUS1qQVhfanRpNXJKcFN4Mk5qWQ?oc=5",
+   "t": "2027-01-01T15:15:02+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "US Reignites Trade War with Canada by Raising Tariffs on Canadian Vehicles",
+   "src": "\u0635\u062d\u064a\u0641\u0629 \u0645\u0627\u0644",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOGhiZWd1dzNUMkR0eFV3YTV1LUx5UEhvbHZjSWdDTEEtMnRTVDlUWlJfemxHN1pJcksyenlOblcwY0ZtRzVHOWI0cDZtY0NoaGtvSE41dzJta0d2Ql9lQWw4b1o5RGVGQWhuQk5uYmlBOW44UVZpSmlPbEhpZnpJeEpEbG9hcGpYSlAwQ1E5Uk54Wjhpbmc?oc=5",
+   "t": "2027-01-01T14:27:45+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+   "src": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmNfbnd3eG1TMmhwSzdTd0NCZWRENjUtYmxHaVBySmoxckF6bFhXa0dublZNcWRXNXlsZmxMQUpGUXVFaWRRMzdYT053eFRxLU9hX2RFbGZHSHFoMUttZ1FDXzZCT0JoVnAzTGRteU5iOHpmNVEyWWtjUkI3NUJPblhuOEsyYTJ4QnFxWmRJcEVLXzRhM0xlQWxxUXNRU0xwUjZUaVpoN2dDYk9MemFB?oc=5",
+   "t": "2027-01-01T14:23:29+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump raises Canada car tariffs: Why it\u2019s a major escalation of trade war",
+   "src": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXNuT2lhTHBnVXZJb3M2LVFTT0w0a05OV2RrZEMzaDcweENoaHJtb0dYOWdQazI1dEVzT0E1enRLbFRDMllacjhEbmZNb0xrb3FxVHhaNUJ6TlYtNjZ5VlJLMUsydlpFMm1kUDQ3eEc1bHBnb1IxQ0lYZGZzOEJtSzZoUDhkdW1rQ1hFS1g4bHJxRTUzZUNRelpYUXRXODdET2FjWGN1XzdxOGlDdHdsdtIBtgFBVV95cUxOcnowRHY0NGxGcWpWMXh4Y1RiaEdUbkY4azZxaVpTVlI2blRqVTRmTzAtRDZlVGFPSTdsS09FbVBHNlYzV2pWekpCQjRWcTJtYmVKUWRhY3FBYUR1aktGSzZDVnlWdHkzejM4Nmo1SWJTTmxrTl9JVEFaRFFkYVdPZEdyZGF4NEpZM2lfVEhWNXNYemExNGNJakJfaVN0Z0JKOE5TR0xEaC1md0taS25lS0VsbllTZw?oc=5",
+   "t": "2027-01-01T14:18:30+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZWF0R2FXYlB3Vno3dFhSQl9hcXNHVF9vR1pOMlFGNjlIc0lwZl9GR2V1bUNCVUtZdWUzQm9LRVJ6dHFZZjRjYUh0Y203bXplYTZrSkMxckRENnkzQ1kybjZDc0dMeVFVdDEyRl9wR0lwWXgtcXlBYjJUX2lONmk3YzhNZkUwcVpnYm9iSlNBUUVLeHY2SkduUHNtTloycHVN?oc=5",
+   "t": "2027-01-01T14:12:37+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead",
+   "src": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNy15eTVwdks5RDVpTGVGTF9ObVNyWTdxUkpEbFBCUGNWU0pHVUNqYXZIYThQSFM4YUZEOEdyNGthaTIwR0owX0xnd1pKY3FVQ3gtSXR4UHRBYmpJRXhLNkdwbFBYdnNvSDZmSElLTTRlQ0ptampVVFJfTUwzNWJIdDY3RjBtTnJxM1I2OEVwbDA4T0hDVWU5Q0VDTnRPOUhJQXlBY2xId1FPdENBanRsZ3NFNVlXd1RuRU1NQXpLa3JrcW9tX0hyZlpCWVRpU0VySmJjbGpIMW96bEEtcUZMU01n?oc=5",
+   "t": "2027-01-01T13:37:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "2026 was eventful year for Federal Reserve; 2027 could be much of the same",
+   "src": "Baltimore Sun",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalhRbE1nZVdOdjdDRmVBdkZBS21FNmo1UDJzN0hzaDhLbjUwMG9yQ1ZhUTJDcER5NzNQcnRybE5aWTVaVENoLUlWenUyS2VYd0gwWlk0SVFCTWlkTl9ORG1BWEZJc2lTbzY5cWNWTkNzS0hlNFRwVFFrN3AyVU0wWk5fdEVLWGJhMm5fRndCSjdtQ041bERjeWRwMm5qd2htcy1UMEJXUHlyVnFCODVWWlJVOUE?oc=5",
+   "t": "2027-01-01T13:36:38+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump escalates trade war with Canada over vehicle tariffs",
+   "src": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeURCZDdycVJ0U3RQWDZSZTRuTzZ2U2VKRUJKUUZWZXc1bzJjZGcxd3MzME1DSFJJWWpjR0wtX3pkSVdTNDBWN2xNQXpTM0tWMUlJcTRrQlNuaTZFYnhIQTdWdXBEaTRFSGFzNWR1d1lHMWRGTTczRjJYRnVNdnFsUXZOdFBmVG14dHlZSklaVQ?oc=5",
+   "t": "2027-01-01T13:27:43+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "US Treasury Yields Hit Near Four-Week High Amid Cuba, Middle East Tensions \u2014 But Options Traders Bet On A Reversal",
+   "src": "Stocktwits",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTWRGVXlDWTM5MHgzT2tvZVpvdHhlVERtTjBnVUg5UjB4bUR2V2FpSjUtY2RDS0RuNnAzamxLald5N1p2dkF0VTF1RXgxS1l2QkdSMnhxWmFkdUhUckV0RHZNM3lHa2czRlJsUVVrS1dWREJ4alE2NHFiNWV0NW5KMXNLLTBvbXJMalk3dlNMOXdBUnJCcUs1bXRyY1ZTUGkxQXRqWUk3ODY0a1BKNkQ0VjVNbEJ2WjVqaWxXOEdZTzRvX0cyN0J3ZXVLdUxHNEVYelgwX3hZMV9aVk1vMVFHaVlhZmRtSlJHLXJpUW52ZnR2Q0gybHByR3lNcTZPX1VCTEdJWGNR?oc=5",
+   "t": "2027-01-01T11:34:27+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump Escalates Trade Offensive With New Metals and Auto Tariffs",
+   "src": "La Voce di New York",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLTV0TlpXQUQ3cWFXcFppakhCNjlDWWU4NzNrTXVsRVVVbHlqMGROR09QZXFEVWU1Q0s0VzdhRnJkLTB5bnh0ZEg1bklRXzVxd2s4aVprZU1OaUdBYnFLX0hiZkVGWWVkMmRrUkFpeURQTG13dWpna2ZtNTlzTmk5U0hBVWk5OE1Sd3BNODlJeDRMVzBYZnR1UUJQZFhvekZpem5TUUZQTnp3bnBmYjFtRmM5eksxOXc?oc=5",
+   "t": "2027-01-01T11:10:45+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Treasury yields notch two-month high in New Year\u2019s Eve sell-off",
+   "src": "Scotsman Guide",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWlxVGlWSVVDQXhXbjVpazlUeEcxa0hSMENMNnJjZW9ybUVwUzZEdHNqYVdrcU1wdGNTVzN6Y1oyQXdzZVNxQ1l3ek13bUdrNnA1R05WTUZibEVGQWo5c1RvcGgyaFpDaHZNckZOTXV6QjNBcjdRSERUVG9Ham1IVGotV2lNa1ZoNDc4OXhuSzNZekpkUENiNW5NRkFnX1k?oc=5",
+   "t": "2027-01-01T11:00:20+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "US raises Canada auto tariffs to 35% as China extends trade relief",
+   "src": "https://internationalfinance.com/",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLW1JdzNibXlIYW1ZMFJLR0JYRGV6X3c0UW1CWVhOM1FHNFY4RDVQOVQwZXBLOUg1SDlJdV9EcVVIa2hBQU5rVnQxRXh4a2tYSkFBRlY4TjNfQUxITnhTRF9rQTlnRml5UzhUTHJkTWlwUlB1SlVjZmNpakpnd3FSdDNOM25kTXAwd0xQWHhjUE96ZENnRXVOWU9UVUkwTmEwd3NnRE1UREdPNkc1?oc=5",
+   "t": "2027-01-01T10:55:38+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Stocks slump, dollar jumps as inflation boosts US rate hike bets",
+   "src": "AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5UG5aVlJLMmEtNGRNSXFKSVh2R29ZQkxtUGpnM2hhczFFdklNdmRKTVl4SzRHb0lPaDhYMUF2ZXRadGYxYk9aZ0xpbw?oc=5",
+   "t": "2027-01-01T10:32:17+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Donald Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+   "src": "Sky News",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkIxQVc2c2ZGb1pUdTZiQkpTa2FhSmRMYUg0SldwN2xPMmZvbjlJY2hOS2RtS1Q4YUpIUDd2Um13eVF1Z3pTVUJrcTVuNkxCalhxaDg0NHJCTUU1UHkzQnVUci1TRzVrYmZ3Z1AtZExTOHB5UWRFZWlNXzc3dklZNlRNZzM5c0t3VmdXcUNCTTYxSmdRMFB6ZkUwcmpiTjhCbEFzeW55QkNOdkFYR2pKVzNWN1dUZ096dnlV?oc=5",
+   "t": "2027-01-01T10:29:49+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Treasury Yields Snapshot: December 31, 2026",
+   "src": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZlBoby1sNk5QRHVpdERwXy1SWDJIVGVnUERsOXc4X3pSbHJsN3NCYVZjbEl5R2V1ZTR2Q3RhbXZoa0dtMVo0ZDhYT0hJdUNUMm1IaS16NE9RMFdIdm0yZHlDSnFrdmV6UVpHTC1vTk56aFVlU3VpNGtnc3FiVzZqYVl0anlHYU1aZEE?oc=5",
+   "t": "2027-01-01T10:26:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Doug Ford Demands Canada \u2018Fight Back\u2019 Against Trump\u2019s Car Tariffs",
+   "src": "Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOE11dkM4T1JXVFhjczB1bjdYczBYdkFXWVJuZHA5NDFZZ0syYWVDclZlLXV4NEpoTzVOQWwyQ3MyTVJIaGp6RVdXMFB2M2oxeGRMa0czTVlSM1NYSm9Ta1dwWkNPeWJUUUNKbTVUd3U4S2tZaFdnRTlmOFFvNkNJa0NjT0t2UQ?oc=5",
+   "t": "2027-01-01T10:24:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Escalating 'Foolish Trade War,' Trump Jacks Up Tariffs on Canadian Cars, Auto Parts to 35%",
+   "src": "Common Dreams",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oTkNLUGZaVGU0dmpwb3RoRkVSVWpaZk9vM1FYdUpOME5LaEdLbWNQNGRfMDV5VEE2c3JxSHQyTnJFVUtQWTNOR216dVlpOHU1QUFvQ0dOOWtzS2hCUWEzOWdmeXJyUGd0Zm9n?oc=5",
+   "t": "2027-01-01T10:18:07+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "If Brent crude avg $90/barrel in FY27, India's current account deficit may widen to 1.3% of GDP: Report",
+   "src": "ET EnergyWorld",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxONVFMVVhvNXV1VXFvcTRjcjlQNEJBbmxhajJTaHotSmxiRHhYMGRWMmI5RGxrRDZzTFFKWWZVLW5rVm5YMEVOVE5DV0hlczJQQjZmTW1LX3NzSlJEa3JfSS1TdVN4VXRJd3BtczlXbWtvbFlXVC1hdVFEYy1XQzlLNER1Mjc0bEZEcXdqZjNOWjZKLU9HblBwSGRlSlNadFVxd2E4czNfaHYzS2VTUVd6V0FOWk42VHdjQ3p3RHg5MVNKV2I4R241ZGxCWXE2UmNnZTZhLWl6TVRTeFpJOHBlbTg1eXFNNUxKX0FjVTVHRDNvN0FELTdlVFZ2Rk0yQk9kelNqdkhDWGZ1YUs4NW1mWmt2R2k4MC1rc284MTVOVFhWU1l3bXlSRFJya2VIVlFqLUxUQmJQYTRzdlHSAYMCQVVfeXFMTy01TENCaTJ5V0lzS0JEMGQxUzhrLTNnelY4R2k1aDdLc19RQVpFTGdZc3dVWE5vMXFTNDVWWGZCWndzQUVJcFhrdEw0MlRRbUZQc0hSQ1M0SHZDOXRLamtCbmtVN0xsdGJsSUVpaFh0eE44MTlUSjN1b2ZCemJaclJtNnQySVNFX1dhNHpqbWk1dzNNc21mcUpDTVZTSk1yVVVFYVNva2V1anphLV9YYjlIZ3YyTVVTd0VnNml6d2d2UURqLUVfelljOV90T3NWSV9QTG1BVEg2NTlhVFpabDdHa2ItLTRYZnlHeVlsZGhQRDFCUkNRM1JiT2ptUENTWDRmUQ?oc=5",
+   "t": "2027-01-01T10:16:45+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "US raises tariff on Canadian autos, intensifying trade war",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+   "t": "2027-01-01T10:10:54+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "US Job Growth Expected to Rebound as Wage Cooling Reinforces Fed\u2019s Inflation Fight",
+   "src": "Vocal",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVBaQzlqVnpGMk1YNlduU1RtOVFJNTlXcXJjQl8yYll5aUJQRHUyd3pnQUIzc1ZUbHRkMDNVN0xWQndTNGNnUDFCUzJHWU9uNFlUWkVvUzhOaEp6RzAtVVVkUlpSZVo1cWFES0VLODJ5SVowS01IT1NScEtqSjVjSF91YlNSZ3hzZUEtOTdoTkM1U2RUdGdhU0gtTkJ1QUM2TTJtTjE2MzljVWFvdmc?oc=5",
+   "t": "2027-01-01T10:09:32+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "US raises tariffs on Canadian vehicles, auto parts",
+   "src": "DW.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNTRvTDdMX0VMb25NOW9hdmpLNkwtVWN4Q2xjcG9QTVNyQnFNRFE4TzVPTzJobmRXLWRJYktsMFp4QnBCWEJDN1JGZ0g5aFN5QU9TWWJDdGc1SXlDZ2V2LUl5U0cyRC1GUENZbWxrcGx2LWNPOXdJcl9CUDhPcU1BbkoweEdHX082NWfSAYoBQVVfeXFMUDlOaWxPYmJHS3ZwSWpvWDVzVHBUVXltTHVQcHkxRVBuRHJjdWpta0lOREh0ZlhndTBQYnpZUF9MVUpVQTY2TXRHU0pnSjgzTkNnTGtrbzFRMXNiRTZUZXJEbnZ6S1ZyekNZS0VrXzFqQ1NEaTZ3dnI2d0RqQ1A3d3NzLXZRWjVSbVZB?oc=5",
+   "t": "2027-01-01T09:59:39+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Pakistan CPI clocks in at 10% in December 2026",
+   "src": "Investify",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZjdBT0hRbWRfQ2pJVzdvaFEyYTE4MzE0c2pOR0RKVHg1a3F4N0VOMjdsRmhfSDlXbENkdkxwdXFPOWlzQ0xpcFZzclJQZzlzaTdvM2ZxR18xQThIbXIxalFFQVJGVjF1Uk83Z3BqZU1tUG9sX2dIRUhsWG9vNXo0RENQQ0lRd0NqMzNrVFk1SjNWUQ?oc=5",
+   "t": "2027-01-01T09:25:59+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Beef Industry Welcomes U.S./China Trade Truce",
+   "src": "Southern Farm Network",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeFdscHV1Y2F0TDduRFdDOW5iX3BValNEaERIVm5nVHhZd1M0OEFWYVEwMUFqRVFiTXQzY1Y1ZkMxT2lZZkgwUG9qUmxTYWF3RDBCMDFUQWo3azlhU081RDE1X0ItOTZYTHB2NGdSdUZyY05xa05QSGpjSTBiLWxYN3RCbFN3VEZm?oc=5",
+   "t": "2027-01-01T08:22:20+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates",
+   "src": "Motor1.com",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwV054WHZETjBLcFJfLW90YkotdG5WSVlpRFdRVDBoLThtejBsVUhRaGkwQ3kxUUJVaUVQVHYxc2FueTZEVHNDMnFVQkR0eGU1bkRsN2dELVhLVWJCazhLam0tMzVnLXRIY1FMOA?oc=5",
+   "t": "2027-01-01T07:25:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "National Bureau of Statistics (NBS): what it publishes and how to read its data",
+   "src": "Head Topics",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN3lhaHRFbHJTM2VhaXg1QzVzbGFWbnlOUWc1aTFSYmVIV2dDVEFWWUVMTTVCdU1YZUQ2WlpNUW03Tm5IZ01sS0RGc3ROZkFEa1BxUUgzSnp0Y3p6b1JPLTdrWUM4MmdYaVRJcm03OUVmYTdqSmxiSEMzNU9vcFlKY19xUjBaTV9CZVlsRGU2VDBjRDQ5dkNhdk9uVUJwWGVwT3lMRA?oc=5",
+   "t": "2027-01-01T07:22:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Digital-Asset Market Faces Four Key January Events, Including U.S. CPI and GENIUS Act",
+   "src": "bloomingbit",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80NjViQTljeE9yVm12blpCcC1wRFA2ZjdCZTE1ZnFlajJGd0l3OUp2d2lFRDFlY3lPWi1JMHZxUmYxeFlDRzNXRS00ZXdUNEotQUhHaA?oc=5",
+   "t": "2027-01-01T06:53:26+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms \u2014 RIVN, ADBE, NOW, AVGO Stocks In Focus",
+   "src": "Stocktwits",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX1RqdWxjdnBkZTdwcXZLTDNhS2pPSnh6b1EzOWpKM242NzBuWHZVVHo0Tm4tTDNnMGl0blFUanlwRG5pbGtwWGk4S0RDdnMxWGV1bU1QcndEdXlGZF9fWl9OWDhPcHVleGtENGpINVJRQzlHMm80SG1ESE0xV1hia3RGOUFIVllvUUpvMjNpSlhOQW5pZC1Ycmtwb0JnS1ZCYWlqbmlpV1psUXpGRGR4Ti15YmVhMnM4TEdVQjBBYnNtOU9vSkVxUExVM3VJM3Nj?oc=5",
+   "t": "2027-01-01T06:10:59+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "US stock markets prediction: Will Dow Jones, S&P 500, Nasdaq face more selling in 2027? Forecast by experts on New Year",
+   "src": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHNTWTFEWktZaS1XNWsxY1I0bU81U2tyT251TkN6UHhoLXBUeWJNd203RWZpcS1XQTJjYmx3RFBDVFl2cUdXa280MkNrU3FXdENHMXJfUjBfVlEtODE2YnVKU3o2SFFmSm0tQWE0MkZOYTJpZ1AyLTZYc0xnSU5hZm5Qclh5OUtLVmNITnZCcnlUdVA1a0t4ZlEtYUZSOHhEU3RuaV81Tk1MTlFobHFRdTYyeVRBSF9sSlViVzBRUdIBxAFBVV95cUxQdFljZUNXaUJVRlRhZkdQQkxGWEdrREZzdWRadVdlZDhza29KYXRuMHVUbGxkTlFPMGU0NEJPUEFCYmQ1cVplenJaMHR1MENsVHliSVQtYTExZ1I3czktNUZTaW1qcWxFQi1zbWpQblVtN3FhTk9jWHRDYUdtSnNLS04xOTJCXzdwcXBkTHJjR2VncmJDNUs5SG14Q2NxT0Q5bnExNE84aE55QS1sa1JyNFdkTjlSQVVYYzRKOXR4NHl0R3Nt?oc=5",
+   "t": "2027-01-01T05:42:48+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "UK CPI vs CPIH: Which Inflation Measure Does the Bank of England Target?",
+   "src": "JournalArta",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TTGs1OE1hcGtELVpETEdzMl9YdEd2LWo5dnNDS1FXRzhsU24tQXdselZxalR1UkJXY3lfRE93RjNHM0pJTTE3Z0lPVHVFTGhEN1MtUkpENnhxRGRHYWoydGp2QzJtZHRIelFyQURVejdUYVhZc2RJbUx3?oc=5",
+   "t": "2027-01-01T05:33:36+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Nasdaq, Dow Jones, S&P 500 Fall for Fourth Session as Wall Street Ends 2026 Lower; 3 Factors Behind the Sell-Off",
+   "src": "Kotak Neo",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMFlGTjdjV0t2TDFQc3hfc3J3Z1pZbHV5NFhaWXo0eEVQb1dKYWk0eWMzTl8yNE5acjVfX0R4d213aHNaQ29TNXNTbDJwaGVmNU5OMTZrMGNvNlJZZVd3SDdqYlZheUpLRFpwTWNGS1h2d1kyVFItcDRPd19XbUx4ZVVuaFRad0RpZmg3MTA2MDUwTE1lYWJtTzFacS1lcFRGNGx6SzFBcFByZFBGN1JRYU9kemVUTDVEdldHMkRoNFRJcjRTeVY0aEFUMDIwZVUyYTlSdWJSNVIxd0d0VlhoQ1Yybmh1ZHZwSHc?oc=5",
+   "t": "2027-01-01T05:17:04+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
+   "src": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1VGOUhuVVRZblhiLTJIRGx6ckRyRjZtTmxlQkhZSEtIck9hZUlEbzh2N0pBMFpZdmFtT2x1Wl9xd0FKalc1dUlFOU9PTlBLeDJGbkl1dTBDWEN1ZzVuTndTRi1saHdhYlFZTF9yOTBrM3dVUWlfQzd6YjFtamRGZGdOdTZ1bFJybkFfLWlfdzF2clQ0X0dTM2NjZ3BUWmxnaEJxS0tZbnM?oc=5",
+   "t": "2027-01-01T05:04:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "If Brent crude avg USD 90/barrel in FY27, India's current account deficit may widen to 1.3% of GDP: Report",
+   "src": "www.irishsun.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVk54bjNoODFiQktiRXBZZ2gzdVNJcDNqQmxKOHV1a0ZKemRBbldTc1R4TVY4SUt4RmVPdWlaZFRJQUlPUHF5ZENDRDViS041OTFnYkxPOTZFQzUyajNlUzRjZEQyaDJQem96bko5TmhMRXM2ZGxZNDJpd0t4OThZQ25UdFZpTW1CVkdDSmVmME9xZjhRZHhDVy1LSktMVlFxMEdlS0pkUTRWbWNEaWZsUmxTTnJ4X0ljVlprYU50QUhiUDZ6Q1I0dFVxTVZaTWJlWWFZUXJB?oc=5",
+   "t": "2027-01-01T05:03:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "src": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
+   "t": "2027-01-01T04:10:27+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "T\u00fcrkiye cuts tariffs on Ukrainian goods under trade pact",
+   "src": "H\u00fcrriyet Daily News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOUJXdTNvdENkX0FyR2hGc19FTHE5a18zTDUxcXloZWFxd0V0UmRla0Q3bUU5S0JvSGN0R3RyUldwQmNKcVJSZFl2N21CaTJ6Y1B3ZTBnN3BvUFduTWZWMmRub085SHhYdldxcUVZRm5MTHllU0k0Zkozb0Q1RlppNzhjaW9LNUk5ejJ3VlhTM05TbnlmeUJNckFaTGxGZw?oc=5",
+   "t": "2027-01-01T03:40:04+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump to raise tariffs on Canadian cars and auto parts to 35 percent",
+   "src": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSk5BVlc0TG5LUmQ2aGM0elNIYzdURG5CbjBXTnVfWVA5THBYMDV1SlNaQS1CWmhNT29sNzBCb1FpWm1YQk5xNDN3cnpyVi15ZHVqdzVDMFNjZ3NNVFY0TlB6SENjNGpFLS01QUs3Wk5pSkNjVmdObXJOdnVpTkt0b1lKWUFEQjhWWmhuandjZlhwTEVPQk9RQ1FLblFBZ3AwSkI5cHIyYXhoekk?oc=5",
+   "t": "2027-01-01T03:19:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war",
+   "src": "WXLV",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTG9wYUxtMUVxcnIycWRsT3VfWjJqRkUtV1loQUNXanhZa0NGVkcyZ05QV1lOUWp6NjQwd05KeWczZ1RnS010WWZiS01YbWFIYUZOTUd1WFl5b0p6TXAwS3ZEeHhrVTN4cDJ6S2Z1eGVGVXo0bjZtN1pMOXhpR0Y5b0oxRjFBUVFrQzZVRy14YklhbS1STEdjekpJUE8zRG4tZ1cybXBhOTRaS0E?oc=5",
+   "t": "2027-01-01T02:52:13+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump announces new 35% Canadian auto tariffs, sets no timeline",
+   "src": "The Detroit News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWndEX2hiOTJNMVZxbWpQdkRrNl9EYVRJTWFfNkUxRjlDZVZVa2tRMTM3NE1qTjlzcWZmckJOU3J6RUFVbTB1WUNFdG9kZUFJcmxjci1yR0Q2dlVZdlZpQUZFQXVLUlV4V3phWkZXbEdTSW9jUHkwWVhsRHI4VF84U0JHOGdEdDJUUDN5dGVCdFhTck5CWTcyREVqYkpLand0RXQxbDRiaE5WMm8?oc=5",
+   "t": "2027-01-01T02:50:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "src": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1JQc3pBQjZ4cjVXazd4ZFJfUktsMUhyMHZDMDlwVzdBUXZjdjJpT29OQVZLTnlWZ2pKT1pDQW5UX2N2YVdjZDhqdnBpZVVNRC1HeWZEcEZjSE13U0lJSmdRUzhxRmktXy04Zmx0M3hFa2VFM19hWGhEWHQ2cTZJd2ctRkxwNjB1Y1VlQ19MZkNHRHg4Y3c?oc=5",
+   "t": "2027-01-01T02:49:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+   "src": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+   "t": "2027-01-01T02:39:54+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
+   "src": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHF6Z1F3Q2ZhUk1NMHZHa2NPLWZ6RjRSSVdEd3FESmFHZlZOQlg0bTBiTThiYkZ0NTNhOXBROTM4V3ZKc3JhUDFIcnJMVGlZa3p0U0VudjBjWWhUdkxvWXVLLUtXQndRSDlnWjNXWDUyQk9IY0NmaFZmV2dJWGdoOVNPZnJaV2dsRlYwNTB4clc1cGtKbUwwY2dzTnZwcmo3M3FFTVR3?oc=5",
+   "t": "2027-01-01T02:36:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike",
+   "src": "Detroit Free Press",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV2lRVVBQbHlVSVdPa3p1VGI3T0tDeUs1V1A5UmZJVWhaWU1qck5rQnlkQnh6S2lxUUdqSTUtS0d2ZFN2NG5mTnJTbGI5WjZNak5Cc21jTzA3YTdFUUdsVGhMZU4tX25MNEJSR3lieHIxT091cFI0VnR1dThBSm0wSXAtblpORWZpdUFRNGRNb3hPUldwdVFiRGx6eVlvakFlUjRpSTVsM1Z0ZTlUcGlVY0VPRm45Tmt0Ni1FaUYzWDZ0YmJG?oc=5",
+   "t": "2027-01-01T02:12:00+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump Rings In 2027 by Escalating US-Canada Trade War. Why Could 35% Auto Tariffs Hurt American Carmakers?",
+   "src": "Open Magazine",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcHY2OUdGbThSTXMxTzJueXIwejVDanNYOFNxUFpFcTZiQUdfLW4zOXZXQVBfMTF1YW5Udm1ZcnJrckl6RmNOQ2JkSDlCNEh4M0NUM3VrN1ZMODlKbWZ3QlczYXAxZF9wMTI3dkpmMXF4ZHpKem45aDhmTXA0T3ZBMFdHTnpXd3dTZlFIQ3pvUVJMSFpMaEtvSTRXRVp0czlXRXBhVU9iRFV6di0yempoNHB6MGZxNFVQQ0hleUFvaVRHNFFWSHV1eGFrdGxKV2JhM1VTeEZfcw?oc=5",
+   "t": "2027-01-01T02:02:48+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
+   "src": "Forex.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTFBM2FOUFZOcXZDckczNlJ1dFh3Y3RqcXdwNXU4VldMN29ZSkNQWHdBQTRXR29mNDI1anRJbFdRV2NUMjc1RTQwbkRxbE5RbVhKQXg4MjFNSy0wOGhPRzNfSUlLekFZTXpPNGNIQ1JLVjVoODY5ZGRzOTIyUDdGdVpmM3RGMjVQMzMzTjFMSTl6eVI1YWN6SU9fZ2wySUVRM1ZiNkpB?oc=5",
+   "t": "2027-01-01T01:55:52+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump announces 15 percent tariff on copper imports to US",
+   "src": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVRyN2RaMUJWdzFrMEgxTGU5UHZSLTVFV29fNU1vZGRjTUVCUVFNeHZFc2FaTV9FRnFSTFZDcFhxQzJDNTNXYURUNFVDdllQeEV2LUdVTllzYW1PYUhQcVQyN2xyd3B1VnlPbVJSWlhQbm4yQ1pWYlRGYkNRZVdIUHNlOXk0VDBJV1FDOXpGT1JRTkc2X0RNekxobW8tRzNRWXfSAacBQVVfeXFMUEt4UUVaNldXMlJHalN2elRyR29ERkRvM3NaMTNSWEhGVnVkdjdmRVBMRVdkMDNhVVdBZjRTWFdLcXB6bnlTc2I4ckdNVmYyb3R3U0NNUGpuTld1bXAxdlJmZkpKcjBMMWNNd0R4ZFlGUl9EbWFRSXFhZ0t1cmhrWk5UdTd6RmZLVG1XcGYwWS1kVmRkWWdlWWpoTmpONVF2NEZvRkRCT0k?oc=5",
+   "t": "2027-01-01T01:52:54+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+   "src": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblpSWVZndXQ5cmNnN1o3bTBmdFk0UFE4NFdyUDVTU25Wa285eDdWRS1XQ3BxRVRvTVFqalEzRHVQS0JWWUdXMk1nOWZ3RHdCaWdPNmdJR3BRSlgwWGxMSmFQb0UzLXA1d0ZGUEoyVU83VUpXUktMU1IyMk9BMW52eU1aTTI4aGdFMU9mNU1aMUhiWGlWLUZMSXpMbVrSAaIBQVVfeXFMTkdLU3lENFZlNGlrUDBYVFhCbThQTVdVa3VlaW9aY2FIMVR3eTh2ZXdWZ0ZVQzVsXzlEcW9BTXp5dmk5R0N2Zlp2OUp3NGRrNmhNbU5NTkVYd25QRWhMNVNtcTFSNWpESmZ0Wm5oQzVNVDkzRnJkQ1VWN1dWSjRGVjl3TDZIN1NvSC1DZEhFa0tsTFFwODhma2trd2NTUnQ4REdn?oc=5",
+   "t": "2027-01-01T01:34:10+00:00"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
+   "src": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
+   "t": "2027-01-01T01:28:07+00:00"
+  },
+  {
+   "d": "2027-01-01",
    "title": "South Korea exports post best year in more than half a century on AI boom",
    "src": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5",
@@ -63,17 +504,10 @@ window.MW_DATA = {
   },
   {
    "d": "2027-01-01",
-   "title": "Trump to raise tariffs on Canadian cars and auto parts to 35 percent",
-   "src": "The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSk5BVlc0TG5LUmQ2aGM0elNIYzdURG5CbjBXTnVfWVA5THBYMDV1SlNaQS1CWmhNT29sNzBCb1FpWm1YQk5xNDN3cnpyVi15ZHVqdzVDMFNjZ3NNVFY0TlB6SENjNGpFLS01QUs3Wk5pSkNjVmdObXJOdnVpTkt0b1lKWUFEQjhWWmhuandjZlhwTEVPQk9RQ1FLblFBZ3AwSkI5cHIyYXhoekk?oc=5",
-   "t": "2027-01-01T00:59:33+00:00"
-  },
-  {
-   "d": "2027-01-01",
-   "title": "US stock market ends 2026 with fourth straight loss as tech shares slide, oil prices jump",
-   "src": "The Financial Express",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcS1USmJKbVlabmJXSl9QSERUeUlySmZKUElpb0pnYmI2V29LTHdCV0lScTk3aWV2V1BDem1tbEpkTFhnbElmZ3c1ODlEM05nSjlEaVBzQmVjVXJNZzdzYm8wT3JyZ1plMlhRdGhFY3k5dVRnY3lNY2t5aEFWZUZMQm1CR1h2Mlkwb0drRTRya0gzZ0lrWmpXNXVwWHkxQXJLdkhjWlowS3lIemdrdFhXVXhuS3hqa0NXM0M4cnN1di1LVVpNbl9xSmJCY1JTUlFLVkE3UktvcW5Kd1hIVmh4SGptTHV0aTMzOWlsdWlsV2M3Y1RhVFHSAfwBQVVfeXFMUE5WZmdXN3oxQ3BlaUpuT0otRWU5d1psNklZQWQ2X19SOGNWSU1hOVFkdUd0WFZjak9nVXNsVm44OXBCYjlQS0lTdFg2cVdoRXhEYW53VElCa29DOGtJSTRJTFA5SzlxTVBuUnZSNXdKaVZSNlpoam1MM05LVlRJazJEOTJUMlpHV2ZpWGF6Sll3c2JaWE5WQ0s5d1hyeFVHNnVldHZ0cldzWXpCSnZaNEF5amlVaW5wVG9BOHlyVHBMdmlhazBkQVQ2d25CQ2dfMkNEeEZ5VzVSMHMyaTl0NHZ1NFFBZWtHWERzbHF6WXRBTVdPLVp6TUkyQXk5?oc=5",
-   "t": "2027-01-01T00:48:40+00:00"
+   "title": "US stocks stumble to end 2026, down for fourth straight day",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+   "t": "2027-01-01T00:46:57+00:00"
   },
   {
    "d": "2027-01-01",
@@ -84,17 +518,17 @@ window.MW_DATA = {
   },
   {
    "d": "2027-01-01",
-   "title": "US raises tariff on Canadian autos, intensifying trade war",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-   "t": "2027-01-01T00:31:24+00:00"
+   "title": "Statement by Prime Minister Carney on proposed U.S. auto tariffs",
+   "src": "Prime Minister of Canada",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUEgtLUNvU21qMloyamY5eTcyeHhBekVuaHlDUXJrU2pqaVU5azU4YURhSWZNLVFTYURydWxhaFZhaUZ1cktHY2FsWHY5alBOZWVKSU1PNjVZUDhCcWx6WUNtdWgwSlRMSi1uNV85VHdIUTROdFhJYlVPRWt5X3dnRzNRd2RETzVyclRHQnM2ZHBDMUVTTmlZYjNjQktfcXA4QVhrWXNzN2ktMVU?oc=5",
+   "t": "2027-01-01T00:31:36+00:00"
   },
   {
    "d": "2027-01-01",
-   "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-   "src": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZDJSZWRCTkY3alR2SFRiejB5TlhqOTJwVGlMcnZQSHdnQ01kUG1XYWt1X2F3Ykdnbk50TDU5d1JRQ0xWV3padjJVSDNjSFdUX3ItTV9mamRoQWJMSURDeTViM3RtQ1Frck5Ec1owUDVET0pfdG8zcDg1QWgxVnZMaQ?oc=5",
-   "t": "2027-01-01T00:21:33+00:00"
+   "title": "Gold Price Falls 34% From Record High; Investors Who Bought Annually Since 1980 Recouped Principal in Year 26",
+   "src": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xTmk3elFfZ1FKV1Q5RV9CVUIwdnF2bUZWakJSd0hTXzBsdGs0bC1Nel9kbmtMb0NzUV9xUVVNbTJwMUNGYjdlSDhnMFc3eFByQUtQamVxYUxzN3lfY3lHczNTSjNYV3hEMjE5OG9PZG1LQU9aZkE?oc=5",
+   "t": "2027-01-01T00:25:00+00:00"
   },
   {
    "d": "2027-01-01",
@@ -105,66 +539,31 @@ window.MW_DATA = {
   },
   {
    "d": "2027-01-01",
-   "title": "Trump Raises Canada Auto Tariffs to 35%, Cites South Korea",
-   "src": "\uc870\uc120\uc77c\ubcf4",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHRUODhZckthUmtjQXlxZkYwZGhpSl80MzJXemNhN1dGMnpsZzcxU0lsc2xJbmNCelBwWEhaaWRMd0J0eE1WalhZNFNWQS1qU042MmNhdThDVHRUTzhBMXAxc1NSTTlCRzBKNXBfcl9PNGdLYW9TWjRrYmU4TkduMXBmYnI?oc=5",
-   "t": "2027-01-01T00:13:42+00:00"
-  },
-  {
-   "d": "2027-01-01",
-   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-   "src": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
-   "t": "2027-01-01T00:08:35+00:00"
-  },
-  {
-   "d": "2027-01-01",
    "title": "US raises tariffs on Canadian vehicles, car parts to 35%",
    "src": "TRT World",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mRnJHOXVQdGJhOERldVVENGthT1hmTzNnbTdlaTBYY2h0Tmt2ai0zUGJnYkxqTktPbHFpdHpwYnFnbWc3X3ZkbUwzR3hxam4zN0ZGVk5qVFc?oc=5",
    "t": "2027-01-01T00:05:59+00:00"
   },
   {
-   "d": "2026-12-31",
-   "title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
-   "src": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
-   "t": "2026-12-31T23:58:07+00:00"
+   "d": "2027-01-01",
+   "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
+   "src": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYmEzUnNlOFpxODQxdEpuX28tUGM4VS1vaTJHQnllUUZVdVV1cmRRVHlrcnVXQ0J4TXlGNDZsWVFqUEk2MmhIekl2YmdJNE9QNVpHTTRqN3hZeEQ1Zko2M0NDeWlWa2QwR2dMSnowZnlBN0RGT3ZGdGZ4dkZHU1h5SEd1SXlseGRSeWRzSVlfaDRVRFRiLVliMURlRkxWRHdkVTRnRHdSN2JJOEVhNXBhSGFpNkJDY0wtTHlZcTNhM05iRGtQWkdMVVM5QTFrLUE?oc=5",
+   "t": "2027-01-01T00:03:32+00:00"
   },
   {
    "d": "2026-12-31",
-   "title": "Trump administration announces 15% tariff on copper in 2027",
-   "src": "www.marketplace.org",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY3hUUUlDVVdkSXBUWTJnbHRkM2FTVURlTEVfZFpsX2czV25Ea1N5eUVKSEkyai1DQzl3a0V4UXE2a3dpR3FsUnBqTEUzcDJYME9OM0lWY0FkOTBUVDBZUkF0TlJnNWItZl9kZ2I0cjhpYmljeEZIUzlTcVd2bHVucHMtdzd6N0p6eVVZdHo2TWw4VDg5cExVMi1UTQ?oc=5",
-   "t": "2026-12-31T23:55:02+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Democrats call Trump's new 35% Canadian auto tariffs 'reckless'",
-   "src": "The Detroit News",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWndEX2hiOTJNMVZxbWpQdkRrNl9EYVRJTWFfNkUxRjlDZVZVa2tRMTM3NE1qTjlzcWZmckJOU3J6RUFVbTB1WUNFdG9kZUFJcmxjci1yR0Q2dlVZdlZpQUZFQXVLUlV4V3phWkZXbEdTSW9jUHkwWVhsRHI4VF84U0JHOGdEdDJUUDN5dGVCdFhTck5CWTcyREVqYkpLand0RXQxbDRiaE5WMm8?oc=5",
-   "t": "2026-12-31T23:52:00+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Trump signs order to hit Canada with 35% tariff on vehicles, core auto parts",
+   "title": "Trump signs order to raise tariff on Canadian vehicles, core auto parts to 35%",
    "src": "Automotive News",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORHEzeVNOcFFTWWExMWxQZ0h6ZDZRUkprM2lPZzFhVWl0cHN1eURUOE1fdk9BN3V3OUx5R3dxeTRZeHl1dWgxenhsN0laOWdIM3ZaMjZlbXFaSEZoMVlQX1A1RmlPUE9GN1BBWjZkVFUzMkFHSXVTV0lVM2MxYWkxZnl5RzZZeVpmc1E0N1k5bUg?oc=5",
    "t": "2026-12-31T23:49:00+00:00"
   },
   {
    "d": "2026-12-31",
-   "title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
-   "src": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHF6Z1F3Q2ZhUk1NMHZHa2NPLWZ6RjRSSVdEd3FESmFHZlZOQlg0bTBiTThiYkZ0NTNhOXBROTM4V3ZKc3JhUDFIcnJMVGlZa3p0U0VudjBjWWhUdkxvWXVLLUtXQndRSDlnWjNXWDUyQk9IY0NmaFZmV2dJWGdoOVNPZnJaV2dsRlYwNTB4clc1cGtKbUwwY2dzTnZwcmo3M3FFTVR3?oc=5",
-   "t": "2026-12-31T23:39:24+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Long-Term Treasury Yields Spike, 20-Year Treasury Yield to 5.62%, 10-Year to 5.21%. Makes for a Peculiar Setup for 2027",
-   "src": "Wolf Street",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDktUTBqbnpXZDdaekQ5cHBhanVUUmtoOFdlTERHelhzaTBvS3J6Q0hydWl3ckZhQWpGbEdTc3loZ3ZNS1prVndEUWhXLTJSSXFXcnVDdDhKb1NfS3JBOVpwWHJwb3kwTmRqLVNPSUhGTmRhbkJLMEw5Uk1xREVLZW5WR1FHZUcwV2d1cGRzajdtVG1Hek9Cc2ZQRGJHMmMzSnpoNk5oVk1kMVN5MXhmQVZZSUdxd3hicXFoenNIQzd2U09TY0ZJdDFNMTEyMXRuX3N6NQ?oc=5",
-   "t": "2026-12-31T23:32:35+00:00"
+   "title": "Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back",
+   "src": "Fox Business",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQmZXWVFtbFhXREpmbG5hUlRhMjVRc2FFTnY1d3JkZjlDYTlLOHVCZnh1RmRYTlFfZHFCN0NHTXU5WWFGcWZwcHBWQzJXQ2VhVi1VaTdvbXlNQzVGS1RlWGJfeHJ5UkFQWmxuZkZUOE94OTRCQTJza083ZGQ0MDNrLURHeWRycmhyV1p4VnVyeC04cXlTS0VzRjljRVZDeWQwYjh0QkpVVWxReTVDMkMw0gG0AUFVX3lxTE1maHFZT0RfQlF6N2Z6ek9ZTjc5RXdRcmNHeHYwWWpYX2pSb2l0NFJURUhIcmxxQVdlSHpVYWZFY1NZUzFDTnpPSVp5ZjItaDZQUzY3NGtGWnhGTVdva1l4dFNEM2tuR3dyVDF6bW5kcklmck1zWldjUHhxVzN2YUF5Vm1OSjVWa01Sc2hfX1R0RnllWDVoblRRWXktTHdobWZoZ1dCd19zZDMzVW05MnptOEVMZA?oc=5",
+   "t": "2026-12-31T23:35:00+00:00"
   },
   {
    "d": "2026-12-31",
@@ -175,20 +574,6 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-31",
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "src": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1JQc3pBQjZ4cjVXazd4ZFJfUktsMUhyMHZDMDlwVzdBUXZjdjJpT29OQVZLTnlWZ2pKT1pDQW5UX2N2YVdjZDhqdnBpZVVNRC1HeWZEcEZjSE13U0lJSmdRUzhxRmktXy04Zmx0M3hFa2VFM19hWGhEWHQ2cTZJd2ctRkxwNjB1Y1VlQ19MZkNHRHg4Y3c?oc=5",
-   "t": "2026-12-31T23:29:00+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war",
-   "src": "KRCG",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdmdEQ2NEWjBiVGRDWDlob0JDQ0VEbXRfamxxNDBJMkJUOUVtTVYtNlhEQ1FaZVQwdVdHMS02R1ZNYXo3YUE1UlZHTDlOU050Wlp1MWRxWkV3V29YdUVianRwVjU1RTlyOEpVRTZWcGJTT0xXQ0xnZXBuMmhCaW9wR1JrdDNfcVJ2azlyNHBuZ1BMOUFWSFU1dDY3S3FxNjQ2YzYxNmRVMjBjbWlaNWxES0U0Z3lKYUU?oc=5",
-   "t": "2026-12-31T23:24:51+00:00"
-  },
-  {
-   "d": "2026-12-31",
    "title": "Trump raises tariffs on Canadian autos and parts to 35%, deepening trade rift",
    "src": "CEO Economy",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZU5pa3haRnJJeU85RzhjdU9jdVFCVDVnZDJ0YXFqcWRhbldkdzQ2MFVJMkEtU2NuUWdPMmVDUExQclVPNmhRRlhyb2NwUWZGTjRYX1JOSG5rUV9oclUxbzNYZlFMdnN5UTJWYkJZVVlfYTRrSFpNU19xTEVuTU9wLUhodHhsZkxmbzYwSC1QbmZIS0RMWml5NWY4bUpiamRUUHdn?oc=5",
@@ -196,10 +581,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-31",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "src": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93Zmh1RUdRRkd1czRjTUNyZ0F1OG9YN1IzYkRMSjYxSzAyVURCcFdtdXBhVnpUTG8tNlNlTnl3Z3RVVnVYbnl0eDNTUlVwSlN3MWhObm91dDVJZVpnb3c?oc=5",
-   "t": "2026-12-31T23:17:10+00:00"
+   "title": "Trump plans higher auto tariffs on Canada, escalating trade war",
+   "src": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
+   "t": "2026-12-31T23:23:16+00:00"
   },
   {
    "d": "2026-12-31",
@@ -210,20 +595,6 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-31",
-   "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-   "src": "rocketcitynow.com",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeVhGUzN5TGxIN0xqZnAyNkloSUNwM1plTG1BYW1rUlctMHNaUVplTFpxQXJPME15WWkwcEJYM2t4WW9xdXRSVFZiWW0yOEZfLTZta0IzaGc3SklwRXdWd0xDaWk0VlFYaER1dlZuQ0QzNzluTXNyU0VEenRJd3Ita0tqSE9HMWU1MzIwNU5Wbzl1Q2Z3Y0s4b0ROTGRyM0ZCd1Yzbmg4aFkxNUwwazBlcFZYdTdTNzRPcTFMQVVkRzMzRkV2UnM4ZnYydTdnMEtkMjdwb2QzcGs5VlZ1dGxhUWNvSHNCUQ?oc=5",
-   "t": "2026-12-31T23:12:55+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Trump increases tariffs on cars, auto parts to 35%, omits steel, trucks",
-   "src": "Global News",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5MXF0UkZzeFZYTW1WYmFaWjRpUFVqZzJhWllDX2VSdTU3SVd1OUVQM01JWXI1QzhXSW5IMzU1dWVJSW9XdmFJdy1LbDV0ZGtBLWZLTDAyX1lSQTlYcmRnLVJIQjNRQnFIeFZNMw?oc=5",
-   "t": "2026-12-31T23:09:48+00:00"
-  },
-  {
-   "d": "2026-12-31",
    "title": "Gold Faces Two More Fed Hikes: Can Low-Cost Miners Absorb More?",
    "src": "Crux Investor",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSmdUVFF0dFlvY1lMdFRibGdYUmVFSlEtOXg2N2Zwd0JJUXpCTi1QaF8tVjlmSC1vX3dnRjY4Q3lyU3EyMUlxSnZKRGk3eXh3UzBScUhqTDhOU0M2QnpkdkRfVnJyNktkMURrSXE3Y0JqSENzX2pTUUVEeUNQMlJRWklsd0Z3RU5ITTVTdVRNYjhzcXYwZjBRMmxLaE0?oc=5",
@@ -231,17 +602,17 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-31",
-   "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
-   "src": "NBC News",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5",
-   "t": "2026-12-31T23:07:19+00:00"
+   "title": "Trump raises tariffs on Canadian autos from 25% to 35%",
+   "src": "WVIR",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc3hUUnY2SVpMT3RWWGh3NEhSaXRaNmV0VVNBSGpnMnRhMzVyOW5BcWlpcFEwcmFyR0JoV0I5NGxyYUFOTV9hTmxNVlV2UlA0THdaNGVUOUEyUjVEYjFzUXJXVTgteEw5MEc1VXNOVFowYjdZTlpTbVo2Vzl2UmJvdnRn0gGWAUFVX3lxTE5CWlNGVC1kMHVhVWoyaUhjYnpUQlZWdjU4d3U2ZzBMREhGZnNrbVNBaXVMdFNVT0pVLWdTeHFld2lrVllKcmszY2lGU2V4Y2xhajlLYlktTVgwMlQ1dk9pS21KU0c2bUZzNHBTVkpmMmx5ZktFUVA3emJxcmdrRVlJSEx5MmFzMzd3aW1ELUh1bF9JYkE0Zw?oc=5",
+   "t": "2026-12-31T23:02:00+00:00"
   },
   {
    "d": "2026-12-31",
-   "title": "Trump raises tariffs on Canadian autos from 25% to 35%",
-   "src": "Fox 10 News",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMkF6NTRZTmZ3NllQb2dGMVFkRjhWRWl5RkxTUTRGeXJiaUYwbFl3UXZKQXFuQ1ZrbWJ4UUFFUDk2SXZQeXVqRzNBRkZuVkZtbkF2enVkdTdiQ3U0ZjlKZElDSDBsbzc0a2EwTFB1MUZYWmtjbmVHdFFkbThUOU5yQm1qVdIBlwFBVV95cUxOdnhMazM3T3A0Zy1wZUhzQWtXb2RUeTJGQkhjcUo1R0hNbGZ5UEpFeTZwSnJwUzhPbldWemJWQXAtYTQ0U19rYmtVZHAyRFJVazd4RkFtS2Y4cEh2ZVpEd2NXdkxfXzVOTHBnbFJNZG1UV0xUUHhidkJHWlU0NV9TQzVhOEQzSVNzMkVYMGw3dm5xdm5OTk9B?oc=5",
-   "t": "2026-12-31T23:02:00+00:00"
+   "title": "Utilities Down as Treasury Yields Finish the Year Strong -- Utilities Roundup",
+   "src": "marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcENJTHNDQkN1MlgxbWE4R0ZpNnpUOXdkWm54SGlIeXdWYUxtQ19OX2kyZm40UjJXUU1EWmc3Xy14c21MQnBFTFpFdTJPbmNuM0Y5MW1BYVdHWDNBVmRuSDZMSW5Jc0FzdFJvMUs5NF8zTm1kQjdMWm1XejZHY3JxdEx4bnk5SGFfWnRFbmxKbDRVZ3g4TTFpMjRxdTAwMGJNS0h2SXllVk1vSkpTNHlEVEVxTnJETjhQWXQwY1FIZmJWTlExWmc?oc=5",
+   "t": "2026-12-31T22:54:10+00:00"
   },
   {
    "d": "2026-12-31",
@@ -254,8 +625,15 @@ window.MW_DATA = {
    "d": "2026-12-31",
    "title": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
    "src": "South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd2hPNWZHRV9TNWpmMVZBREFrc19Ndm8wQUN0ZVlOeTJzSkJjUU5MQVJPYllOX3pkSlBhZy1jTkdoVlN6UklMR1FPVy1hOVJIQXNmcGRMdjlGUm9taG5uSUlIUHNuVWtSbXBOUUhPdXpIOFJnR2MyZE12LW9rQTNOZ1FXbFJodjlUaW9wcTZEU3JSTmZpM0VBXy1KWW15cXNxaGlaMVgzNk5SNHBIUWJHWk1sTzBVVXVKVGJqVXhrbm5pNXNrcmROaDV30gHKAUFVX3lxTE5pYkt0bVRDVHpXbUdOZzRxMlM1QWVDU1NmS3J2MjVleXZTOERIaUd4NWFvc0VfWWxpVXdZZDRRdzRYaTVWbEVBR0RZMUoyUzhPNXgyMFJxZGJDZmhwVUJYc0FMeTlfZGZweHE2WGVBNjI2ZVgyN0ZZWUxBVzExendJZ0RobE1HcUZXeURWanhKc2lyRlBCUnRpU2E1MXptVmZsY1V3YlY2QVN2eEJWQ3hBUERERmNwc2JuSmRyZG85bElRZ3otd2NhSmc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaWJLdG1UQ1R6V21HTmc0cTJTNUFlQ1NTZktydjI1ZXl2UzhESGlHeDVhb3NFX1lsaVV3WWQ0UXc0WGk1VmxFQUdEWTFKMlM4TzV4MjBScWRiQ2ZocFVCWHNBTHk5X2RmcHhxNlhlQTYyNmVYMjdGWVlMQVcxMXp3SWdEaGxNR3FGV3lEVmp4SnNpckZQQlJ0aVNhNTF6bVZmbGNVd2JWNkFTdnhCVkN4QVBEREZjcHNibkpkcmRvOWxJUWd6LXdjYUpn0gHKAUFVX3lxTE5pYkt0bVRDVHpXbUdOZzRxMlM1QWVDU1NmS3J2MjVleXZTOERIaUd4NWFvc0VfWWxpVXdZZDRRdzRYaTVWbEVBR0RZMUoyUzhPNXgyMFJxZGJDZmhwVUJYc0FMeTlfZGZweHE2WGVBNjI2ZVgyN0ZZWUxBVzExendJZ0RobE1HcUZXeURWanhKc2lyRlBCUnRpU2E1MXptVmZsY1V3YlY2QVN2eEJWQ3hBUERERmNwc2JuSmRyZG85bElRZ3otd2NhSmc?oc=5",
    "t": "2026-12-31T22:50:16+00:00"
+  },
+  {
+   "d": "2026-12-31",
+   "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
+   "src": "Scripps News",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWVA5X2ltUEJyN1Q2VWJJYW1KY1ktcWpGWTNaR0N3Rkw4RmxUU3BQZ05odjcxSGNrRkVMYVdaTmkyWmFLcnRNa0Q3dEI3TFk4WWMwa1V1UU50TkF2bzRRZ1VnU05GWE9GbC1vQ255YTZHUFQ4TjUwVnFlSEZ0Ql9iZlNqQ3ZBcE55X3hHQTc5dS14VW5hWTQ1b01lUWxoSEFSMFdzOF9YbHZDT3R2Unc?oc=5",
+   "t": "2026-12-31T22:46:15+00:00"
   },
   {
    "d": "2026-12-31",
@@ -266,38 +644,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-31",
-   "title": "Trade agreements are gifts that keep on giving: thousands of tariffs fall for Australian exporters",
-   "src": "Minister for Trade and Tourism",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbFZyeHlvU2l2eE5vSGNKUDc0ZDVZYzNwMmludFV4ay1YbHBMOWdlRUk0ODBTZlBkVmhCcXpEQ291S2pTR3YybTBveTByRmFFNWM0TENMVUE5X3hZU3JkWU5MSnlCYmVLR2gtUnBFWURSbl9TZkZBS3ZjcEtqR04zUXhveERfTW9ZNS1BWmVPSmgtTXNsdUYzYkxjRlloQjVrRm11VjhPYklMM3lfeG94akttNnR2dmhWQTdQb2hsVC0yNEFXUkdMMGtZSndKVDRiVFU2WEVMZzlNWXRxLTlFb25ocmg?oc=5",
-   "t": "2026-12-31T22:44:38+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Treasury Rates Today: December 30, 2026",
-   "src": "Forbes",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-   "t": "2026-12-31T22:40:21+00:00"
-  },
-  {
-   "d": "2026-12-31",
    "title": "Trump Hits Gas On Trade War With New Tariffs On Canadian Cars",
-   "src": "Yahoo News New Zealand",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WeFJLQVY5eWlMNUx4YzYzaUtKa2VRZy1jUzRHNGNHYktnU3VuU3lvZVRMQW5ldjRhTzhVQWhXOUNqYV91WjFWa2gyQ3FOT3k2UlBrN09kaUJIQnNvcWNrbjk5Z1ZFVTRBcEs5SHZRUFh2d0E?oc=5",
+   "src": "HuffPost",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOFRUTHVfak9CNE5YbUE4MEEzWjNuaEJMeDlPdzg1VUhaVFRLT1FNall3Umh1S1Z2SERtREYtOERRYXNNSFN4Umd0RWN5R19fRXBob2paQ1JlMEJRSXA2Vkxsc0hmU1BzT3lWUTlFSzJzQXlSZkxsN2ZaV1pZQmg5d0ZPcUc2V0k4S0lsbDU0VGo0UnhxbnQwUHpGNVp5YXlBQjVIU21NTnJIRzhCMVFGSlI3Q2ZkNkpzZnZV0gHAAUFVX3lxTFBMV1ZwWXVaM1cxRzZMVGg0U29KU0NaUTlyOTZaZFlNR05pU3JfVWJsT1VZNGdBSkprSmZqdHVTdDRQMXVMelBHa3ZhdlBMdXpQVFQ0YW5WYW1ibE5xV2dWbWxNem03VnJGTTlUNnA2RXQ0VVJoYjh4RGZiWWZ6VnRVR081YkdYYWtsXzdGZllfeHFoV0xIOUpZQ2VfYkpQVHl3elNORHhob04yUHdKYlRqU1BER0w0TDNZTkdhU1VXcQ?oc=5",
    "t": "2026-12-31T22:39:27+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
-   "src": "Scripps News",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWVA5X2ltUEJyN1Q2VWJJYW1KY1ktcWpGWTNaR0N3Rkw4RmxUU3BQZ05odjcxSGNrRkVMYVdaTmkyWmFLcnRNa0Q3dEI3TFk4WWMwa1V1UU50TkF2bzRRZ1VnU05GWE9GbC1vQ255YTZHUFQ4TjUwVnFlSEZ0Ql9iZlNqQ3ZBcE55X3hHQTc5dS14VW5hWTQ1b01lUWxoSEFSMFdzOF9YbHZDT3R2Unc?oc=5",
-   "t": "2026-12-31T22:35:14+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Trump plans higher auto tariffs on Canada, escalating trade war",
-   "src": "Axios",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
-   "t": "2026-12-31T22:32:25+00:00"
   },
   {
    "d": "2026-12-31",
@@ -308,10 +658,17 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-31",
-   "title": "Wall Street ends 2026 with broad sell-off",
-   "src": "thebusinessjournal.com",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kOFhyd1Boc2ktSUVVYS1ic1VwRGpqNTJEdXV5NDNURkx2UktUWTh1WWJnazJjNUlIR01Lenl0aTJwNnQ0QWtIZVlHRjFsRXdrUE5IdkVLSnBvT1ZJc3lPcDh4eTNLM3lycFR5OFR4QQ?oc=5",
-   "t": "2026-12-31T22:26:49+00:00"
+   "title": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026",
+   "src": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FY3RIZHFpVTdUUW90TDVfMVNRV1hCSWRUMU5LdEhqSl8yNzB1N1hQQzBZY1hYLXAyeU9NQ3pDbm94MWFoaFMwSmhuS2l3X2FZa2hxWWhUV2M5U2duQUZ3TXdDeGRDem80YXRGektB?oc=5",
+   "t": "2026-12-31T22:30:00+00:00"
+  },
+  {
+   "d": "2026-12-31",
+   "title": "Trump increases tariffs on Canadian autos and auto parts",
+   "src": "Politico",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3M1OXBuTUctQU9TX0dFZzU2MUJZcWZ6b2J0OWYyYlRHNlpaXzNmVks5SmxhUE1rRFpmM3pxNTljYXV6dW1aVzR0SUJ5Z1dEejFvVkVwLXlSenROLWtpUV9aend3ai1ycVRYOUN4dkpadUdDREJyV2hrT0M0WnE1dHdCZw?oc=5",
+   "t": "2026-12-31T22:29:00+00:00"
   },
   {
    "d": "2026-12-31",
@@ -329,10 +686,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-31",
-   "title": "White House hikes tariffs on Canadian automobiles, parts to 35%",
-   "src": "CBC",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR1YtZ3d4d2ZIWjhNREdSRmRfTkM0dkt5UkRvNXRFdmFSQlNTRm1lX0FNbGh6V25ybTBCdWlRM2VuXzRSVGs3WHhFMEdwMjlUbzFsdGE1bjhFYzN1bk9ITTNZbGhaekZiUmJjNmxDc21wMEZyaTV2TmJSWDlrbVZKMFZ3YnlUVnVMOXdILXU5ZUotbS03RGptbGpNRFBRZFN3cC00?oc=5",
-   "t": "2026-12-31T21:58:41+00:00"
+   "title": "Dow Jones closes 447 points lower as Wall Street ends volatile 2026 on a low note",
+   "src": "Invezz",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR25uYmNYZ1lIamR6QXU2OHdpVTJnRnhCV2JrSFlGX0V4ajNKQmcxd01BMlVlZnhBNkJsV0RxLXQtb3ZvbDhWY0VJZ2ZkbGJNQzRxQVRqUlgxYU5HU25SSTRzbUNNbklqbFlJU3Rsb1M0czRxbVdOVk4wa0RnX0I1cFhFcDdKODdiVXFMN3RBblc0bDZoaEtlakp5VUtZeU1ER0hDb2FvLWkzS01aRXZucUxobEJ6MFRXMGlHWA?oc=5",
+   "t": "2026-12-31T21:56:36+00:00"
   },
   {
    "d": "2026-12-31",
@@ -343,10 +700,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-31",
-   "title": "Trump increases tariffs on Canadian autos and auto parts",
-   "src": "Politico",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3M1OXBuTUctQU9TX0dFZzU2MUJZcWZ6b2J0OWYyYlRHNlpaXzNmVks5SmxhUE1rRFpmM3pxNTljYXV6dW1aVzR0SUJ5Z1dEejFvVkVwLXlSenROLWtpUV9aend3ai1ycVRYOUN4dkpadUdDREJyV2hrT0M0WnE1dHdCZw?oc=5",
-   "t": "2026-12-31T21:51:00+00:00"
+   "title": "Market slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+   "src": "Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORjhLRmtRSEUzM1VnWW1kOVdWMFhPNWY3T0pBOFdmSXFhUzRVa1RidmtkVUVYblBNTmViMWZnT3lhLTAzN2dXeVBYOWRhNGR2T3hERTZqT1JuV0pYSTQ2QU95enV5QnAzaXNKc1FsSDZDemowQU80ZjhaZnVVR2dlX09fVW9WeWwzVEFGQVJHYzAyaWc2eGNuNlQzYS0yVHMtSEFFbDVWVmpjWHdxLXBKSnJDeWFhQTVIZEhLajVFNnJ2Q0l2Q082R1R2Y0tOWFIwS3c?oc=5",
+   "t": "2026-12-31T21:50:00+00:00"
   },
   {
    "d": "2026-12-31",
@@ -357,6 +714,20 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-31",
+   "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
+   "src": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5",
+   "t": "2026-12-31T21:48:00+00:00"
+  },
+  {
+   "d": "2026-12-31",
+   "title": "Trump administration announces 15% tariff on copper in 2027",
+   "src": "Marketplace.org",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY3hUUUlDVVdkSXBUWTJnbHRkM2FTVURlTEVfZFpsX2czV25Ea1N5eUVKSEkyai1DQzl3a0V4UXE2a3dpR3FsUnBqTEUzcDJYME9OM0lWY0FkOTBUVDBZUkF0TlJnNWItZl9kZ2I0cjhpYmljeEZIUzlTcVd2bHVucHMtdzd6N0p6eVVZdHo2TWw4VDg5cExVMi1UTQ?oc=5",
+   "t": "2026-12-31T21:39:14+00:00"
+  },
+  {
+   "d": "2026-12-31",
    "title": "S&P stock index ends year on four-month losing streak for first time since 1941",
    "src": "NBC News",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
@@ -364,17 +735,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-31",
-   "title": "Treasury yields notch two-month high in New Year\u2019s Eve sell-off",
-   "src": "Scotsman Guide",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWlxVGlWSVVDQXhXbjVpazlUeEcxa0hSMENMNnJjZW9ybUVwUzZEdHNqYVdrcU1wdGNTVzN6Y1oyQXdzZVNxQ1l3ek13bUdrNnA1R05WTUZibEVGQWo5c1RvcGgyaFpDaHZNckZOTXV6QjNBcjdRSERUVG9Ham1IVGotV2lNa1ZoNDc4OXhuSzNZekpkUENiNW5NRkFnX1k?oc=5",
-   "t": "2026-12-31T21:32:08+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "THE CLOSING BELL: Markets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-   "src": "WPTF",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyVXNLMGIydkVSLXo4RW9ObERFZk0ySXBBRDhFTHl0cEZwQVpMM0o5WDk1Z2d5MEZLOHVFTDVrdVNTbTZCLXVPR3B3Ykl0Zms?oc=5",
-   "t": "2026-12-31T21:27:05+00:00"
+   "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+   "src": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZDJSZWRCTkY3alR2SFRiejB5TlhqOTJwVGlMcnZQSHdnQ01kUG1XYWt1X2F3Ykdnbk50TDU5d1JRQ0xWV3padjJVSDNjSFdUX3ItTV9mamRoQWJMSURDeTViM3RtQ1Frck5Ec1owUDVET0pfdG8zcDg1QWgxVnZMaQ?oc=5",
+   "t": "2026-12-31T21:36:18+00:00"
   },
   {
    "d": "2026-12-31",
@@ -385,10 +749,17 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-31",
-   "title": "U.S.-Canada Trade Tensions Carry Into the New Year",
-   "src": "RFD-TV",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01SWZXS0NwMmd1QWZmMHdsM2dVR290SHhGT2JkbE53VXdUaGRKWW9UMm9Rd0ZjT1B6UUFsMEMwVkZVWW5Ed2lGWEl4T0F5aVZiS0tBWU40bkF2Q2RzTzE2Y3Z2Y3FVQzNNT1VGVUNqMG5FRjZWWGNwWi1DQQ?oc=5",
-   "t": "2026-12-31T20:34:19+00:00"
+   "title": "Long-Term Treasury Yields Spike, 20-Year Treasury Yield to 5.62%, 10-Year to 5.21%. Makes for a Peculiar Setup for 2027",
+   "src": "Wolf Street",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDktUTBqbnpXZDdaekQ5cHBhanVUUmtoOFdlTERHelhzaTBvS3J6Q0hydWl3ckZhQWpGbEdTc3loZ3ZNS1prVndEUWhXLTJSSXFXcnVDdDhKb1NfS3JBOVpwWHJwb3kwTmRqLVNPSUhGTmRhbkJLMEw5Uk1xREVLZW5WR1FHZUcwV2d1cGRzajdtVG1Hek9Cc2ZQRGJHMmMzSnpoNk5oVk1kMVN5MXhmQVZZSUdxd3hicXFoenNIQzd2U09TY0ZJdDFNMTEyMXRuX3N6NQ?oc=5",
+   "t": "2026-12-31T20:55:28+00:00"
+  },
+  {
+   "d": "2026-12-31",
+   "title": "Gold's December Low: Can it Rebound from US$3,541.89?",
+   "src": "Investing News Network",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MMmthN3dwSjE1aWhQZ0lTSU1uVDc1TFdDLW94ZXJNbUVPWnd5anMySUZuUGJrSjdvalpJN3Jqb3daZ0FsZjIzckVQZ3F3Mkp3ZGNRQlJpdEdDdFczMHE3SmstYUo?oc=5",
+   "t": "2026-12-31T20:42:00+00:00"
   },
   {
    "d": "2026-12-31",
@@ -399,10 +770,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-31",
-   "title": "Treasury Yields Snapshot: December 31, 2026",
-   "src": "Advisor Perspectives",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMV9nc0lvcDd0QUNuUmg1OFRxUC1zbmdDX193cHV2R09YMG1xSm9LTWQ4dENEV3hhTk9DWEVzX1Y3eUdfeDBmNnNOdjg2WkozUXpBaUg3dTh2ZmduVjFqN3FTNjlJcHlUTTBtQ0JXRFY3T1JZSjJqWmZKdW1NNWJYZFJoMFR0bE1QdWJ0RXRlT3pNeDkxSkhNd0pHNVVQdjM0dkJpOHpiUFpLQmh3U0pOcWJ0d0pUX2c?oc=5",
-   "t": "2026-12-31T20:11:53+00:00"
+   "title": "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQldRRUtiY3NLcTJoWGdYcjhRUEEyS215c3l2MVgwQWdUZXdZcEUyaHJ5VTktRjNyU3RIbmEyblh4eGxiaEJzWW5zMVEwZDB5WXB0SURGOENmbi0wQ0d1X3VmOFhYMmFma2txVHlFUXlyRTZIclk5TzVfWW9YaG9rX21BMUVqd0lDbFYwbDYtRVpQUDhaWmxkcDNwZXQ3bU90RUtxaVB0S2o2MFdQMXdSVmZHbWVSM0JmT2s3dmxR?oc=5",
+   "t": "2026-12-31T20:21:40+00:00"
   },
   {
    "d": "2026-12-31",
@@ -410,6 +781,13 @@ window.MW_DATA = {
    "src": "WSJ",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
    "t": "2026-12-31T20:09:00+00:00"
+  },
+  {
+   "d": "2026-12-31",
+   "title": "Dollar posts best year in a decade",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVVcxNm9Cc2tHOWJpYXFlaEszZDFXTkFxeEp2akl3WmRvVnBRRGU1NC04OW9sb3R6X2ZyS0NmT2tkWUdHS3V6Sk5IOTlRNUxfcUZVSkNkRnJ2VG40YlR2ZkV4YmpNRUxSWjZ4N3hBaUVKUTMwSGZzYmUwQmhzYzdocDJsVUdyVFJaRjVYV0h4aWROcS1FeExWb29raTRYQQ?oc=5",
+   "t": "2026-12-31T19:52:05+00:00"
   },
   {
    "d": "2026-12-31",
@@ -441,24 +819,10 @@ window.MW_DATA = {
   },
   {
    "d": "2026-12-31",
-   "title": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
-   "src": "Herald Bulletin",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQVR6RngwcXVhUk9yQ0xvMnZyY2ljYTk4d2VCS2JhT2FRRVVsVFJwYXVUMl9OQ2tDcmNVYTJYVTlKdXpsS25wQU9XMWFBMUJMQ1NTZ2xzOFZXdTRTdXExbUNzd1Q1YV93SWV3UnJ1Y3lTSVdTQnZ5YUdrcVUxczZqT0h0b0VJT0txZnRMbG1EcHo5ZGNRSTRjbG90dm1Jczl0NU1tUXh3SjlTR0tkalpxbTFHNUpuRFg3UUwyZnZUZXBWXzVRejJYUmUwMnlkMEtBNThZRnluWEFzUjcxay1ONHE0YTcwSjhDWmZRczl2QXZUSnRIUDZmazdRbndBQUphWlp5YlZsUTd5dEszZUE?oc=5",
-   "t": "2026-12-31T19:35:58+00:00"
-  },
-  {
-   "d": "2026-12-31",
    "title": "Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year\u2019s market rally",
    "src": "The American Bazaar",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0pYUk4ya1hhRkdYblczd3c5WHdlbTdCVlhtcTdGUVlLRU5aaVZKcXloaWZSWlB4ajM4VXRQM2RwNWRtSzdZRTE1MzkwSmFQSEFpZVlJQXJTX0M0dUtHOWtXZ1Nkdk85MzV2YlhoZjZ2LTB0OGJUenN3OHVVR1dnRHE5U19tRlRK?oc=5",
    "t": "2026-12-31T19:28:34+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "US airlines push back against proposed 10% tariff on Brazilian aircraft",
-   "src": "FlightGlobal",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmptV0ZUSmtuV1d1M0NERWdQUzk4d3ZDYlRKUG9GYjE5RTZhdTF1VDY3SVF5emFJaTVzQVNpVEZlWHc0cVRLWXQ2d05rT1VZRnJKMmN4emtnTEZQN2xJQlNOYU95T1UxWEhmTXl3MlBoYXVnckVCa1RfNUQ5aG1oSExyVFIwcjM4R3JycUhHVGxRVXF3TGlYSjlPVGhrNS0wUTFuU2VlbzlOdjBXcTN4d0l4Mm0?oc=5",
-   "t": "2026-12-31T19:24:53+00:00"
   },
   {
    "d": "2026-12-31",
@@ -487,6 +851,13 @@ window.MW_DATA = {
    "src": "Finimize",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaTdZN2RJXzBMTllkMW9Zcjg0T3lxcHZUdGJpdGFRSkJhM2t0M01qTHNCbGk5M3Zvb3IxQm9ialZNdHh0QS1Gb2xGT3UxMjhBQmwtb2pBbHBQRURfWHVneUdUZmJ4Vkk2SXhLNGhmYktrNHQ5aXdVLVhWajQ2eC1lbQ?oc=5",
    "t": "2026-12-31T18:46:58+00:00"
+  },
+  {
+   "d": "2026-12-31",
+   "title": "Oil Prices Extend Gains on Escalating Middle East Hostilities",
+   "src": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkhhUjAwdlB6ckdSaEtIT2Q4ODRtdU1aeXZuVy1KZzF4SmZYdVh4RUh2eVl1em5oRURJMVgwcEp3SFJfU25ZU1o2OW9lS1FVQVVaalZwdGJOVlU1eTdoZ2RoV0gtb0VweEpoN0ZYU2NCX21MYTF2M2lESnM1WEJhWHc2VVhpR20yaEtHbFpraVoyMnF6VElF?oc=5",
+   "t": "2026-12-31T18:34:01+00:00"
   },
   {
    "d": "2026-12-31",
@@ -522,386 +893,15 @@ window.MW_DATA = {
    "src": "Financial Times",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hBTFhDNlRpN0NlTHNqVmpodTc2aFBWTUE5elMwM0xQUm9mcFZDcnJHRElpSkxRVGd2VXI1WmZQZnJaQUR3aExSMjRzZVIyMnhLdW5HQmczNlRMdExiaFcybzdXT0JPN0FsRncta2F5blItVTZyUVV4b21oaXNPN0tUZko?oc=5",
    "t": "2026-12-31T18:05:18+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
-   "src": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEJKZ2NwQ2Noem9aemlFOVN3M2ZlbkVXLVBYcU9Va3B2MDJnZXdHT0NmNHo4c2NnMkNTT2hiZkpGc0JPUTV6WlFlenlZNXF0UFVad2p1Wk9YLS1TUXNna2JsR1JfSUY1TjJSRGsxc2dhVUxwdXh6aE52SEw1WFQ4d2t4WTJ4TjRqVnRQa3VWaWR5elJielVvYUMtQ1RDdTNpYmFVeVUxWS1ZYUZDQ21SVXF3?oc=5",
-   "t": "2026-12-31T17:54:16+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "GBP/USD Price Forecast \u2014 GBP/USD (1.2709) 1.2835 Upside Target on 21-Month Low and 5-4 BoE Split",
-   "src": "TradingNEWS",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbnpWS09rMXFaUXp5ZkpHVHAtenRZU2IxcDhJNzU5Q1RsWG80S0xDbXQ3Ym5UQjVlbmdOcDZXS3pMLXFzdFM5Y2tRWTZ2NEtxMTFJNHpDN0FPelA4RVZ0MjBMTFRqTjB3LVR1X2sxYklGamlkN2RTZ2tkT1puQWpHaVlnc1Z4Ni1MR25BejdQdUZHcU9XQldfLTMwV25LVGppcW80b180bDI?oc=5",
-   "t": "2026-12-31T17:53:57+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
-   "src": "The Korea Times",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkF4c1FmY1k5Nk85aDlWeU5taF82cTJYTzNEQnhoUVNYWldjV0RPOHZBSGhNRVdnSUs5Y3pQejNjRUFHdGxuQW05RUpxdHpFOFdIUnBvazhDQncwVVhKMWFCV0FDZlBsaWQzbi1hNkhMODRGWC1vV0pmQ1hDSGxOTkE0bmRnZlIwZzFKeS1FYUkxS0ZTdjFmTnBBUFRyNDN2XzQ5UkZPbEU2UTVlSjQ00gG0AUFVX3lxTE5IZDNxRUNOaVI3dk1qaXozMjB1VVUyRTVwNVRydmRScWJQbENjN1J6SGx6alhhZlNJdTlfUXRoQl9aNXh1V2daTjBackNqTUZxOFNsSVF6X0xBN1J1Si1QdTBoeF9lNGI0V1NKSmZoMkhFZ3VMVlBPemN6V2djSWYwY1lrdGNJVWMtLUdWeXFHY1dIbFlsMHU5X21BQWhybDN5RmN6dUFwSklKbW5vb3dnZnFNaA?oc=5",
-   "t": "2026-12-31T17:49:00+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Wall Street Ends 2026 Lower as Iran Risk Sends Oil Higher",
-   "src": "Eurasia Business News",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbG1YMk5zRTZBTkFXeUljNVUwdlBIWGxNeU85dWdhS1hDQmh0UDZHOUYzRElSV0JMMDRueXNtYUtabUczeVJybW1FOHkzMmFiTkgzWkR3Wmg5Zkp1NW9BUmM1SEd5ZGVJQVJvTkRyMlpYaE9aQl95alBFYWlYV3lrQVNxbFZvNU90cnlZY1U1RlYtRDNXd0ZWUjlqMjlFMHBOOFpFN2FFUGdhRVJacWY2dzBwT3Zoak9zUEd5M1R0b0NlN1J0YWtyNHhFbVhQa1VSSHc?oc=5",
-   "t": "2026-12-31T17:32:23+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Is the Copper Tariff Trade Back? One Thing Stands in Its Way",
-   "src": "BeInCrypto",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aQWE3SkdSOU1zRnFhVm1PejdTMFJVQnNVTlJDdmJjRG5oc1BpRmRxcW5mQnZHc01BRTh3ZjRfd0xEbC1sNkNYakVXVXlYamphR0hkVWpQLXJQNWRYVk5qZ1BWU1JVVXNhSjh6MnhDRU1rUQ?oc=5",
-   "t": "2026-12-31T17:24:21+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "India-US trade deal: tariff relief alongside regulatory autonomy",
-   "src": "Asia Times",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdHBLbkR4VVIza2Z0NGxTVkhqWGVhQmZxRXotZkdUYU1WQndfNjBXTkIxVFFHTkx5cTRvd0RUSUxKeDVCVFNzTjZzRlNid1M3dXlVemZzWUZXVWo0MUk5dk93aDZaRkpjT3J3UnZHQkY2QnkwX0w0WWZIcDh3cnpKRVozdWZiODZvQ014UjBVMldDd2JyN2dxWWN3?oc=5",
-   "t": "2026-12-31T17:22:59+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "U.S. tariffs on Canadian vehicles, auto parts could double to 50% Jan. 1",
-   "src": "Spectrum News",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaDYxUkJQeXhGeldlUWNsV3g1SmZPbDRQVFJVUGZwS3VBMjRVaUpORHJwcy1MMk9OX1hhWlliLTFnWFVVYlRncmRVTEdnOExFOFRYclVqd1hJUjNPYTlKaGVDWENOWXVEc04yMkh3ZlgwODNyQXBoQXJFR1E2NFJSWlVyeXl3bmV3MGNkM3VyNHVSWkVwTGlETmhEY3NvVks3Q2xfWmxpdzlHdFhMbE45T3IzM0p2djNE?oc=5",
-   "t": "2026-12-31T17:17:00+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Despite Trump's Tariffs, America's Trade Deficit Hit a Record High",
-   "src": "Reason Magazine",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVmoxdmxvblhyTElHZ3RCYWpmTFY2RmV5MHNEV0RNTjlkLXllZXl3ZTJkcXp0T1dETVNqdFljQzlXMFdXOXRwRWpodWpRTU5hMldYRTNLX3F1N3JPVk82Tzl6M1V6YjBQbkVIdWY4SDJFS245MDFjdTY1WUJ5ZDJwcXZ1N3dUak8zZmtCLWVxQlNxX0RMbEFZSnVR?oc=5",
-   "t": "2026-12-31T17:15:21+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Fed signals more rate hikes into 2027 \u2014 here's why",
-   "src": "Investor Junkie",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkg4NEh1Szh6VGJvTVU1ZlM3NHBmWmxNSjRzaHFoV1UxVlcxSHlKY21lNnlnOHFUa3JVOG5zckxoVWlsVVh0NXV4RG5RWEM1UmdmNktCaU1VclpKU0pZb1AtSVRBMk9mMnBJbEUxYUY2OXNqeHI5Y3p3U3c2RF9GRzhKdw?oc=5",
-   "t": "2026-12-31T17:12:33+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target",
-   "src": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXFHaFZQMEFqTVg2WDRnek9mdzhkOTVzVlI0cVludG9WNzh5S2hrTjFsMXFLeVBYcnBEd3lVeTFnUnhOUFlXSjEySzlOTi1qN1RQNWlUVmFSMzJjWW1WVV90cmlFNUNudEpPR0dxWTVNMEd6TXRwZkQ1SlRkd1pJLWU3RW5XbVBCNXRZY0c3SjdoT1FnbDIwUA?oc=5",
-   "t": "2026-12-31T17:05:00+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "src": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEc1ZktESERwWUFIVy1PNVYxTzY5NVQ1eHd0VkJXbGZDcVQzUGkycC1teXN6MGo0M2RtV0hwR0ZyM3g5eTRTQ3c1THlXZEV3a2J1OEoyN19yTm1jaGphNHVPZ3hHRmJSOVNDT0N6dHZzVm05Zm5jRzNwRzdSN1NwQnRnc1lXeDI2OE9NRE1FS2JBcFZpd2d1U1pxeGhzNldzZy1YbQ?oc=5",
-   "t": "2026-12-31T17:04:00+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Anthropic Stock Falls Below Wall Street's Average Target: What's Going On?",
-   "src": "Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTG9BQmQtQWk2UTA5eWNiWC1VaXA4cXcxeFBSa3MyUFNtUzF2MEJvTGdOczlRZnZrcVRYOHhrV2ZVdFNYTVlCV2hxcDd0eXJvNFhEWGRJdzVQbWlvZTNHaEI0WE9TUDRzSjRIeHpFUGVFMXdkRzFSZGdzWkF4NElnUHdva3REdjVVRjZEdUpPMFlJcjBkWXl6bFZGYjV0dmI0Mm92UFZ1MEI1V2NuVE5QVk9DX3U3TWgwSjItN0hMUDBuWTdMaDlIWFJhQQ?oc=5",
-   "t": "2026-12-31T17:02:27+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Fed rate hike fears drag gold price towards worst annual loss since 2013",
-   "src": "Mining.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONl9xRHR4SkJ6VGU2T3dkaUFKdmk3SHpoZU1PVzdELUZJU3Z5WkNYSE1VUmx0M01NQlhkem5CN3RUbjNhWEJTc2NHSHN6TkJpeDAxOU51dmNRT09rQzkwTHluYnNHMUxkcXV6R25taDc3YmlLbks0cXcyU0gxUXQyQXVqVWRwaVkxRXVvS3cwRGYybmh2eG1oWkNING5ITTM3LWc?oc=5",
-   "t": "2026-12-31T16:50:19+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Three Reasons Why US Stock Market Is Crashing: Nasdaq Plunges 1.5%, Dow Down 600 Points",
-   "src": "NDTV Profit",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUN6YURkZHZrVnpXcFBpR3lqb3JNT3Nyc0FMQkN2cjQwUWV3YzZPV2kza2d4dTFlZHREWUFOWDhheWJ6aTlNR1pCNTJGcWdoNWpyUU5CZlY2dW1Zd0VpT3kwcmRkbGJzMFBvbElZVWxNSW55VmVWeXU3aEJVdE9QbGRKdVhMNG9nVXN4eUpwSDNsQVRaY3pEY3VhaldUcGY0VkdrOXAtcmYwbHpQeDBVT2NkQkhwMHBpVzdENU9memtvaERYanBJ0gHPAUFVX3lxTE4xUDBqNXhIejRIeklhc1VDSVV3a2dnclp3ZzlOWVZhY1Vodl9PVHFUejdCbmtuaDc5TlB4Qnp4ZEwxVnVDX2l0U0dfblR5Z0tCdHJ4WlNDV0xsLXdoU19sZWxhYXhlUWQ0TE85TnhHYWFGODFUV3hkY3p6eWI0cmlPWUVkdkpYN3NWYjc2UDVrSUJfcFdmRWliODB2NU5UblctdzJlZVN2ZFpoRFVXMWVPR0J6ay1DTy1PUFNYcUFYOE10ZWpmNHFlSVlkNHFzdw?oc=5",
-   "t": "2026-12-31T16:42:17+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Copper prices jump after Trump imposes new tariff",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcGRNZTNGdndIVjhQSHFTZTR5dlJEam8zUk0xYVJNNHNwRnI1bGNVQ3IxY3hVUTRMeVhHeGs0R2JDU3d0d1JNbkRfemNFWG0zM2MzZmpaMHp5eTl6bkJKMFk3RUhHc0FtbGM2QzNHS3g5cmFJdC1yVEg2a2ZqeXJpZEl5R2xXYW1SV0NJUDJuS0xILXhTYVdLOTBCZnM3ZUVwVGZNdGZMUFBlcXkwYnZFa2diVGp0ZkJVQ2c?oc=5",
-   "t": "2026-12-31T16:34:44+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",
-   "src": "CEO Economy",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnd0Vm9Mc3FiQ2VyRTBzTGpXTkJsLUhRTFdXMUdfQXo1bTdRemQxRzMzZndEVFp5aEs3b3QybmZHbUNGY1lVakxvTktKTmxZcmJOV1k1YXczNUpVQmdybXVydFdyQi1INGdMbUhIQjhOa2R6Z2xJQmpEQVRSbXRzNXVGMlhhN0N5cENnZXVMSDBjSko4M1VDR1hiUkVOclhJb3BR?oc=5",
-   "t": "2026-12-31T16:25:43+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Wall Street Stocks Fall as 2026 Trading Year Ends",
-   "src": "Peradaban.id",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sa25zempSWl8wTk9ndWJRQ2wwVWh4Rm9Tc25pcGZaT1hKQ1pOSXlZc0RBT21XQTdOOTZOYWZ1N0RuMWdKT0NvUFNmTS1iZWVTdG5reVpac21LN2FfV1dfaER3?oc=5",
-   "t": "2026-12-31T16:19:27+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Wall Street Stocks Extend Losses as 2026 Gains Narrow",
-   "src": "cwibc.co.id",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBc1lUUHBjNWY3SUhrQ2VLRnlxbldIOTQ1azlvdnVWaW84R0h3OWw4ZTJ5aEpHREVXLUtoLURKLU1mcjNpRXFHYTUzTjJnNm5XLUFRekZyOGFoOHIwbksyNVAwcm5tdw?oc=5",
-   "t": "2026-12-31T16:16:54+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "US' Trump tariff on refined copper sends prices soaring",
-   "src": "BNamericas",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU0xMSWs4UHczWmtmdnN0ajNQZzhhRXdFMUFaT19ONmhBVjFDN0pRcGVEcXVyWlVKRzdmUTZxT0Nwam5fUkVWVXFpdXR0M280ZWIyVy1YOVpnTFdOX2lWSTdQWDF1Y0xOTk02V3R2SWlodV9XaXdkVTkzbjBXVzhRa1R0OUZXRE1ZdERRbF9wdjJxZXM?oc=5",
-   "t": "2026-12-31T16:16:12+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Interest Rates 2027: Fed Minutes Put Jan Hike Odds at 87%",
-   "src": "FinanceFeeds",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdjcydElFeHgzR2VMdHAtN01jdlg5MUcycXdLNWQwTzR0bm9iZEJWQ09tdzM5VjYtSnd5RjlYemoxQWdpN1pzTmJHWVVaeTFtZjktalBxUk9zYjF4cVIwMldHbW1ia0JCOTBjWGdGOENBd0xBSFdpd1BFdjIzSW51M2VYMXdza2lnbnQtd3RYNnd1a2NHaTc5VnZ1VkFtemwwckpmaDVwSQ?oc=5",
-   "t": "2026-12-31T16:14:44+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "All officials at the US Fed backed hike, minutes show",
-   "src": "Taipei Times",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hT2hVd2V0NTFmWlhSbTA1NDU0TGpicFVXNFBOZmNoMTdZX245Zk5XVnZaS0FwblBRdU1xd0oxbDhTVTNZT3VQczd6YnNqczdYZkNfcUhoZ2lOQnl6a0tuRWI1eXFkeGJteUg3WWh1Z1dlS0lZcEE?oc=5",
-   "t": "2026-12-31T16:00:00+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Oil prices jump more than 5% as Iran reports tanker mine attacks and Trump weighs new strikes",
-   "src": "CEO Economy",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlJFdU5vblluMElxdnlOLWF0Z2U1bURHZktGREU1cWRiZk5pbzBTT25fTDJtNTd1MGVFamU1dVFqQ3RDemxJUUVDaGlDSU8yenRmNnFnRGxtOHBIN295OEtPQy02aVZBSkEza2k0X3JIM0dmcVVkVnlQMkZCenZkZGRpanRGMkYzdEl5WXozWUU5bmV0dG9KUElVZ3V0WEJrQWJ3?oc=5",
-   "t": "2026-12-31T15:57:44+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Micron (NASDAQ:MU) Stock Falls 42% From Its Peak, but Wall Street Sees 91% Potential Upside in 2027",
-   "src": "Stocks Down Under",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ndXRSamdEd2NCbzc1NlNWdHQzNEl3MlBaaUhIeGowR3Q0R0NqM3BtY3FYMGZRSFpLaXcwQ3dHa1lGSTMyMENPUkY1OVo0aFVqbVNJMnRhTV9KdkYyX2NVbjdUSDh4Y0d5ZlU5ZjBoRjNhQVQwNDYwck5RLTZobEE?oc=5",
-   "t": "2026-12-31T15:55:45+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3UyUEFDNHBndjNtU19hWFVGNTlicWdOUGdmVG96eFBSeFRYV2FCOWNNeXpNaU1UVEpSS25kU2dlc0tETm4waERMak80MnVXZGJXdUlubFF2TWJpWWRmNkhQd3NvdVZmSVdMZ2JxY240elpYSFVnRkkwcUpHdzZfdUotRkMxdEJKR2gzRngyUE16R01ZWU5CWUtQR01oWHZKclRDaTBUMjY?oc=5",
-   "t": "2026-12-31T15:47:35+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
-   "src": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5",
-   "t": "2026-12-31T15:42:50+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Canadian stocks are beating Wall Street \u2014 until you factor in the weaker loonie",
-   "src": "CBC",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NeUl2UDJvbmp6cFdpVl85WTVLZ3ZNVl84N1dPTVdpYUx5emY2SHd6aUttR01SVVdxVkNuaFVmeFhVUFhya1JKblNTZE1MWk1jYUZLOTM5TDl2ZkRfOE1hV2hkUk8wXzF2OXJJVlN4OEtET2E5YUM0?oc=5",
-   "t": "2026-12-31T15:40:37+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Fed could hike rates again in January before giving the stock market a break",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWV9yQVJfeDlKVFdKdU8weXZwcTA4S1hkMmR5a0ZyazBBLXhmUU5ocmtpR1UxRGlYd0tXRkhYVlZyd05iNmoybjNjTE50SDJ4MW85LXNqRks0SkU2Y25sT0RGdnoyMTVFXzIzZ2lCRldEc1pDWnlwcVMwbnNjRlJMREdyTzdmdm9DVDk2VGoyX29vYmxyTXpQS3I0SzQ0Sk93aDVwVkN2bERkV1NScER6Sm9ONUdqQmFfdk1fWV96S3VBY19jdmgzUzdST0t0QQ?oc=5",
-   "t": "2026-12-31T15:38:12+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Trump levels 15 percent tariffs on refined copper imports",
-   "src": "The Hill",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmc2TnBmTDFpeWxIbFlOUDVLSGg4SDFtbk5NTUVUZXkydWZoc0k0cVQ2VVFROEg3aHhlWlVtN1BQZU1rSjlxTXpuRzZERkJ6Z3IxSGl5VnVFWWhfYzFGUkdZaGI5MURCR2tmZWFQSHVZRHZPbXRxb21iaVl4UkJKWW5BZVYtWGtUZXRSOXZSZ9IBlAFBVV95cUxNOWgwTVU1N2xpWVl6d25wRlROWWhobDJYVnJILWRGbE1iSmFmMURUNmtGbERyeGVZeDlNNTl6M0ZPeWFFdTFtRGRsU0dqTWNEcTBUdTl4bnZCZnY2TVcxa1NKWFJfTzVJT280RjhleGlRb1N2OEx2TXZfSU5UNzBDanlrcW5IVFY5VFVqY0tsOFc4aV9h?oc=5",
-   "t": "2026-12-31T15:37:00+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Dollar Jumps with Crude Prices and T-Note Yields",
-   "src": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1FDX09Ya094YzRrb3pEaHdsN1J2Q240V1lhbHdUcWVuWmpwZEtIR3NweWJjTXZCZHRpWnRVTGJXRkswRkMtT0g2WjJFWWMyOC15UHNtLUJucUlNaDhGbEMxdmtGbGNMQVh5NlRCNkJ0bms0T0pBaTZCbkVxeWE1YmhvNXRJWDJFRGxHX3pqbHR6MldraU5WYlIxbzh0SG54U2xuTmNRc2gtU1E?oc=5",
-   "t": "2026-12-31T15:35:28+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Stock Market Oil Prices Treasury Yields | December 31 Barron\u2019s Daily",
-   "src": "Barron's",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWHpSOGpVeThqSVRMTWpCd29VNHo4Y2pyYkw4MFR6djFCbElaUDdhaFpTclYzLVprX2hYX2RkNmsxWFZKbE9GaUl4SVZlSHlsa2F5NFRIdmxxLTBsQjVzWW1DZVg1M0ZUMS1TMGJNQ1RXd3Z6cWdldkJRQWdNM2ZFTw?oc=5",
-   "t": "2026-12-31T15:34:00+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "US Stock Market Today: Wall Street falls for fourth day as oil jumps 6% on Iran tensions",
-   "src": "CNBC TV18",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcm5yMUNxckpOSUplTDhPUFcyUUlpT21UaEtEUFQ1TlN0ZS1NakVuS1hHUVBoUUhiV1k1WVFUcjJUcFdwdE5CRDBYaW04b2pTTjhGanFXNks2NFJSbjZpaHBHS1R6SGdzZEgzYzI0a094eTU0a09IQU9HcGtGbEowLVl0b09TUlZPT19rcGNYTlFKRTFUNU5ZLU9FSnI3LWJMZUtaMlhZcTRySWJySHVIUENKTWRxdTEwem1mN0V1RnVqWjNvYnUtcDgtZ9IB0AFBVV95cUxObGF0eVpCZlFhT05OeXRpcHlfbUxGZHJhSjZMd3JPek1INDZqcHdGMEV0eHhmdTNfdml1dWpic084ZjF4M1VQbnQ4RnZqNkZZLW84SWpWZDJ6OTMwWVdlSDdpZ2ZYbEk5bFI2UUlvbVVDYkg2OU9ERmt2WGczTk1TNlBmU2RKeHZQSjM5dzI3djFUVFd1cGZVUXZScW9xZUJ5MkJmSnlFUWtwaXFEWUY0eUJDR2JxNUhPSnBKeE9xQms5Ymo1TmJRMnR0UDlwQVdK?oc=5",
-   "t": "2026-12-31T15:30:57+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Citi Raises Brent Forecast for 2026; Sees $150 Oil if Hormuz Disruption Persists",
-   "src": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk5UVWpBQWFNVy1reG1ZeFlEdlQxcWlxWkMzTFNfUmFKdVFZaWRqNm4zTFo5V05Pd2o5b3hpOXNLeWJ3Tm9XdzR1aEk1VWd1S29vaW1GUVZ1OTU5c0hsUE5fWnhUV1RoakRubVlGcW14cHBhaER0VzZmeDVFNGZkeEVUb2l6WGhtTVlBUXBMTFFYNkMwalRYZmYzQUItWEhDLUhiVkdaOFBoU0Q4Vnc?oc=5",
-   "t": "2026-12-31T15:30:25+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations",
-   "src": "Vocal",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMlI4MmJUc1cxT1pDekt0OE9PR05XdFJOX0x1OWxFUkNnYXNBd21DRWRFSUhBdTk5OFRsWGc4UmgzZUpDd09MTThTTEVlWUZHbThuY3EwNGZQNVM1QVVBbzcyc2VVc0NHbm9nbk9Oa0NDS3ByTklSY0dqU0FiWjAzSUY3RjZ5S2VpMmxtb0dUWDNKdDYzV25TdmNTVlU0cEFkVkdvSl9LWENZZG9Gc2c?oc=5",
-   "t": "2026-12-31T15:20:08+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Gold Price Ends Year Under Pressure After Retreat From Record High",
-   "src": "Investing News Network",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16T3VhM3RPNFdPd3d1YUplVkcxdHFUTWFPSWRrNDYxWTVlNDJ2c2pYaC1IVVM3TzBqdFRZVGxjbzJVLWZpZEo2dmUwMXZaRnFaZjhnWlVtelZ0UzBRR1ZKOFkwcU04Wmc?oc=5",
-   "t": "2026-12-31T15:12:00+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Wall Street opens in red amid renewed tensions in the Middle East; NASDAQ 100, Dow Jones and S&P head for gains in 2026",
-   "src": "Upstox",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPWUlSZVFjUVlJZlg2cEp2RVVWM2ZiM29SRzZoWTNMWVhrZ1puTkRHWTNaSnJJcGJOUXBWWHBELUE0blR0ZjVPZDFvMlRIeEMzRVBza2psZmFTeVZyZ3NzWExnWGYyYkp6cHFSOXowNnhqc2c0bGlEeU4wWGpuYkw1NE5yMmpEdjAtV3dvMDNZazVYTGtDTEFIdjNqTWU3THBOby1HQWZBeXpOVkVpdWY0U3prdlI3S25fZmFLaldXMXNRUHdUM1lEbGQ0c1gyTmVTOXpTNWZWam1nalZobXZDRlVHcDJYN0Z4dk1GMHl3ekxOX2pxQnVVZUZQajNxTTZSNzFwNG1MNmtWNzV1OFpxMg?oc=5",
-   "t": "2026-12-31T15:09:02+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-   "src": "AOL.com",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QUkt1YWt5d2xhci1KbWVMeUozQXI1VTlnTjZCbzV3UWxldlhrWmNDRGNyNDlJaU0taEZSOTdMN2NkNGoyQnM0cVBLR05HSlNWQjg0RG9OdnhLZTdpNDF0XzBJQVZKYm9rbVZHLWl1QktnYXFLZUhN?oc=5",
-   "t": "2026-12-31T15:02:57+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "China Concludes Investigations Into US Trade Practices",
-   "src": "WWD",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWndKUDVzcGdlR1h6Sy1IcGdhc2dldHlXVjJyWERvclhETVFGdkZZSDdIWXYyZ3RFVjJ1MmJxWUNmdGNVVkpSbGpONEZzZjgwdUtmS3FISUhMdkUzaHIyWGd2NHIyVV9uNGtXYW5Eczg1TkZQd0xJaHhHdnNmTDc1S3lUY1V1eHlNWTlBalJzMWhWXzlTY3ZmQnctNUZVRTlBcVpLMA?oc=5",
-   "t": "2026-12-31T15:01:41+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Chile Vows to Raise Concerns With US Over Trump\u2019s Copper Tariffs",
-   "src": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmdNaFo5cVdTQUJBcFdfUGdFWXZwUE1ObFJNdGFDX0dXenhqT09rYkVoX2tScHpFYnBMaDR4bEhNUk52S2U0M2U3ZGF4VUR5Y1JZdW51SjliUnVpU2FfUUVpMFFENkFZdnRBNlUzTDdaRWNuUUNiMmprZV9aMG01VDR1WjBHdlp4b0s5Q0NPOFA2aVpkUlNDZDVnanNKbjBjclQ3LXEzTlhISGNHTVJLdXo3a3FsZw?oc=5",
-   "t": "2026-12-31T14:50:29+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "US Stock Market Today: Dow, Nasdaq Slip; S&P 500 Eyes Longest Monthly Losing Streak Since 2011",
-   "src": "NDTV Profit",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMUlNRGNZUHM3bWdBZ3BYUGFIZlF1NDBEMURMYkg1N1Z3Ym9uLVVNNmVuS2FmZVR3ZnVFWGQwZkk5ZnNndEVVOVkybS1kRzZkRDRldkpVMV9uTWpSZ3dwUy1wX1VGeVV1ZUtoRkE4S2d2SEhiWkF3S1gxUzVJRjVqeGpLenpvU1A0Q0ZSaHpPUHJmY1BOQWs1Um0tYzRmcnNmMnlETXV3MU9ISE5NZnRWNlY1VWYzS19CZGpyMndUTUpOQlUtcWI4Nm9ab3I3dEhT0gHYAUFVX3lxTE0xdmRhZmoyWFlDc0k3ZEY0ZE1ZZ1hPZ0xMT2hCVVc4Z1UwUm43WG1LbHdjWWxTVTR5RURYdkxwVngtUVBaMUNFT3YtZExCN2R5LVZqU3pPaUltMlY1bGgzVXFKMEhhcW1hVnlYZG90MjduV2ZHLVlfRzFBbEFKajN3aE1wMFhHWG5CVlJpdmZHNEJzWHRzV0d1d0RnN3dkcHYtejZJZ1BXc1Z4Z2VxZm92bFotdnpYcGNvcnhmQmVVSlkzSlJGYmdfZ2cwczlmUl9IbFgxQTFhMg?oc=5",
-   "t": "2026-12-31T14:41:30+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Federal Reserve Minutes Signal More Rate Hikes as Inflation Progress Stalls",
-   "src": "the deep dive",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOalhnNWwzN3RxSkotdFFlX3Zpb0dGZ25MQ0dpa2tNLXJtdHJpcGZUQWk4R0UyLTVOSHRDdm10cV82aTJrTlR1WUlCMmJhN1ZpZ2lBMDNITXRKQ0VTbXNNUVo3YnF0NGRTdkN1WEt4NkFaWkhIWHRRY0hSbG1pTncyR1NFRndNVURKWkRxMWZYMU1HNV96OUhTdm92dGFSck9C?oc=5",
-   "t": "2026-12-31T14:41:17+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "The 3 Consumer Stocks Wall Street Expects to Grow Earnings the Fastest in 2027",
-   "src": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNURxWlVsY2dPRFNCNXdmRlRWcGVMYjNTbDhwdi1JRUtqRkpVLVBRdmNxOF96YVFqSTlMZEt1N3RqZHpaYmN1X2NXT0doaEh6a0dBbkpyQVdRRlFwdWl2OThRdXdSTDhIcHlPd3ZIRHY4NVZORUNuR2ZObkxpUVdydUVWbXpPdU1yc0VSYVgyYUhXNUlQSUt6aDZBOTk?oc=5",
-   "t": "2026-12-31T14:41:00+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026",
-   "src": "reflector.com",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNX1pyajJnWGJ1UGhEWDdsLTlHbXV6SlU5NExqNXRBMC1YRGVCb1J6S1AySnhVLVdYQlRSYjE0UjlfUzVJSDJialB3R1h6NlBnZkNoVTNfMXpSZmN3UFBKWDFGT1kzVElZSWtZUWdnMWR2cUMxcnoydlJOR3dzWXZiU2dpc19SMDZDS2cwUWRlaTdQX1NweE12T0d3ZWhjZEFaTmNDaFVuRmV0aUJac1FlR1gwaWFPbWpEN3JPTWhlZEc0eE9OUVdHTHRFdUpHSFd2aVNUMEh0MzVxWGRBZ1ZHNWVEUTdnTVhEOWZLWlNsMjBfM1gxY1NYNUNCLXF5OW94RTJZ?oc=5",
-   "t": "2026-12-31T14:40:07+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "The Fed Is Preparing To Shatter Trump\u2019s Interest Rate Dream",
-   "src": "Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUxRUTFrOVI3X2tGSXo5ZEh0cTRQLW04N2x5b0JwdERqamRONENtT1JzM0l5QW94aldjUVBieDhYUzJCaDY2ZUpMRENwM3B5OFpHYmxBQlVJMDNTRVZNYm1zYVR3SVQwd1IwcnB2ZXIyMmZTdDVrUUJnTkdmSWx2MWIwc1lLVUUxc21hUE5sQVVKN1pJaGtr?oc=5",
-   "t": "2026-12-31T14:36:00+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Stock market declines as Wall Street heads into year-end (SP500)",
-   "src": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVl9lVVdvZk12UV94bVhPNGhIMjk4eW1LRmVFdlRUOVBZaU5wNHJjdFlLaVFBVldibEVUSHo5RFVhSE5CbGppTkxXM3I1UGE3SzRvbGhsN3BpRmdIVk9oaDllamljLVQ1VlJUOTJMY1NndWlienJXWEdwQXYxLWlraTloQnZXaXN0?oc=5",
-   "t": "2026-12-31T14:33:51+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Stock market declines as Wall Street heads into year-end",
-   "src": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX1VqNWxRS1JOYi1ERHJuQ0JpY1I1aFZCTFNrbDljQXJ0M1ZzSGhCaHRXUVVwTWUzb01iRjN5UEM0aWotRDVEcm5va1RPRU9KSWlsa3hKdWgyUjlwRzR6VnJIdkRHd1pwaWdvTFlPbWJLVjF1N0Q2SWpRaW9LVzVVU2ktV2E1dTF1akhHSVpycTQ1bTdfNlV5eHp4UGY2OE5hSC1rM1RCSlJuNnhwdEprSkh0RVN0SkFsRXE4?oc=5",
-   "t": "2026-12-31T14:33:51+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz",
-   "src": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5",
-   "t": "2026-12-31T14:33:11+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Dollar heads for best year since 2015",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVVcxNm9Cc2tHOWJpYXFlaEszZDFXTkFxeEp2akl3WmRvVnBRRGU1NC04OW9sb3R6X2ZyS0NmT2tkWUdHS3V6Sk5IOTlRNUxfcUZVSkNkRnJ2VG40YlR2ZkV4YmpNRUxSWjZ4N3hBaUVKUTMwSGZzYmUwQmhzYzdocDJsVUdyVFJaRjVYV0h4aWROcS1FeExWb29raTRYQQ?oc=5",
-   "t": "2026-12-31T14:31:33+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Another year, another weird economy. A look back at the ups and downs of 2026",
-   "src": "crossroadstoday.com",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRGtjeFdCWGZRWWV0bXktNkxLbndESHFkdnoyLTczZVNnTEFWUjkzeUUxazJIWnc2bVZOYy1MVTdEWmJDMHZLODhGWkhBQTBkaDVSRDAwMGFLTW9LZF9UWTR5NU9wRXJSZTQ5WkVmbXBiajBSMTVBSFJEem5mdTVieFE0QTNsNVk2WmFqRnluaFZnaXVQem9leW9EWEFjZ01TdlUzU1pJZGJPY3FJaXlPTjBmdFJ0ODJLd3hZaXhoRlQwTF9TNlNLa2FOV09LMG9VT0w0Y3BLckRpaTlpaWNiSS10MUVkTFVPaHhlN1pJOXZiZHZSNFFkdmJCNnEzWi1udnI1eVpPSlBiVjJm?oc=5",
-   "t": "2026-12-31T14:30:00+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "The U.S. refined copper tariff affects imports, users, and trade deals",
-   "src": "qz.com",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wN2NfWlJGRktjY3daWFVzcU9yMlZUVkY5VzJJQ2hvYVpkNnJnOHZUU1RxVS1IbVRwRlNfa1FwTlB6SUcwdTNwZ1IwM21SZmlCTWl1TDQ1WmVMLTNobFVLcVRMZEotRnk0Rk5faDUwSQ?oc=5",
-   "t": "2026-12-31T14:29:03+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.",
-   "src": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb0NmU203aFdjaWZ5a3BMbzhjcnpMb2RmdV9VYXNPWks0R1ZGb1F4QjRhb0VHSEt5NHkxYzRiNm1SQk9iU2RLTVJSNk1ScHJfY1RZYkw5N0o2U084MUtEMjdNU0Y2eWNJTjFlX2taLXpJcUlheThKTVFiMGJyblNXUkVudlI3cFRsQmlsajV1ek1iakROcndKc25teFNWaDJ0S0NTTktoSFg?oc=5",
-   "t": "2026-12-31T14:20:00+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "US jobless claims rise to 188,000 as employment growth stalls",
-   "src": "www.razonysaber.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQnNwcTN5bTkwU2FLWTFoNWlreldZMG5mcUN3YmZ0MnpSOXNBRTV2V3dYRklNTGptdFY3M19TQXl1Um1CbGhqYlRTZE5HeHhGbXdKLVlNMmo3aUo4Si02VHZfUC1FNE5SZ05nc0lOYUNVN2xiekg5c1IyS3ljU05MSE83Z2c4WUpBMF9sSDdSMDl4QXJKMmhYYy1TZ2JvR3kzdkRxRloxSGRsa05MY2JUaTM5OVlRb0VoUlZvckJGcnFuVjQ?oc=5",
-   "t": "2026-12-31T14:10:51+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Trump May Delay Canada Auto Tariffs as U.S. Claims $20 Billion Trade Hit",
-   "src": "Ag Bull Trading",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVFNa1VKXzlOVTNBUFV6UkRiOGpMY25uZ1RVd1VqQkRRRHZBZDFLaWt1XzNQMGJnM3pfamdKekMtR3B4eFZVTHNQQ0xYR3FuNzd1c3lyOGRDZDBLWjVseGNCbWcwV2NYX2lvV3laQ1BLUHpsYjRmdnRnMC1FQ04taGZENWRhQWtZUnVfZ002TWdiVWxXTmJ4Ujd3?oc=5",
-   "t": "2026-12-31T14:02:47+00:00"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "US jobless claims hold near 188,000 as continuing unemployment declines",
-   "src": "Business Upturn",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUpzY25LRDB6N2pXZXpEcEpscEdJY29EcVFzNTNyYmhlY2pzME1IYlFxUlZOU3ZUZnBmOHZsazVlZ1RBR0NMNUpzR0NHdWxsUFRTbjlsVjl0d1ZYM3VLeWtNcGZZZU81Zi1QT3k3dmZxN3M5ZHNnS1luak0wZU9aUmRhTEQ4SlF2QWpQenZaSlY2TnlqYWZOUThCal9kT2tNYXJrTDNMeTh2U1R3LVBFU3ZyVWR3OHZNTWVZZw?oc=5",
-   "t": "2026-12-31T13:39:00+00:00"
   }
  ],
  "stats": {
   "feeds_ok": 14,
   "feeds_total": 14,
-  "raw": 754,
+  "raw": 743,
   "kept": 120,
-  "newest_t": "2027-01-01T01:05:51+00:00",
-  "newest_src": "Reuters"
+  "newest_t": "2027-01-01T18:36:00+00:00",
+  "newest_src": "Autoweek"
  },
  "report": [
   {
@@ -960,14 +960,14 @@ window.MW_DATA = {
    "Inflation (Nov CPI): 3.7% a year, core 2.9%; core rose 0.24% on the month, slower than the 0.31% average of the three months before.",
    "Jobs (Nov): payrolls -6K, 3-month average 47K (the three months before: 69K), unemployment 4.0% (-0.1 pt over 3 months).",
    "Stocks: the S&P 500 is 7,266 (-0.9% on the day, -1.5% over 5 days), 7.1% below its 64-day high; VIX 17.7 is normal.",
-   "Oil, dollar and gold: Brent $90.26 (-0.4% in 5 days); dollar index 107.45 (+1.0% in 5 days); gold $3,589 (-0.8% in 5 days)."
+   "Oil, dollar and gold: Brent $90.33 (-0.3% in 5 days); dollar index 107.44 (+1.0% in 5 days); gold $3,597 (-0.6% in 5 days)."
   ],
   "leads": {
    "dec": [
     {
      "key": "oil5",
-     "n": "Brent moved -0.4% over 5 trading days (now $90.26)",
-     "v": -0.05,
+     "n": "Brent moved -0.3% over 5 trading days (now $90.33)",
+     "v": -0.04,
      "w": 0.5,
      "d": "2027-01-01",
      "src": [
@@ -1023,7 +1023,7 @@ window.MW_DATA = {
     },
     {
      "key": "oilm",
-     "n": "Brent averaged $89.84 in Dec against $94.83 in the month before, -5.3%; oil feeds pump prices within weeks",
+     "n": "Brent averaged $89.85 in Dec against $94.83 in the month before, -5.3%; oil feeds pump prices within weeks",
      "v": -0.53,
      "w": 0.8,
      "d": "2027-01-01",
@@ -1091,35 +1091,33 @@ window.MW_DATA = {
     "chg20": -3.75
    },
    "brent": {
-    "last": 90.26000213623047,
+    "last": 90.33000183105469,
     "d": "2026-12-31",
-    "chg1": 3.71,
-    "chg5": -0.43,
-    "chg20": -5.32
+    "chg1": 3.79,
+    "chg5": -0.35,
+    "chg20": -5.24
    },
    "dxy": {
-    "last": 107.4469985961914,
+    "last": 107.44000244140625,
     "d": "2026-12-31",
-    "chg1": 0.42,
+    "chg1": 0.41,
     "chg5": 1.01,
-    "chg20": 2.49
+    "chg20": 2.48
    },
    "gold": {
-    "last": 3588.89990234375,
+    "last": 3596.699951171875,
     "d": "2026-12-31",
-    "chg1": 1.56,
-    "chg5": -0.82,
-    "chg20": -2.46
+    "chg1": 1.79,
+    "chg5": -0.61,
+    "chg20": -2.25
    }
   },
   "auto_lean": {
-   "dec": 0.059,
+   "dec": 0.061,
    "cpi": -0.342,
    "nfp": -0.02
   },
-  "changes": [
-   "The data-driven lean for the next Fed decision moved from +0.18 to +0.06 (more dovish)."
-  ]
+  "changes": []
  },
  "scorecard": {
   "summary": {
