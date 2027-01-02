@@ -1,4 +1,4 @@
-MACRO WIRE RUN  2027-01-01T18:49:49+00:00
+MACRO WIRE RUN  2027-01-02T01:11:21+00:00
 
 1. COLLECT - sources
    Treasury               FAIL  0 of 2 requests ok; last error HTTPError: HTTP Error 404: Not Found
@@ -40,6 +40,6 @@ MACRO WIRE RUN  2027-01-01T18:49:49+00:00
    tile brent  refreshed
    tile gold   refreshed
    tile spx    refreshed
-   headlines: 120 kept of 743 fetched from 14 of 14 feeds
+   headlines: 120 kept of 742 fetched from 14 of 14 feeds
    scorecard (machine lean vs what the data then did): jobs 0 of 1; CPI 1 of 1
    wrote data.js - reload macro-wire.html
